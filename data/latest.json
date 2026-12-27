@@ -4,7 +4,12 @@
   "variant": "woy_day30",
   "issue_date": "2026-12-27",
   "last_day": "2026-12-22",
-  "provisional": null,
+  "provisional": {
+    "first_day": "2026-12-23",
+    "last_day": "2027-01-02",
+    "source": "AEMET",
+    "forecast_issued": "2026-12-27"
+  },
   "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
   "muni_daily_years": [2026],
   "fitted": "2026-12-27",
