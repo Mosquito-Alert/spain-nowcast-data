@@ -1,0 +1,72 @@
+area,type,name
+ES,spain,España
+ES11,ccaa,Galicia
+ES12,ccaa,Principado de Asturias
+ES13,ccaa,Cantabria
+ES21,ccaa,País Vasco
+ES22,ccaa,Comunidad Foral de Navarra
+ES23,ccaa,La Rioja
+ES24,ccaa,Aragón
+ES30,ccaa,Comunidad de Madrid
+ES41,ccaa,Castilla y León
+ES42,ccaa,Castilla-La Mancha
+ES43,ccaa,Extremadura
+ES51,ccaa,Cataluña
+ES52,ccaa,Comunitat Valenciana
+ES53,ccaa,Illes Balears
+ES61,ccaa,Andalucía
+ES62,ccaa,Región de Murcia
+ES63,ccaa,Ciudad de Ceuta
+ES64,ccaa,Ciudad de Melilla
+ES111,province,A Coruña
+ES112,province,Lugo
+ES113,province,Ourense
+ES114,province,Pontevedra
+ES120,province,Asturias
+ES130,province,Cantabria
+ES211,province,Araba/Álava
+ES212,province,Gipuzkoa
+ES213,province,Bizkaia
+ES220,province,Navarra
+ES230,province,La Rioja
+ES241,province,Huesca
+ES242,province,Teruel
+ES243,province,Zaragoza
+ES300,province,Madrid
+ES411,province,Ávila
+ES412,province,Burgos
+ES413,province,León
+ES414,province,Palencia
+ES415,province,Salamanca
+ES416,province,Segovia
+ES417,province,Soria
+ES418,province,Valladolid
+ES419,province,Zamora
+ES421,province,Albacete
+ES422,province,Ciudad Real
+ES423,province,Cuenca
+ES424,province,Guadalajara
+ES425,province,Toledo
+ES431,province,Badajoz
+ES432,province,Cáceres
+ES511,province,Barcelona
+ES512,province,Girona
+ES513,province,Lleida
+ES514,province,Tarragona
+ES521,province,Alacant/Alicante
+ES522,province,Castelló/Castellón
+ES523,province,València/Valencia
+ES531,province,Eivissa i Formentera
+ES532,province,Mallorca
+ES533,province,Menorca
+ES611,province,Almería
+ES612,province,Cádiz
+ES613,province,Córdoba
+ES614,province,Granada
+ES615,province,Huelva
+ES616,province,Jaén
+ES617,province,Málaga
+ES618,province,Sevilla
+ES620,province,Murcia
+ES630,province,Ceuta
+ES640,province,Melilla
