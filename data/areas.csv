@@ -18,6 +18,7 @@ ES61,ccaa,Andalucía
 ES62,ccaa,Región de Murcia
 ES63,ccaa,Ciudad de Ceuta
 ES64,ccaa,Ciudad de Melilla
+ES70,ccaa,Canarias
 ES111,province,A Coruña
 ES112,province,Lugo
 ES113,province,Ourense
@@ -70,3 +71,10 @@ ES618,province,Sevilla
 ES620,province,Murcia
 ES630,province,Ceuta
 ES640,province,Melilla
+ES703,province,El Hierro
+ES704,province,Fuerteventura
+ES705,province,Gran Canaria
+ES706,province,La Gomera
+ES707,province,La Palma
+ES708,province,Lanzarote
+ES709,province,Tenerife

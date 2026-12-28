@@ -1,7 +1,7 @@
 {
   "region": "spain",
   "model": "spain",
-  "variant": "woy_day30",
+  "variant": "doy_day30_yw",
   "issue_date": "2026-12-28",
   "last_day": "2026-12-24",
   "provisional": {
@@ -12,6 +12,6 @@
   },
   "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
   "muni_daily_years": [2026],
-  "fitted": "2026-12-27",
-  "reports_to": "2026-12-22"
+  "fitted": "2026-12-28",
+  "reports_to": "2026-12-24"
 }
