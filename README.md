@@ -8,7 +8,9 @@ The site's own code is in [Mosquito-Alert/spain-nowcast](https://github.com/Mosq
 a preview: it is still being built, and the files below may change. They are written again every day. AEMET's station
 record runs a few days behind, so the days after its last day, and the six days ahead, are provisional: they are
 estimated from the municipal forecasts of the Agencia Estatal de Meteorología (AEMET) until the record reaches them, and
-they are in a file of their own.
+they are in a file of their own. The model is fitted again every week, on Sunday evenings, with the newest reports and
+sampling effort; each new fit recalculates the estimates of every year since 2018, so earlier values can change slightly
+from one week to the next.
 
 This is the second generation of Mosquito Alert's estimates for Spain. The first, made with another model, stays at
 [labs.mosquitoalert.com/MosquitoAlertES](https://labs.mosquitoalert.com/MosquitoAlertES/).

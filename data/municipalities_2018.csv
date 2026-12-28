@@ -140,21 +140,21 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 03001,l'Atzúbia,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03002,Agost,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03003,Agres,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03004,Aigües,Alacant/Alicante,2018,TRUE,2017,,reports,,0.397,0.191,0.593,0.0986,0.0291,0.206,0,TRUE,FALSE
+03004,Aigües,Alacant/Alicante,2018,TRUE,2017,,reports,,0.401,0.175,0.61,0.105,0.0249,0.229,0,TRUE,FALSE
 03005,Albatera,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03006,Alcalalí,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03007,Alcocer de Planes,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03008,Alcoleja,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03009,Alcoy/Alcoi,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03010,Alfafara,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03011,l'Alfàs del Pi,Alacant/Alicante,2018,TRUE,2014,,reports,,0.282,0.201,0.361,0.15,0.103,0.197,18,FALSE,FALSE
+03011,l'Alfàs del Pi,Alacant/Alicante,2018,TRUE,2014,,reports,,0.302,0.224,0.363,0.162,0.116,0.199,18,FALSE,FALSE
 03012,Algorfa,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03013,Algueña,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03014,Alicante/Alacant,Alacant/Alicante,2018,TRUE,2014,,reports,,0.234,0.194,0.283,0.108,0.0864,0.137,267,FALSE,FALSE
-03015,Almoradí,Alacant/Alicante,2018,TRUE,2015,,reports,,0.214,0.122,0.323,0.0545,0.0265,0.0947,4,TRUE,FALSE
+03014,Alicante/Alacant,Alacant/Alicante,2018,TRUE,2014,,reports,,0.241,0.207,0.287,0.111,0.0916,0.139,267,FALSE,FALSE
+03015,Almoradí,Alacant/Alicante,2018,TRUE,2015,,reports,,0.23,0.136,0.338,0.0588,0.0274,0.103,4,TRUE,FALSE
 03016,Almudaina,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03017,l'Alqueria d'Asnar,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03018,Altea,Alacant/Alicante,2018,TRUE,2015,,reports,,0.297,0.223,0.368,0.129,0.0929,0.165,12,FALSE,FALSE
+03018,Altea,Alacant/Alicante,2018,TRUE,2015,,reports,,0.331,0.254,0.403,0.147,0.108,0.186,12,FALSE,FALSE
 03019,Aspe,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03020,Balones,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03021,Banyeres de Mariola,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -167,7 +167,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 03028,Beniarrés,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03029,Benigembla,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03030,Benidoleig,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03031,Benidorm,Alacant/Alicante,2018,TRUE,2015,,reports,,0.14,0.095,0.196,0.0674,0.045,0.0962,25,FALSE,FALSE
+03031,Benidorm,Alacant/Alicante,2018,TRUE,2015,,reports,,0.156,0.107,0.211,0.0755,0.0511,0.104,25,FALSE,FALSE
 03032,Benifallim,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03033,Benifato,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03034,Benijófar,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -177,16 +177,16 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 03038,Benimarfull,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03039,Benimassot,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03040,Benimeli,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03041,Benissa,Alacant/Alicante,2018,TRUE,2015,,reports,,0.216,0.139,0.305,0.0582,0.034,0.0891,10,FALSE,FALSE
+03041,Benissa,Alacant/Alicante,2018,TRUE,2015,,reports,,0.245,0.169,0.317,0.0678,0.0426,0.0984,10,FALSE,FALSE
 03042,Benitachell/el Poble Nou de Benitatxell,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03043,Biar,Alacant/Alicante,2018,TRUE,2018,,reports,,0.241,0.157,0.342,0.121,0.0582,0.205,4,TRUE,FALSE
+03043,Biar,Alacant/Alicante,2018,TRUE,2018,,reports,,0.248,0.164,0.357,0.122,0.0575,0.218,4,TRUE,FALSE
 03044,Bigastro,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03045,Bolulla,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03046,Busot,Alacant/Alicante,2018,TRUE,2018,,reports,,0.362,0.226,0.497,0.106,0.0512,0.186,4,TRUE,FALSE
-03047,Calp,Alacant/Alicante,2018,TRUE,2014,,reports,,0.16,0.0898,0.252,0.0869,0.0481,0.139,5,TRUE,FALSE
-03048,Callosa d'en Sarrià,Alacant/Alicante,2018,TRUE,2015,,reports,,0.395,0.239,0.57,0.0879,0.0339,0.18,1,TRUE,TRUE
+03046,Busot,Alacant/Alicante,2018,TRUE,2018,,reports,,0.447,0.308,0.593,0.156,0.0756,0.277,4,TRUE,FALSE
+03047,Calp,Alacant/Alicante,2018,TRUE,2014,,reports,,0.152,0.0816,0.226,0.0823,0.0436,0.125,5,TRUE,FALSE
+03048,Callosa d'en Sarrià,Alacant/Alicante,2018,TRUE,2015,,reports,,0.392,0.256,0.553,0.087,0.0384,0.169,1,TRUE,TRUE
 03049,Callosa de Segura,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03050,el Campello,Alacant/Alicante,2018,TRUE,2014,,reports,,0.219,0.148,0.287,0.0649,0.0406,0.0897,16,FALSE,FALSE
+03050,el Campello,Alacant/Alicante,2018,TRUE,2014,,reports,,0.255,0.175,0.331,0.0784,0.0507,0.111,16,FALSE,FALSE
 03051,Campo de Mirra/el Camp de Mirra,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03052,Cañada,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03053,Castalla,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -195,87 +195,87 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 03056,Cocentaina,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03057,Confrides,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03058,Cox,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03059,Crevillent,Alacant/Alicante,2018,TRUE,2017,,reports,,0.273,0.19,0.363,0.0782,0.0476,0.114,8,TRUE,FALSE
+03059,Crevillent,Alacant/Alicante,2018,TRUE,2017,,reports,,0.256,0.167,0.376,0.0715,0.0405,0.12,8,TRUE,FALSE
 03060,Quatretondeta,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03061,Daya Nueva,Alacant/Alicante,2018,TRUE,2016,,reports,,0.459,0.361,0.572,0.164,0.104,0.246,24,FALSE,FALSE
+03061,Daya Nueva,Alacant/Alicante,2018,TRUE,2016,,reports,,0.508,0.419,0.602,0.199,0.136,0.288,24,FALSE,FALSE
 03062,Daya Vieja,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03063,Dénia,Alacant/Alicante,2018,TRUE,2015,,reports,,0.244,0.189,0.302,0.103,0.0781,0.133,76,FALSE,FALSE
+03063,Dénia,Alacant/Alicante,2018,TRUE,2015,,reports,,0.261,0.195,0.324,0.112,0.0801,0.145,76,FALSE,FALSE
 03064,Dolores,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03065,Elche/Elx,Alacant/Alicante,2018,TRUE,2015,,reports,,0.251,0.208,0.303,0.0943,0.0735,0.12,115,FALSE,FALSE
-03066,Elda,Alacant/Alicante,2018,TRUE,2018,,reports,,0.234,0.174,0.304,0.0839,0.0578,0.118,21,FALSE,FALSE
+03065,Elche/Elx,Alacant/Alicante,2018,TRUE,2015,,reports,,0.254,0.21,0.312,0.0947,0.0751,0.124,115,FALSE,FALSE
+03066,Elda,Alacant/Alicante,2018,TRUE,2018,,reports,,0.249,0.195,0.309,0.0901,0.0655,0.121,21,FALSE,FALSE
 03067,Facheca,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03068,Famorca,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03069,Finestrat,Alacant/Alicante,2018,TRUE,2015,,reports,,0.313,0.221,0.39,0.108,0.0675,0.146,19,FALSE,FALSE
+03069,Finestrat,Alacant/Alicante,2018,TRUE,2015,,reports,,0.332,0.247,0.416,0.117,0.0754,0.164,19,FALSE,FALSE
 03070,Formentera del Segura,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03071,Gata de Gorgos,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03072,Gaianes,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03073,Gorga,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03074,Granja de Rocamora,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03075,el Castell de Guadalest,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03076,Guardamar del Segura,Alacant/Alicante,2018,TRUE,2017,,reports,,0.439,0.366,0.511,0.168,0.127,0.222,20,FALSE,FALSE
+03076,Guardamar del Segura,Alacant/Alicante,2018,TRUE,2017,,reports,,0.469,0.394,0.545,0.189,0.138,0.254,20,FALSE,FALSE
 03077,el Fondó de les Neus/Hondón de las Nieves,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03078,Hondón de los Frailes,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03079,Ibi,Alacant/Alicante,2018,TRUE,2018,,reports,,0.224,0.152,0.323,0.0692,0.04,0.115,7,TRUE,FALSE
+03079,Ibi,Alacant/Alicante,2018,TRUE,2018,,reports,,0.217,0.137,0.282,0.0648,0.0351,0.0951,7,TRUE,FALSE
 03080,Jacarilla,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03081,Xaló,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03082,Jávea/Xàbia,Alacant/Alicante,2018,TRUE,2014,,reports,,0.263,0.205,0.326,0.112,0.0845,0.143,25,FALSE,FALSE
+03082,Jávea/Xàbia,Alacant/Alicante,2018,TRUE,2014,,reports,,0.289,0.227,0.356,0.125,0.0948,0.158,25,FALSE,FALSE
 03083,Jijona/Xixona,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03084,Lorcha/l'Orxa,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03085,Llíber,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03086,Millena,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03088,Monforte del Cid,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03089,Monóvar/Monòver,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03090,Mutxamel,Alacant/Alicante,2018,TRUE,2015,,reports,,0.299,0.23,0.359,0.12,0.0871,0.154,20,FALSE,FALSE
+03090,Mutxamel,Alacant/Alicante,2018,TRUE,2015,,reports,,0.312,0.248,0.382,0.126,0.0925,0.166,20,FALSE,FALSE
 03091,Murla,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03092,Muro de Alcoy,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03093,Novelda,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03094,la Nucia,Alacant/Alicante,2018,TRUE,2015,,reports,,0.318,0.245,0.387,0.137,0.0995,0.177,21,FALSE,FALSE
-03095,Ondara,Alacant/Alicante,2018,TRUE,2016,,reports,,0.23,0.0862,0.39,0.0846,0.0273,0.161,0,TRUE,FALSE
+03094,la Nucia,Alacant/Alicante,2018,TRUE,2015,,reports,,0.307,0.221,0.38,0.132,0.0887,0.17,21,FALSE,FALSE
+03095,Ondara,Alacant/Alicante,2018,TRUE,2016,,reports,,0.235,0.109,0.452,0.0886,0.0358,0.206,0,TRUE,FALSE
 03096,Onil,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03097,Orba,Alacant/Alicante,2018,TRUE,2015,,reports,,0.341,0.159,0.522,0.0677,0.0215,0.148,0,TRUE,FALSE
+03097,Orba,Alacant/Alicante,2018,TRUE,2015,,reports,,0.438,0.231,0.605,0.105,0.0322,0.201,0,TRUE,FALSE
 03098,Orxeta,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03099,Orihuela,Alacant/Alicante,2018,TRUE,2014,,reports,,0.169,0.119,0.227,0.039,0.0256,0.0565,28,FALSE,FALSE
+03099,Orihuela,Alacant/Alicante,2018,TRUE,2014,,reports,,0.185,0.137,0.238,0.0429,0.0293,0.0609,28,FALSE,FALSE
 03100,Parcent,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03101,Pedreguer,Alacant/Alicante,2018,TRUE,2015,,reports,,0.481,0.378,0.567,0.208,0.139,0.275,7,TRUE,FALSE
-03102,Pego,Alacant/Alicante,2018,TRUE,2015,,reports,,0.383,0.279,0.487,0.104,0.0591,0.158,6,TRUE,FALSE
+03101,Pedreguer,Alacant/Alicante,2018,TRUE,2015,,reports,,0.48,0.355,0.569,0.206,0.126,0.287,7,TRUE,FALSE
+03102,Pego,Alacant/Alicante,2018,TRUE,2015,,reports,,0.396,0.305,0.517,0.107,0.0643,0.177,6,TRUE,FALSE
 03103,Penàguila,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03104,Petrer,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03105,el Pinós/Pinoso,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03106,Planes,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03107,Polop,Alacant/Alicante,2018,TRUE,2015,,reports,,0.279,0.186,0.382,0.0707,0.0381,0.115,4,TRUE,FALSE
+03107,Polop,Alacant/Alicante,2018,TRUE,2015,,reports,,0.294,0.191,0.406,0.0768,0.0373,0.127,4,TRUE,FALSE
 03109,Rafal,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03110,el Ràfol d'Almúnia,Alacant/Alicante,2018,TRUE,2015,,reports,,0.419,0.218,0.618,0.121,0.0466,0.235,0,TRUE,FALSE
-03111,Redován,Alacant/Alicante,2018,TRUE,2017,,reports,,0.288,0.141,0.432,0.113,0.0448,0.194,2,TRUE,TRUE
+03110,el Ràfol d'Almúnia,Alacant/Alicante,2018,TRUE,2015,,reports,,0.419,0.225,0.619,0.121,0.0476,0.234,0,TRUE,FALSE
+03111,Redován,Alacant/Alicante,2018,TRUE,2017,,reports,,0.317,0.158,0.462,0.127,0.0516,0.224,2,TRUE,TRUE
 03112,Relleu,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03113,Rojales,Alacant/Alicante,2018,TRUE,2014,,reports,,0.384,0.31,0.452,0.19,0.144,0.233,39,FALSE,FALSE
+03113,Rojales,Alacant/Alicante,2018,TRUE,2014,,reports,,0.424,0.356,0.495,0.215,0.17,0.27,39,FALSE,FALSE
 03114,la Romana,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03115,Sagra,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03116,Salinas,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03117,Sanet y Negrals,Alacant/Alicante,2018,TRUE,2018,,reports,,0.448,0.26,0.597,0.137,0.0558,0.236,1,TRUE,TRUE
-03118,San Fulgencio,Alacant/Alicante,2018,TRUE,2014,,reports,,0.301,0.187,0.425,0.142,0.0804,0.215,3,TRUE,FALSE
-03119,Sant Joan d'Alacant,Alacant/Alicante,2018,TRUE,2015,,reports,,0.253,0.192,0.32,0.174,0.129,0.225,28,FALSE,FALSE
+03117,Sanet y Negrals,Alacant/Alicante,2018,TRUE,2018,,reports,,0.394,0.215,0.553,0.11,0.0433,0.2,1,TRUE,TRUE
+03118,San Fulgencio,Alacant/Alicante,2018,TRUE,2014,,reports,,0.29,0.186,0.402,0.134,0.0773,0.202,3,TRUE,FALSE
+03119,Sant Joan d'Alacant,Alacant/Alicante,2018,TRUE,2015,,reports,,0.259,0.186,0.339,0.177,0.124,0.237,28,FALSE,FALSE
 03120,San Miguel de Salinas,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03121,Santa Pola,Alacant/Alicante,2018,TRUE,2015,,reports,,0.272,0.206,0.342,0.0629,0.0449,0.0849,22,FALSE,FALSE
-03122,San Vicente del Raspeig/Sant Vicent del Raspeig,Alacant/Alicante,2018,TRUE,2015,,reports,,0.319,0.267,0.37,0.171,0.14,0.205,55,FALSE,FALSE
+03121,Santa Pola,Alacant/Alicante,2018,TRUE,2015,,reports,,0.291,0.224,0.352,0.0683,0.0488,0.0905,22,FALSE,FALSE
+03122,San Vicente del Raspeig/Sant Vicent del Raspeig,Alacant/Alicante,2018,TRUE,2015,,reports,,0.314,0.257,0.385,0.167,0.132,0.211,55,FALSE,FALSE
 03123,Sax,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03124,Sella,Alacant/Alicante,2018,TRUE,2018,,reports,,0.122,0.0491,0.222,0.122,0.0491,0.222,3,TRUE,TRUE
-03125,Senija,Alacant/Alicante,2018,TRUE,2015,,reports,,0.0887,0.0136,0.249,0.118,0.031,0.256,1,TRUE,TRUE
+03124,Sella,Alacant/Alicante,2018,TRUE,2018,,reports,,0.135,0.057,0.262,0.135,0.057,0.262,3,TRUE,TRUE
+03125,Senija,Alacant/Alicante,2018,TRUE,2015,,reports,,0.106,0.0143,0.297,0.137,0.037,0.351,1,TRUE,TRUE
 03127,Tàrbena,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03128,Teulada,Alacant/Alicante,2018,TRUE,2014,,reports,,0.383,0.318,0.447,0.188,0.147,0.23,35,FALSE,FALSE
+03128,Teulada,Alacant/Alicante,2018,TRUE,2014,,reports,,0.379,0.317,0.434,0.185,0.145,0.222,35,FALSE,FALSE
 03129,Tibi,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03130,Tollos,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03131,Tormos,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03132,Torremanzanas/la Torre de les Maçanes,Alacant/Alicante,2018,TRUE,2018,,reports,,0.537,0.443,0.614,0.176,0.105,0.262,17,FALSE,FALSE
-03133,Torrevieja,Alacant/Alicante,2018,TRUE,2015,,reports,,0.162,0.129,0.204,0.0629,0.0465,0.083,48,FALSE,FALSE
+03132,Torremanzanas/la Torre de les Maçanes,Alacant/Alicante,2018,TRUE,2018,,reports,,0.53,0.431,0.604,0.17,0.0972,0.236,17,FALSE,FALSE
+03133,Torrevieja,Alacant/Alicante,2018,TRUE,2015,,reports,,0.173,0.129,0.232,0.0678,0.0487,0.0951,48,FALSE,FALSE
 03134,la Vall d'Alcalà,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03135,la Vall d'Ebo,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03136,Vall de Gallinera,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03137,la Vall de Laguar,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03138,el Verger,Alacant/Alicante,2018,TRUE,2015,,reports,,0.158,0.0655,0.278,0.0686,0.0262,0.129,0,TRUE,FALSE
-03139,Villajoyosa/la Vila Joiosa,Alacant/Alicante,2018,TRUE,2015,,reports,,0.293,0.21,0.383,0.0769,0.0503,0.114,7,TRUE,FALSE
+03138,el Verger,Alacant/Alicante,2018,TRUE,2015,,reports,,0.147,0.065,0.248,0.0633,0.0264,0.112,0,TRUE,FALSE
+03139,Villajoyosa/la Vila Joiosa,Alacant/Alicante,2018,TRUE,2015,,reports,,0.314,0.206,0.427,0.0846,0.0482,0.13,7,TRUE,FALSE
 03140,Villena,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-03901,els Poblets,Alacant/Alicante,2018,TRUE,2015,,reports,,0.404,0.276,0.535,0.269,0.176,0.379,7,TRUE,FALSE
-03902,Pilar de la Horadada,Alacant/Alicante,2018,TRUE,2018,,reports,,0.261,0.169,0.361,0.0726,0.0404,0.11,8,TRUE,FALSE
+03901,els Poblets,Alacant/Alicante,2018,TRUE,2015,,reports,,0.35,0.248,0.452,0.227,0.155,0.303,7,TRUE,FALSE
+03902,Pilar de la Horadada,Alacant/Alicante,2018,TRUE,2018,,reports,,0.28,0.175,0.382,0.0795,0.0438,0.124,8,TRUE,FALSE
 03903,Los Montesinos,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 03904,San Isidro,Alacant/Alicante,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04001,Abla,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -290,7 +290,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 04010,Alhabia,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04011,Alhama de Almería,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04012,Alicún,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-04013,Almería,Almería,2018,TRUE,2018,,reports,,0.212,0.142,0.288,0.0448,0.0261,0.0671,86,FALSE,FALSE
+04013,Almería,Almería,2018,TRUE,2018,,reports,,0.196,0.135,0.27,0.0404,0.023,0.0594,86,FALSE,FALSE
 04014,Almócita,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04015,Alsodux,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04016,Antas,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -337,9 +337,9 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 04061,Lúcar,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04062,Macael,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04063,María,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-04064,Mojácar,Almería,2018,TRUE,2015,,reports,,0.351,0.26,0.464,0.0818,0.0487,0.131,48,FALSE,FALSE
+04064,Mojácar,Almería,2018,TRUE,2015,,reports,,0.354,0.266,0.447,0.0813,0.0528,0.124,48,FALSE,FALSE
 04065,Nacimiento,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-04066,Níjar,Almería,2018,TRUE,2017,,reports,,0.29,0.201,0.42,0.0891,0.0487,0.16,39,FALSE,FALSE
+04066,Níjar,Almería,2018,TRUE,2017,,reports,,0.276,0.175,0.401,0.081,0.0403,0.149,39,FALSE,FALSE
 04067,Ohanes,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04068,Olula de Castro,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04069,Olula del Río,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -348,7 +348,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 04072,Partaloa,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04073,Paterna del Río,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04074,Pechina,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-04075,Pulpí,Almería,2018,TRUE,2018,,reports,,0.306,0.202,0.425,0.0963,0.0512,0.163,15,FALSE,FALSE
+04075,Pulpí,Almería,2018,TRUE,2018,,reports,,0.266,0.167,0.375,0.0763,0.0404,0.129,15,FALSE,FALSE
 04076,Purchena,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04077,Rágol,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 04078,Rioja,Almería,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -794,293 +794,293 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 06901,Valdelacalzada,Badajoz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 06902,Pueblonuevo del Guadiana,Badajoz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 06903,Guadiana,Badajoz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07001,Alaró,Mallorca,2018,TRUE,2015,,reports,,0.262,0.123,0.406,0.0776,0.022,0.157,0,TRUE,FALSE
-07002,Alaior,Menorca,2018,TRUE,2017,,reports,,0.422,0.345,0.49,0.149,0.0981,0.208,584,FALSE,FALSE
-07003,Alcúdia,Mallorca,2018,TRUE,2015,,reports,,0.203,0.144,0.292,0.0613,0.0392,0.098,9,TRUE,FALSE
-07004,Algaida,Mallorca,2018,TRUE,2016,,reports,,0.486,0.407,0.566,0.166,0.108,0.241,15,FALSE,FALSE
-07005,Andratx,Mallorca,2018,TRUE,2015,,reports,,0.579,0.521,0.633,0.225,0.17,0.283,41,FALSE,FALSE
-07006,Artà,Mallorca,2018,TRUE,2018,,reports,,0.434,0.36,0.507,0.125,0.0811,0.174,10,FALSE,FALSE
+07001,Alaró,Mallorca,2018,TRUE,2015,,reports,,0.283,0.131,0.428,0.0888,0.0231,0.179,0,TRUE,FALSE
+07002,Alaior,Menorca,2018,TRUE,2017,,reports,,0.449,0.384,0.524,0.167,0.115,0.235,584,FALSE,FALSE
+07003,Alcúdia,Mallorca,2018,TRUE,2015,,reports,,0.194,0.13,0.279,0.0574,0.0352,0.0928,9,TRUE,FALSE
+07004,Algaida,Mallorca,2018,TRUE,2016,,reports,,0.532,0.444,0.604,0.205,0.131,0.276,15,FALSE,FALSE
+07005,Andratx,Mallorca,2018,TRUE,2015,,reports,,0.597,0.543,0.64,0.245,0.183,0.295,41,FALSE,FALSE
+07006,Artà,Mallorca,2018,TRUE,2018,,reports,,0.444,0.363,0.516,0.128,0.0817,0.18,10,FALSE,FALSE
 07007,Banyalbufar,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07008,Binissalem,Mallorca,2018,TRUE,2015,,reports,,0.334,0.228,0.457,0.128,0.068,0.213,3,TRUE,FALSE
-07009,Búger,Mallorca,2018,TRUE,2018,,reports,,0.409,0.235,0.573,0.146,0.0526,0.278,1,TRUE,TRUE
-07010,Bunyola,Mallorca,2018,TRUE,2014,,reports,,0.504,0.43,0.595,0.186,0.127,0.265,16,FALSE,FALSE
-07011,Calvià,Mallorca,2018,TRUE,2014,,reports,,0.333,0.279,0.407,0.112,0.0854,0.149,49,FALSE,FALSE
-07012,Campanet,Mallorca,2018,TRUE,2016,,reports,,0.341,0.194,0.472,0.0774,0.0289,0.136,1,TRUE,TRUE
-07013,Campos,Mallorca,2018,TRUE,2017,,reports,,0.388,0.306,0.47,0.121,0.0745,0.173,15,FALSE,FALSE
-07014,Capdepera,Mallorca,2018,TRUE,2016,,reports,,0.401,0.312,0.473,0.137,0.0908,0.183,15,FALSE,FALSE
-07015,Ciutadella de Menorca,Menorca,2018,TRUE,2015,,reports,,0.28,0.217,0.348,0.0651,0.0443,0.0904,56,FALSE,FALSE
+07008,Binissalem,Mallorca,2018,TRUE,2015,,reports,,0.362,0.227,0.478,0.144,0.0671,0.235,3,TRUE,FALSE
+07009,Búger,Mallorca,2018,TRUE,2018,,reports,,0.423,0.246,0.566,0.151,0.0567,0.255,1,TRUE,TRUE
+07010,Bunyola,Mallorca,2018,TRUE,2014,,reports,,0.52,0.444,0.592,0.197,0.131,0.266,16,FALSE,FALSE
+07011,Calvià,Mallorca,2018,TRUE,2014,,reports,,0.348,0.279,0.415,0.119,0.0861,0.154,49,FALSE,FALSE
+07012,Campanet,Mallorca,2018,TRUE,2016,,reports,,0.385,0.256,0.497,0.0951,0.0456,0.153,1,TRUE,TRUE
+07013,Campos,Mallorca,2018,TRUE,2017,,reports,,0.396,0.305,0.486,0.125,0.0761,0.185,15,FALSE,FALSE
+07014,Capdepera,Mallorca,2018,TRUE,2016,,reports,,0.413,0.331,0.487,0.143,0.0997,0.188,15,FALSE,FALSE
+07015,Ciutadella de Menorca,Menorca,2018,TRUE,2015,,reports,,0.287,0.229,0.346,0.0662,0.0464,0.0918,56,FALSE,FALSE
 07016,Consell,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 07017,Costitx,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 07018,Deià,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 07019,Escorca,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07020,Esporles,Mallorca,2018,TRUE,2014,,reports,,0.492,0.413,0.572,0.156,0.106,0.224,18,FALSE,FALSE
+07020,Esporles,Mallorca,2018,TRUE,2014,,reports,,0.535,0.456,0.603,0.192,0.132,0.258,18,FALSE,FALSE
 07021,Estellencs,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07022,Felanitx,Mallorca,2018,TRUE,2015,,reports,,0.359,0.285,0.415,0.129,0.0873,0.169,20,FALSE,FALSE
+07022,Felanitx,Mallorca,2018,TRUE,2015,,reports,,0.385,0.32,0.449,0.145,0.102,0.195,20,FALSE,FALSE
 07023,Ferreries,Menorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07024,Formentera,Eivissa i Formentera,2018,TRUE,2017,,reports,,0.409,0.265,0.555,0.0998,0.0454,0.182,11,FALSE,FALSE
+07024,Formentera,Eivissa i Formentera,2018,TRUE,2017,,reports,,0.489,0.348,0.61,0.145,0.0708,0.245,11,FALSE,FALSE
 07025,Fornalutx,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07026,Eivissa,Eivissa i Formentera,2018,TRUE,2015,,reports,,0.245,0.16,0.369,0.159,0.0994,0.25,11,FALSE,FALSE
-07027,Inca,Mallorca,2018,TRUE,2015,,reports,,0.356,0.273,0.419,0.137,0.0886,0.18,36,FALSE,FALSE
+07026,Eivissa,Eivissa i Formentera,2018,TRUE,2015,,reports,,0.233,0.139,0.34,0.151,0.086,0.229,11,FALSE,FALSE
+07027,Inca,Mallorca,2018,TRUE,2015,,reports,,0.387,0.322,0.448,0.156,0.111,0.197,36,FALSE,FALSE
 07028,Lloret de Vistalegre,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07029,Lloseta,Mallorca,2018,TRUE,2015,,reports,,0.29,0.158,0.434,0.115,0.0449,0.211,1,TRUE,TRUE
+07029,Lloseta,Mallorca,2018,TRUE,2015,,reports,,0.311,0.175,0.441,0.124,0.0528,0.214,1,TRUE,TRUE
 07030,Llubí,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07031,Llucmajor,Mallorca,2018,TRUE,2015,,reports,,0.395,0.329,0.461,0.132,0.0944,0.175,30,FALSE,FALSE
-07032,Maó-Mahón,Menorca,2018,TRUE,2015,,reports,,0.149,0.101,0.19,0.0487,0.0295,0.0662,29,FALSE,FALSE
-07033,Manacor,Mallorca,2018,TRUE,2017,,reports,,0.344,0.286,0.41,0.0914,0.0658,0.128,41,FALSE,FALSE
+07031,Llucmajor,Mallorca,2018,TRUE,2015,,reports,,0.426,0.359,0.496,0.151,0.108,0.199,30,FALSE,FALSE
+07032,Maó-Mahón,Menorca,2018,TRUE,2015,,reports,,0.14,0.0944,0.185,0.0446,0.0267,0.066,29,FALSE,FALSE
+07033,Manacor,Mallorca,2018,TRUE,2017,,reports,,0.368,0.299,0.428,0.102,0.07,0.133,41,FALSE,FALSE
 07034,Mancor de la Vall,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 07035,Maria de la Salut,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07036,Marratxí,Mallorca,2018,TRUE,2014,,reports,,0.352,0.294,0.411,0.179,0.138,0.223,61,FALSE,FALSE
-07037,Es Mercadal,Menorca,2018,TRUE,2018,,reports,,0.377,0.282,0.48,0.0899,0.0518,0.143,25,FALSE,FALSE
-07038,Montuïri,Mallorca,2018,TRUE,2017,,reports,,0.405,0.208,0.592,0.114,0.034,0.254,0,TRUE,FALSE
-07039,Muro,Mallorca,2018,TRUE,2016,,reports,,0.276,0.181,0.379,0.0598,0.0313,0.0989,7,TRUE,FALSE
-07040,Palma,Mallorca,2018,TRUE,2014,,reports,,0.218,0.18,0.264,0.105,0.0832,0.132,250,FALSE,FALSE
-07041,Petra,Mallorca,2018,TRUE,2018,,reports,,0.3,0.169,0.453,0.142,0.0453,0.283,1,TRUE,TRUE
-07042,Pollença,Mallorca,2018,TRUE,2016,,reports,,0.406,0.342,0.484,0.108,0.0773,0.153,24,FALSE,FALSE
-07043,Porreres,Mallorca,2018,TRUE,2017,,reports,,0.39,0.293,0.493,0.223,0.119,0.337,6,TRUE,FALSE
-07044,Sa Pobla,Mallorca,2018,TRUE,2018,,reports,,0.323,0.19,0.479,0.0661,0.0277,0.123,2,TRUE,TRUE
-07045,Puigpunyent,Mallorca,2018,TRUE,2017,,reports,,0.615,0.534,0.691,0.236,0.159,0.324,11,FALSE,FALSE
-07046,Sant Antoni de Portmany,Eivissa i Formentera,2018,TRUE,2016,,reports,,0.367,0.259,0.459,0.102,0.0561,0.15,21,FALSE,FALSE
-07047,Sencelles,Mallorca,2018,TRUE,2017,,reports,,0.38,0.195,0.547,0.112,0.0329,0.228,0,TRUE,FALSE
-07048,Sant Josep de sa Talaia,Eivissa i Formentera,2018,TRUE,2016,,reports,,0.326,0.246,0.398,0.108,0.0652,0.153,17,FALSE,FALSE
+07036,Marratxí,Mallorca,2018,TRUE,2014,,reports,,0.366,0.304,0.416,0.188,0.143,0.229,61,FALSE,FALSE
+07037,Es Mercadal,Menorca,2018,TRUE,2018,,reports,,0.399,0.299,0.506,0.1,0.056,0.155,25,FALSE,FALSE
+07038,Montuïri,Mallorca,2018,TRUE,2017,,reports,,0.386,0.21,0.573,0.102,0.0326,0.218,0,TRUE,FALSE
+07039,Muro,Mallorca,2018,TRUE,2016,,reports,,0.266,0.186,0.353,0.0556,0.0326,0.0809,7,TRUE,FALSE
+07040,Palma,Mallorca,2018,TRUE,2014,,reports,,0.229,0.182,0.275,0.111,0.0854,0.138,250,FALSE,FALSE
+07041,Petra,Mallorca,2018,TRUE,2018,,reports,,0.34,0.208,0.465,0.169,0.0677,0.304,1,TRUE,TRUE
+07042,Pollença,Mallorca,2018,TRUE,2016,,reports,,0.379,0.311,0.462,0.0944,0.0641,0.135,24,FALSE,FALSE
+07043,Porreres,Mallorca,2018,TRUE,2017,,reports,,0.412,0.287,0.529,0.24,0.126,0.361,6,TRUE,FALSE
+07044,Sa Pobla,Mallorca,2018,TRUE,2018,,reports,,0.341,0.213,0.508,0.0728,0.0327,0.149,2,TRUE,TRUE
+07045,Puigpunyent,Mallorca,2018,TRUE,2017,,reports,,0.606,0.514,0.679,0.226,0.143,0.309,11,FALSE,FALSE
+07046,Sant Antoni de Portmany,Eivissa i Formentera,2018,TRUE,2016,,reports,,0.392,0.279,0.498,0.115,0.0611,0.188,21,FALSE,FALSE
+07047,Sencelles,Mallorca,2018,TRUE,2017,,reports,,0.425,0.264,0.564,0.139,0.0544,0.254,0,TRUE,FALSE
+07048,Sant Josep de sa Talaia,Eivissa i Formentera,2018,TRUE,2016,,reports,,0.323,0.235,0.415,0.107,0.0633,0.171,17,FALSE,FALSE
 07049,Sant Joan,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07050,Sant Joan de Labritja,Eivissa i Formentera,2018,TRUE,2017,,reports,,0.418,0.253,0.547,0.117,0.044,0.206,3,TRUE,FALSE
-07051,Sant Llorenç des Cardassar,Mallorca,2018,TRUE,2015,,reports,,0.355,0.259,0.472,0.121,0.0693,0.209,5,TRUE,FALSE
-07052,Sant Lluís,Menorca,2018,TRUE,2018,,reports,,0.293,0.216,0.416,0.0973,0.0644,0.161,11,FALSE,FALSE
+07050,Sant Joan de Labritja,Eivissa i Formentera,2018,TRUE,2017,,reports,,0.461,0.27,0.594,0.146,0.0475,0.252,3,TRUE,FALSE
+07051,Sant Llorenç des Cardassar,Mallorca,2018,TRUE,2015,,reports,,0.383,0.282,0.497,0.136,0.0763,0.218,5,TRUE,FALSE
+07052,Sant Lluís,Menorca,2018,TRUE,2018,,reports,,0.299,0.21,0.38,0.0993,0.062,0.137,11,FALSE,FALSE
 07053,Santa Eugènia,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07054,Santa Eulària des Riu,Eivissa i Formentera,2018,TRUE,2015,,reports,,0.366,0.255,0.467,0.124,0.0655,0.198,19,FALSE,FALSE
-07055,Santa Margalida,Mallorca,2018,TRUE,2015,,reports,,0.312,0.21,0.409,0.0843,0.046,0.138,5,TRUE,FALSE
-07056,Santa María del Camí,Mallorca,2018,TRUE,2014,,reports,,0.434,0.33,0.527,0.158,0.0892,0.227,9,TRUE,TRUE
-07057,Santanyí,Mallorca,2018,TRUE,2017,,reports,,0.463,0.384,0.527,0.163,0.113,0.213,24,FALSE,FALSE
-07058,Selva,Mallorca,2018,TRUE,2015,,reports,,0.365,0.249,0.48,0.115,0.0537,0.194,3,TRUE,TRUE
+07054,Santa Eulària des Riu,Eivissa i Formentera,2018,TRUE,2015,,reports,,0.374,0.284,0.477,0.129,0.0803,0.204,19,FALSE,FALSE
+07055,Santa Margalida,Mallorca,2018,TRUE,2015,,reports,,0.328,0.246,0.433,0.0911,0.0548,0.147,5,TRUE,FALSE
+07056,Santa María del Camí,Mallorca,2018,TRUE,2014,,reports,,0.447,0.344,0.538,0.164,0.0995,0.242,9,TRUE,TRUE
+07057,Santanyí,Mallorca,2018,TRUE,2017,,reports,,0.494,0.422,0.568,0.185,0.132,0.252,24,FALSE,FALSE
+07058,Selva,Mallorca,2018,TRUE,2015,,reports,,0.362,0.26,0.478,0.109,0.0582,0.187,3,TRUE,TRUE
 07059,ses Salines,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07060,Sineu,Mallorca,2018,TRUE,2018,,reports,,0.315,0.175,0.448,0.126,0.0448,0.235,2,TRUE,TRUE
-07061,Sóller,Mallorca,2018,TRUE,2015,,reports,,0.364,0.295,0.433,0.107,0.0708,0.154,11,FALSE,FALSE
-07062,Son Servera,Mallorca,2018,TRUE,2015,,reports,,0.309,0.199,0.426,0.115,0.0621,0.187,5,TRUE,FALSE
+07060,Sineu,Mallorca,2018,TRUE,2018,,reports,,0.391,0.279,0.5,0.188,0.0962,0.294,2,TRUE,TRUE
+07061,Sóller,Mallorca,2018,TRUE,2015,,reports,,0.391,0.317,0.464,0.12,0.0769,0.17,11,FALSE,FALSE
+07062,Son Servera,Mallorca,2018,TRUE,2015,,reports,,0.327,0.201,0.444,0.125,0.0581,0.199,5,TRUE,FALSE
 07063,Valldemossa,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07064,es Castell,Menorca,2018,TRUE,2016,,reports,,0.348,0.244,0.445,0.124,0.0734,0.18,14,FALSE,FALSE
+07064,es Castell,Menorca,2018,TRUE,2016,,reports,,0.392,0.281,0.521,0.151,0.0927,0.241,14,FALSE,FALSE
 07065,Vilafranca de Bonany,Mallorca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-07901,Ariany,Mallorca,2018,TRUE,2018,,reports,,0.613,0.51,0.706,0.272,0.163,0.407,7,TRUE,FALSE
-07902,Es Migjorn Gran,Menorca,2018,TRUE,2018,,reports,,0.432,0.331,0.527,0.11,0.062,0.171,9,TRUE,FALSE
-08001,Abrera,Barcelona,2018,TRUE,2015,,reports,,0.167,0.109,0.233,0.0767,0.0474,0.113,7,TRUE,FALSE
+07901,Ariany,Mallorca,2018,TRUE,2018,,reports,,0.645,0.545,0.749,0.318,0.197,0.472,7,TRUE,FALSE
+07902,Es Migjorn Gran,Menorca,2018,TRUE,2018,,reports,,0.476,0.349,0.592,0.139,0.0705,0.235,9,TRUE,FALSE
+08001,Abrera,Barcelona,2018,TRUE,2015,,reports,,0.171,0.109,0.243,0.0788,0.0471,0.119,7,TRUE,FALSE
 08002,Aguilar de Segarra,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08003,Alella,Barcelona,2018,TRUE,2014,,reports,,0.224,0.133,0.331,0.0897,0.0503,0.137,6,TRUE,FALSE
+08003,Alella,Barcelona,2018,TRUE,2014,,reports,,0.23,0.14,0.324,0.0917,0.0528,0.136,6,TRUE,FALSE
 08004,Alpens,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08005,L'Ametlla del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.279,0.201,0.357,0.138,0.0942,0.183,11,FALSE,FALSE
-08006,Arenys de Mar,Barcelona,2018,TRUE,2015,,reports,,0.291,0.203,0.376,0.19,0.128,0.258,10,FALSE,FALSE
-08007,Arenys de Munt,Barcelona,2018,TRUE,2014,,reports,,0.223,0.157,0.3,0.0526,0.0331,0.0777,8,TRUE,FALSE
+08005,L'Ametlla del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.273,0.198,0.344,0.136,0.0946,0.176,11,FALSE,FALSE
+08006,Arenys de Mar,Barcelona,2018,TRUE,2015,,reports,,0.285,0.202,0.354,0.185,0.125,0.239,10,FALSE,FALSE
+08007,Arenys de Munt,Barcelona,2018,TRUE,2014,,reports,,0.242,0.16,0.323,0.0593,0.0345,0.0913,8,TRUE,FALSE
 08008,Argençola,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08009,Argentona,Barcelona,2018,TRUE,2014,,reports,,0.212,0.142,0.296,0.0628,0.0385,0.095,8,TRUE,FALSE
-08010,Artés,Barcelona,2018,TRUE,2015,,reports,,0.339,0.226,0.442,0.12,0.0567,0.191,5,TRUE,FALSE
+08009,Argentona,Barcelona,2018,TRUE,2014,,reports,,0.223,0.159,0.303,0.0672,0.0439,0.0983,8,TRUE,FALSE
+08010,Artés,Barcelona,2018,TRUE,2015,,reports,,0.326,0.218,0.433,0.112,0.0561,0.192,5,TRUE,FALSE
 08011,Avià,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08012,Avinyó,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08013,Avinyonet del Penedès,Barcelona,2018,TRUE,2014,,reports,,0.281,0.17,0.408,0.0666,0.0272,0.124,1,TRUE,TRUE
+08013,Avinyonet del Penedès,Barcelona,2018,TRUE,2014,,reports,,0.294,0.18,0.422,0.0708,0.0288,0.144,1,TRUE,TRUE
 08014,Aiguafreda,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08015,Badalona,Barcelona,2018,TRUE,2014,,reports,,0.19,0.159,0.229,0.123,0.102,0.15,213,FALSE,FALSE
+08015,Badalona,Barcelona,2018,TRUE,2014,,reports,,0.2,0.162,0.236,0.129,0.104,0.153,213,FALSE,FALSE
 08016,Bagà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08017,Balenyà,Barcelona,2018,TRUE,2018,,reports,,0.35,0.242,0.436,0.0825,0.0404,0.13,5,TRUE,FALSE
-08018,Balsareny,Barcelona,2018,TRUE,2015,,reports,,0.281,0.186,0.371,0.0642,0.031,0.108,2,TRUE,TRUE
-08019,Barcelona,Barcelona,2018,TRUE,2014,,reports,,0.0907,0.0713,0.115,0.0751,0.059,0.0955,1166,FALSE,FALSE
-08020,Begues,Barcelona,2018,TRUE,2015,,reports,,0.25,0.188,0.326,0.0659,0.0392,0.107,9,TRUE,FALSE
+08017,Balenyà,Barcelona,2018,TRUE,2018,,reports,,0.361,0.263,0.462,0.0887,0.0458,0.145,5,TRUE,FALSE
+08018,Balsareny,Barcelona,2018,TRUE,2015,,reports,,0.289,0.197,0.392,0.0681,0.0323,0.119,2,TRUE,TRUE
+08019,Barcelona,Barcelona,2018,TRUE,2014,,reports,,0.0971,0.0762,0.115,0.0804,0.0631,0.0956,1166,FALSE,FALSE
+08020,Begues,Barcelona,2018,TRUE,2015,,reports,,0.269,0.187,0.367,0.0748,0.0403,0.128,9,TRUE,FALSE
 08021,Bellprat,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08022,Berga,Barcelona,2018,TRUE,2014,,reports,,0.389,0.335,0.443,0.134,0.0992,0.168,79,FALSE,FALSE
-08023,Bigues i Riells,Barcelona,2018,TRUE,2014,,reports,,0.376,0.303,0.445,0.15,0.109,0.196,19,FALSE,FALSE
+08022,Berga,Barcelona,2018,TRUE,2014,,reports,,0.382,0.334,0.44,0.13,0.1,0.168,79,FALSE,FALSE
+08023,Bigues i Riells,Barcelona,2018,TRUE,2014,,reports,,0.367,0.309,0.425,0.145,0.113,0.183,19,FALSE,FALSE
 08024,Borredà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08025,El Bruc,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08026,El Brull,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08027,Les Cabanyes,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08028,Cabrera d'Anoia,Barcelona,2018,TRUE,2016,,reports,,0.421,0.312,0.54,0.131,0.075,0.216,13,FALSE,FALSE
-08029,Cabrera de Mar,Barcelona,2018,TRUE,2014,,reports,,0.178,0.105,0.268,0.0802,0.045,0.127,4,TRUE,FALSE
-08030,Cabrils,Barcelona,2018,TRUE,2015,,reports,,0.325,0.25,0.393,0.186,0.139,0.229,28,FALSE,FALSE
+08028,Cabrera d'Anoia,Barcelona,2018,TRUE,2016,,reports,,0.48,0.369,0.589,0.178,0.0991,0.284,13,FALSE,FALSE
+08029,Cabrera de Mar,Barcelona,2018,TRUE,2014,,reports,,0.162,0.0918,0.236,0.0722,0.0394,0.108,4,TRUE,FALSE
+08030,Cabrils,Barcelona,2018,TRUE,2015,,reports,,0.374,0.292,0.456,0.22,0.166,0.277,28,FALSE,FALSE
 08031,Calaf,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08032,Caldes d'Estrac,Barcelona,2018,TRUE,2015,,reports,,0.277,0.132,0.474,0.252,0.118,0.435,2,TRUE,TRUE
-08033,Caldes de Montbui,Barcelona,2018,TRUE,2015,,reports,,0.456,0.414,0.495,0.198,0.165,0.232,226,FALSE,FALSE
-08034,Calders,Barcelona,2018,TRUE,2018,,reports,,0.348,0.205,0.472,0.0838,0.0302,0.155,2,TRUE,TRUE
-08035,Calella,Barcelona,2018,TRUE,2014,,reports,,0.264,0.204,0.336,0.0956,0.069,0.129,15,FALSE,FALSE
+08032,Caldes d'Estrac,Barcelona,2018,TRUE,2015,,reports,,0.271,0.113,0.408,0.246,0.102,0.372,2,TRUE,TRUE
+08033,Caldes de Montbui,Barcelona,2018,TRUE,2015,,reports,,0.478,0.435,0.519,0.219,0.18,0.257,226,FALSE,FALSE
+08034,Calders,Barcelona,2018,TRUE,2018,,reports,,0.324,0.181,0.448,0.074,0.0259,0.133,2,TRUE,TRUE
+08035,Calella,Barcelona,2018,TRUE,2014,,reports,,0.246,0.172,0.305,0.0875,0.056,0.116,15,FALSE,FALSE
 08036,Calonge de Segarra,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08037,Calldetenes,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08038,Callús,Barcelona,2018,TRUE,2015,,reports,,0.333,0.244,0.429,0.111,0.0586,0.198,3,TRUE,TRUE
-08039,Campins,Barcelona,2018,TRUE,2015,,reports,,0.565,0.468,0.671,0.242,0.142,0.366,7,TRUE,TRUE
-08040,Canet de Mar,Barcelona,2018,TRUE,2014,,reports,,0.193,0.108,0.294,0.0894,0.0463,0.144,4,TRUE,FALSE
-08041,Canovelles,Barcelona,2018,TRUE,2016,,reports,,0.134,0.0898,0.183,0.073,0.0483,0.101,9,TRUE,FALSE
+08038,Callús,Barcelona,2018,TRUE,2015,,reports,,0.342,0.247,0.448,0.117,0.0608,0.21,3,TRUE,TRUE
+08039,Campins,Barcelona,2018,TRUE,2015,,reports,,0.564,0.453,0.649,0.241,0.137,0.345,7,TRUE,TRUE
+08040,Canet de Mar,Barcelona,2018,TRUE,2014,,reports,,0.223,0.147,0.328,0.105,0.0662,0.164,4,TRUE,FALSE
+08041,Canovelles,Barcelona,2018,TRUE,2016,,reports,,0.134,0.0856,0.184,0.0731,0.0458,0.103,9,TRUE,FALSE
 08042,Cànoves i Samalús,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08043,Canyelles,Barcelona,2018,TRUE,2014,,reports,,0.37,0.277,0.463,0.161,0.109,0.219,8,TRUE,FALSE
-08044,Capellades,Barcelona,2018,TRUE,2016,,reports,,0.329,0.196,0.452,0.146,0.0776,0.224,3,TRUE,TRUE
+08043,Canyelles,Barcelona,2018,TRUE,2014,,reports,,0.333,0.237,0.411,0.139,0.0912,0.181,8,TRUE,FALSE
+08044,Capellades,Barcelona,2018,TRUE,2016,,reports,,0.354,0.221,0.486,0.163,0.0879,0.255,3,TRUE,TRUE
 08045,Capolat,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08046,Cardedeu,Barcelona,2018,TRUE,2014,,reports,,0.159,0.116,0.209,0.0624,0.044,0.0841,11,FALSE,FALSE
-08047,Cardona,Barcelona,2018,TRUE,2014,,reports,,0.166,0.0728,0.243,0.0418,0.0128,0.0772,0,TRUE,FALSE
+08046,Cardedeu,Barcelona,2018,TRUE,2014,,reports,,0.184,0.137,0.231,0.0737,0.0521,0.0955,11,FALSE,FALSE
+08047,Cardona,Barcelona,2018,TRUE,2014,,reports,,0.16,0.0901,0.255,0.0388,0.015,0.0807,0,TRUE,FALSE
 08048,Carme,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08049,Casserres,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08050,Castellar del Riu,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08051,Castellar del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.138,0.092,0.195,0.0395,0.0247,0.0606,11,FALSE,FALSE
+08051,Castellar del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.163,0.116,0.214,0.0483,0.0312,0.0674,11,FALSE,FALSE
 08052,Castellar de n'Hug,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08053,Castellbell i el Vilar,Barcelona,2018,TRUE,2018,,reports,,0.348,0.263,0.429,0.124,0.0755,0.189,7,TRUE,FALSE
-08054,Castellbisbal,Barcelona,2018,TRUE,2015,,reports,,0.0919,0.0572,0.145,0.0461,0.028,0.0743,4,TRUE,FALSE
+08053,Castellbell i el Vilar,Barcelona,2018,TRUE,2018,,reports,,0.29,0.203,0.359,0.0885,0.0491,0.129,7,TRUE,FALSE
+08054,Castellbisbal,Barcelona,2018,TRUE,2015,,reports,,0.0922,0.0502,0.143,0.0462,0.0247,0.0746,4,TRUE,FALSE
 08055,Castellcir,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08056,Castelldefels,Barcelona,2018,TRUE,2014,,reports,,0.205,0.16,0.255,0.156,0.122,0.195,39,FALSE,FALSE
+08056,Castelldefels,Barcelona,2018,TRUE,2014,,reports,,0.207,0.159,0.262,0.158,0.12,0.2,39,FALSE,FALSE
 08057,Castell de l'Areny,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08058,Castellet i la Gornal,Barcelona,2018,TRUE,2015,,reports,,0.17,0.103,0.251,0.0399,0.0186,0.0672,2,TRUE,TRUE
+08058,Castellet i la Gornal,Barcelona,2018,TRUE,2015,,reports,,0.174,0.0958,0.256,0.0404,0.0174,0.0729,2,TRUE,TRUE
 08059,Castellfollit del Boix,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08060,Castellfollit de Riubregós,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08061,Castellgalí,Barcelona,2018,TRUE,2016,,reports,,0.199,0.113,0.324,0.0598,0.0275,0.117,2,TRUE,TRUE
+08061,Castellgalí,Barcelona,2018,TRUE,2016,,reports,,0.204,0.106,0.331,0.0629,0.025,0.126,2,TRUE,TRUE
 08062,Castellnou de Bages,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08063,Castellolí,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08064,Castellterçol,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08065,Castellví de la Marca,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08066,Castellví de Rosanes,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08067,Centelles,Barcelona,2018,TRUE,2015,,reports,,0.169,0.0705,0.267,0.0433,0.0153,0.0799,0,TRUE,FALSE
-08068,Cervelló,Barcelona,2018,TRUE,2016,,reports,,0.158,0.104,0.224,0.0532,0.0329,0.0764,10,FALSE,FALSE
-08069,Collbató,Barcelona,2018,TRUE,2014,,reports,,0.219,0.119,0.339,0.051,0.0244,0.0924,4,TRUE,FALSE
+08067,Centelles,Barcelona,2018,TRUE,2015,,reports,,0.16,0.0684,0.274,0.0411,0.015,0.0786,0,TRUE,FALSE
+08068,Cervelló,Barcelona,2018,TRUE,2016,,reports,,0.146,0.0942,0.198,0.0486,0.029,0.0698,10,FALSE,FALSE
+08069,Collbató,Barcelona,2018,TRUE,2014,,reports,,0.238,0.154,0.352,0.0564,0.032,0.0945,4,TRUE,FALSE
 08070,Collsuspina,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08071,Copons,Barcelona,2018,TRUE,2015,,reports,,0.0831,0.017,0.194,0.0831,0.017,0.194,0,TRUE,FALSE
-08072,Corbera de Llobregat,Barcelona,2018,TRUE,2016,,reports,,0.282,0.218,0.357,0.125,0.0918,0.167,24,FALSE,FALSE
-08073,Cornellà de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.0993,0.0729,0.133,0.0909,0.0667,0.122,22,FALSE,FALSE
-08074,Cubelles,Barcelona,2018,TRUE,2017,,reports,,0.323,0.265,0.382,0.175,0.137,0.212,36,FALSE,FALSE
-08075,Dosrius,Barcelona,2018,TRUE,2014,,reports,,0.262,0.18,0.361,0.0531,0.0312,0.0864,5,TRUE,FALSE
-08076,Esparreguera,Barcelona,2018,TRUE,2015,,reports,,0.18,0.127,0.238,0.0669,0.0437,0.0946,12,FALSE,FALSE
-08077,Esplugues de Llobregat,Barcelona,2018,TRUE,2015,,reports,,0.164,0.127,0.207,0.143,0.111,0.182,62,FALSE,FALSE
+08071,Copons,Barcelona,2018,TRUE,2015,,reports,,0.0854,0.0173,0.204,0.0854,0.0173,0.204,0,TRUE,FALSE
+08072,Corbera de Llobregat,Barcelona,2018,TRUE,2016,,reports,,0.258,0.194,0.314,0.112,0.0821,0.141,24,FALSE,FALSE
+08073,Cornellà de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.0972,0.0614,0.13,0.0889,0.0558,0.119,22,FALSE,FALSE
+08074,Cubelles,Barcelona,2018,TRUE,2017,,reports,,0.32,0.269,0.372,0.173,0.141,0.209,36,FALSE,FALSE
+08075,Dosrius,Barcelona,2018,TRUE,2014,,reports,,0.269,0.199,0.37,0.0555,0.0368,0.0872,5,TRUE,FALSE
+08076,Esparreguera,Barcelona,2018,TRUE,2015,,reports,,0.18,0.123,0.248,0.0665,0.0414,0.0998,12,FALSE,FALSE
+08077,Esplugues de Llobregat,Barcelona,2018,TRUE,2015,,reports,,0.167,0.121,0.212,0.146,0.105,0.186,62,FALSE,FALSE
 08078,L'Espunyola,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08079,L'Estany,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08080,Fígols,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08081,Fogars de Montclús,Barcelona,2018,TRUE,2015,,reports,,0.206,0.114,0.299,0.206,0.114,0.299,6,TRUE,TRUE
-08082,Fogars de la Selva,Barcelona,2018,TRUE,2014,,reports,,0.174,0.0821,0.276,0.0344,0.0129,0.0631,0,TRUE,FALSE
+08081,Fogars de Montclús,Barcelona,2018,TRUE,2015,,reports,,0.253,0.153,0.347,0.253,0.153,0.347,6,TRUE,TRUE
+08082,Fogars de la Selva,Barcelona,2018,TRUE,2014,,reports,,0.187,0.0924,0.292,0.0379,0.015,0.069,0,TRUE,FALSE
 08083,Folgueroles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08084,Fonollosa,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08085,Font-rubí,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08086,Les Franqueses del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.253,0.191,0.298,0.0877,0.0605,0.113,32,FALSE,FALSE
+08086,Les Franqueses del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.255,0.195,0.311,0.0889,0.0613,0.119,32,FALSE,FALSE
 08087,Gallifa,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08088,La Garriga,Barcelona,2018,TRUE,2014,,reports,,0.197,0.14,0.273,0.0619,0.0416,0.0933,11,FALSE,FALSE
-08089,Gavà,Barcelona,2018,TRUE,2015,,reports,,0.223,0.17,0.273,0.0904,0.0648,0.113,34,FALSE,FALSE
+08088,La Garriga,Barcelona,2018,TRUE,2014,,reports,,0.218,0.136,0.3,0.0707,0.04,0.106,11,FALSE,FALSE
+08089,Gavà,Barcelona,2018,TRUE,2015,,reports,,0.223,0.17,0.278,0.0898,0.0645,0.117,34,FALSE,FALSE
 08090,Gaià,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08091,Gelida,Barcelona,2018,TRUE,2015,,reports,,0.419,0.348,0.49,0.153,0.105,0.221,23,FALSE,FALSE
+08091,Gelida,Barcelona,2018,TRUE,2015,,reports,,0.45,0.399,0.509,0.176,0.133,0.231,23,FALSE,FALSE
 08092,Gironella,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08093,Gisclareny,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08094,La Granada,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08095,Granera,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08096,Granollers,Barcelona,2018,TRUE,2015,,reports,,0.146,0.114,0.186,0.101,0.0779,0.13,56,FALSE,FALSE
-08097,Gualba,Barcelona,2018,TRUE,2015,,reports,,0.284,0.177,0.408,0.0786,0.0357,0.163,1,TRUE,TRUE
-08098,Sant Salvador de Guardiola,Barcelona,2018,TRUE,2014,,reports,,0.271,0.166,0.379,0.0683,0.0341,0.114,2,TRUE,TRUE
+08096,Granollers,Barcelona,2018,TRUE,2015,,reports,,0.162,0.124,0.203,0.113,0.0853,0.143,56,FALSE,FALSE
+08097,Gualba,Barcelona,2018,TRUE,2015,,reports,,0.272,0.184,0.377,0.0713,0.0358,0.125,1,TRUE,TRUE
+08098,Sant Salvador de Guardiola,Barcelona,2018,TRUE,2014,,reports,,0.297,0.181,0.412,0.0802,0.0393,0.135,2,TRUE,TRUE
 08099,Guardiola de Berguedà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08100,Gurb,Barcelona,2018,TRUE,2018,,reports,,0.138,0.062,0.213,0.0338,0.0126,0.0584,1,TRUE,TRUE
-08101,L'Hospitalet de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.0736,0.0568,0.0964,0.0718,0.0552,0.094,63,FALSE,FALSE
-08102,Igualada,Barcelona,2018,TRUE,2014,,reports,,0.195,0.136,0.251,0.152,0.105,0.197,19,FALSE,FALSE
+08100,Gurb,Barcelona,2018,TRUE,2018,,reports,,0.144,0.0763,0.226,0.0364,0.0157,0.0652,1,TRUE,TRUE
+08101,L'Hospitalet de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.0723,0.0535,0.0927,0.0704,0.0521,0.0904,63,FALSE,FALSE
+08102,Igualada,Barcelona,2018,TRUE,2014,,reports,,0.198,0.136,0.251,0.154,0.105,0.197,19,FALSE,FALSE
 08103,Jorba,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08104,La Llacuna,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08105,La Llagosta,Barcelona,2018,TRUE,2014,,reports,,0.0751,0.0284,0.137,0.0594,0.0221,0.11,2,TRUE,TRUE
+08105,La Llagosta,Barcelona,2018,TRUE,2014,,reports,,0.0817,0.0295,0.159,0.0647,0.0228,0.128,2,TRUE,TRUE
 08106,Llinars del Vallès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08107,Lliçà d'Amunt,Barcelona,2018,TRUE,2014,,reports,,0.464,0.419,0.522,0.251,0.211,0.299,82,FALSE,FALSE
-08108,Lliçà de Vall,Barcelona,2018,TRUE,2015,,reports,,0.2,0.128,0.275,0.121,0.0737,0.174,8,TRUE,FALSE
+08107,Lliçà d'Amunt,Barcelona,2018,TRUE,2014,,reports,,0.447,0.4,0.496,0.237,0.202,0.282,82,FALSE,FALSE
+08108,Lliçà de Vall,Barcelona,2018,TRUE,2015,,reports,,0.183,0.107,0.266,0.11,0.0621,0.165,8,TRUE,FALSE
 08109,Lluçà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08110,Malgrat de Mar,Barcelona,2018,TRUE,2015,,reports,,0.258,0.193,0.328,0.124,0.09,0.166,21,FALSE,FALSE
+08110,Malgrat de Mar,Barcelona,2018,TRUE,2015,,reports,,0.282,0.225,0.339,0.138,0.105,0.173,21,FALSE,FALSE
 08111,Malla,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08112,Manlleu,Barcelona,2018,TRUE,2018,,reports,,0.243,0.163,0.328,0.075,0.0447,0.114,5,TRUE,FALSE
-08113,Manresa,Barcelona,2018,TRUE,2014,,reports,,0.145,0.111,0.185,0.0563,0.0409,0.0749,24,FALSE,FALSE
-08114,Martorell,Barcelona,2018,TRUE,2018,,reports,,0.154,0.105,0.214,0.102,0.0681,0.146,8,TRUE,FALSE
+08112,Manlleu,Barcelona,2018,TRUE,2018,,reports,,0.257,0.187,0.332,0.0813,0.0517,0.116,5,TRUE,FALSE
+08113,Manresa,Barcelona,2018,TRUE,2014,,reports,,0.142,0.105,0.19,0.0546,0.0385,0.0773,24,FALSE,FALSE
+08114,Martorell,Barcelona,2018,TRUE,2018,,reports,,0.155,0.0978,0.212,0.102,0.0629,0.144,8,TRUE,FALSE
 08115,Martorelles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08116,Les Masies de Roda,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08117,Les Masies de Voltregà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08118,El Masnou,Barcelona,2018,TRUE,2015,,reports,,0.162,0.0983,0.242,0.146,0.0886,0.22,6,TRUE,FALSE
-08119,Masquefa,Barcelona,2018,TRUE,2014,,reports,,0.28,0.193,0.365,0.108,0.0654,0.161,8,TRUE,FALSE
-08120,Matadepera,Barcelona,2018,TRUE,2015,,reports,,0.271,0.19,0.346,0.0859,0.0565,0.119,12,FALSE,FALSE
-08121,Mataró,Barcelona,2018,TRUE,2015,,reports,,0.203,0.16,0.248,0.117,0.0913,0.145,417,FALSE,FALSE
-08122,Mediona,Barcelona,2018,TRUE,2016,,reports,,0.357,0.211,0.467,0.0786,0.0315,0.135,3,TRUE,FALSE
-08123,Molins de Rei,Barcelona,2018,TRUE,2015,,reports,,0.152,0.1,0.196,0.0641,0.0411,0.0874,14,FALSE,FALSE
-08124,Mollet del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.0435,0.0247,0.0667,0.0261,0.0147,0.0398,6,TRUE,FALSE
-08125,Montcada i Reixac,Barcelona,2018,TRUE,2014,,reports,,0.102,0.0716,0.137,0.0502,0.0348,0.0681,14,FALSE,FALSE
-08126,Montgat,Barcelona,2018,TRUE,2016,,reports,,0.117,0.0566,0.187,0.0891,0.0429,0.145,2,TRUE,TRUE
+08118,El Masnou,Barcelona,2018,TRUE,2015,,reports,,0.158,0.0951,0.239,0.143,0.0857,0.216,6,TRUE,FALSE
+08119,Masquefa,Barcelona,2018,TRUE,2014,,reports,,0.278,0.191,0.359,0.106,0.0672,0.152,8,TRUE,FALSE
+08120,Matadepera,Barcelona,2018,TRUE,2015,,reports,,0.311,0.232,0.389,0.103,0.0716,0.14,12,FALSE,FALSE
+08121,Mataró,Barcelona,2018,TRUE,2015,,reports,,0.216,0.175,0.264,0.125,0.0984,0.155,417,FALSE,FALSE
+08122,Mediona,Barcelona,2018,TRUE,2016,,reports,,0.395,0.267,0.5,0.0974,0.0405,0.166,3,TRUE,FALSE
+08123,Molins de Rei,Barcelona,2018,TRUE,2015,,reports,,0.186,0.124,0.267,0.0809,0.0505,0.123,14,FALSE,FALSE
+08124,Mollet del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.0503,0.0313,0.0784,0.0303,0.0187,0.0473,6,TRUE,FALSE
+08125,Montcada i Reixac,Barcelona,2018,TRUE,2014,,reports,,0.106,0.0739,0.144,0.0523,0.0353,0.0725,14,FALSE,FALSE
+08126,Montgat,Barcelona,2018,TRUE,2016,,reports,,0.141,0.0694,0.217,0.108,0.0519,0.167,2,TRUE,TRUE
 08127,Monistrol de Montserrat,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08128,Monistrol de Calders,Barcelona,2018,TRUE,2014,,reports,,0.32,0.157,0.474,0.0704,0.0194,0.146,0,TRUE,FALSE
+08128,Monistrol de Calders,Barcelona,2018,TRUE,2014,,reports,,0.322,0.165,0.492,0.0715,0.0192,0.164,0,TRUE,FALSE
 08129,Muntanyola,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08130,Montclar,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08131,Montesquiu,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08132,Montmajor,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08133,Montmaneu,Barcelona,2018,TRUE,2016,,reports,,0.087,0.0156,0.231,0.0858,0.0173,0.23,0,TRUE,FALSE
+08133,Montmaneu,Barcelona,2018,TRUE,2016,,reports,,0.0733,0.00988,0.165,0.0729,0.0101,0.184,0,TRUE,FALSE
 08134,Figaró-Montmany,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08135,Montmeló,Barcelona,2018,TRUE,2014,,reports,,0.105,0.0529,0.163,0.0941,0.0466,0.147,4,TRUE,FALSE
-08136,Montornès del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.116,0.0573,0.165,0.069,0.0337,0.1,6,TRUE,FALSE
+08135,Montmeló,Barcelona,2018,TRUE,2014,,reports,,0.109,0.0604,0.18,0.097,0.0535,0.163,4,TRUE,FALSE
+08136,Montornès del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.127,0.0732,0.186,0.0761,0.043,0.113,6,TRUE,FALSE
 08137,Montseny,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08138,Moià,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08139,Mura,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08140,Navarcles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08141,Navàs,Barcelona,2018,TRUE,2017,,reports,,0.345,0.241,0.463,0.072,0.0335,0.128,3,TRUE,TRUE
+08141,Navàs,Barcelona,2018,TRUE,2017,,reports,,0.339,0.225,0.43,0.0697,0.0308,0.113,3,TRUE,TRUE
 08142,La Nou de Berguedà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08143,Òdena,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08144,Olvan,Barcelona,2018,TRUE,2015,,reports,,0.151,0.0785,0.234,0.0784,0.0286,0.136,4,TRUE,TRUE
-08145,Olèrdola,Barcelona,2018,TRUE,2014,,reports,,0.234,0.171,0.311,0.0772,0.0505,0.113,10,FALSE,FALSE
-08146,Olesa de Bonesvalls,Barcelona,2018,TRUE,2015,,reports,,0.3,0.189,0.422,0.0773,0.0353,0.139,2,TRUE,TRUE
-08147,Olesa de Montserrat,Barcelona,2018,TRUE,2014,,reports,,0.215,0.147,0.286,0.0808,0.0503,0.118,9,TRUE,FALSE
+08144,Olvan,Barcelona,2018,TRUE,2015,,reports,,0.175,0.0926,0.274,0.0957,0.0339,0.179,4,TRUE,TRUE
+08145,Olèrdola,Barcelona,2018,TRUE,2014,,reports,,0.261,0.197,0.338,0.0893,0.0609,0.13,10,FALSE,FALSE
+08146,Olesa de Bonesvalls,Barcelona,2018,TRUE,2015,,reports,,0.303,0.179,0.422,0.0784,0.0324,0.141,2,TRUE,TRUE
+08147,Olesa de Montserrat,Barcelona,2018,TRUE,2014,,reports,,0.231,0.165,0.312,0.0872,0.0566,0.125,9,TRUE,FALSE
 08148,Olivella,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08149,Olost,Barcelona,2018,TRUE,2017,,reports,,0.294,0.132,0.468,0.0888,0.0216,0.203,0,TRUE,FALSE
+08149,Olost,Barcelona,2018,TRUE,2017,,reports,,0.308,0.143,0.482,0.0974,0.0234,0.217,0,TRUE,FALSE
 08150,Orís,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08151,Oristà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08152,Orpí,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08153,Òrrius,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08154,Pacs del Penedès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08155,Palafolls,Barcelona,2018,TRUE,2015,,reports,,0.273,0.214,0.339,0.115,0.0833,0.153,22,FALSE,FALSE
-08156,Palau-solità i Plegamans,Barcelona,2018,TRUE,2016,,reports,,0.226,0.168,0.275,0.12,0.0877,0.15,21,FALSE,FALSE
-08157,Pallejà,Barcelona,2018,TRUE,2015,,reports,,0.219,0.159,0.283,0.111,0.0768,0.151,13,FALSE,FALSE
-08158,El Papiol,Barcelona,2018,TRUE,2014,,reports,,0.054,0.019,0.101,0.0319,0.0106,0.061,0,TRUE,FALSE
-08159,Parets del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.0964,0.0596,0.142,0.0682,0.0413,0.102,8,TRUE,FALSE
+08155,Palafolls,Barcelona,2018,TRUE,2015,,reports,,0.284,0.219,0.349,0.122,0.0862,0.161,22,FALSE,FALSE
+08156,Palau-solità i Plegamans,Barcelona,2018,TRUE,2016,,reports,,0.226,0.173,0.265,0.121,0.0894,0.144,21,FALSE,FALSE
+08157,Pallejà,Barcelona,2018,TRUE,2015,,reports,,0.233,0.17,0.296,0.12,0.0828,0.159,13,FALSE,FALSE
+08158,El Papiol,Barcelona,2018,TRUE,2014,,reports,,0.0766,0.0231,0.167,0.0471,0.0131,0.109,0,TRUE,FALSE
+08159,Parets del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.116,0.0742,0.176,0.0825,0.0515,0.127,8,TRUE,FALSE
 08160,Perafita,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08161,Piera,Barcelona,2018,TRUE,2015,,reports,,0.221,0.142,0.304,0.0579,0.0322,0.0929,5,TRUE,FALSE
+08161,Piera,Barcelona,2018,TRUE,2015,,reports,,0.235,0.155,0.305,0.0619,0.0354,0.0885,5,TRUE,FALSE
 08162,Els Hostalets de Pierola,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08163,Pineda de Mar,Barcelona,2018,TRUE,2014,,reports,,0.256,0.172,0.331,0.121,0.0772,0.163,15,FALSE,FALSE
+08163,Pineda de Mar,Barcelona,2018,TRUE,2014,,reports,,0.294,0.23,0.375,0.142,0.106,0.192,15,FALSE,FALSE
 08164,El Pla del Penedès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08165,La Pobla de Claramunt,Barcelona,2018,TRUE,2015,,reports,,0.245,0.12,0.374,0.0654,0.0242,0.126,1,TRUE,TRUE
+08165,La Pobla de Claramunt,Barcelona,2018,TRUE,2015,,reports,,0.214,0.121,0.335,0.0536,0.0247,0.104,1,TRUE,TRUE
 08166,La Pobla de Lillet,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08167,Polinyà,Barcelona,2018,TRUE,2015,,reports,,0.191,0.0904,0.296,0.107,0.0469,0.175,4,TRUE,FALSE
-08168,Pontons,Barcelona,2018,TRUE,2017,,reports,,0.331,0.182,0.509,0.0709,0.0219,0.169,0,TRUE,FALSE
-08169,El Prat de Llobregat,Barcelona,2018,TRUE,2015,,reports,,0.101,0.0742,0.128,0.0839,0.0621,0.107,33,FALSE,FALSE
+08167,Polinyà,Barcelona,2018,TRUE,2015,,reports,,0.159,0.0825,0.252,0.0864,0.0425,0.142,4,TRUE,FALSE
+08168,Pontons,Barcelona,2018,TRUE,2017,,reports,,0.304,0.157,0.462,0.0591,0.0168,0.136,0,TRUE,FALSE
+08169,El Prat de Llobregat,Barcelona,2018,TRUE,2015,,reports,,0.104,0.078,0.14,0.0863,0.0649,0.119,33,FALSE,FALSE
 08170,Els Prats de Rei,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08171,Prats de Lluçanès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08172,Premià de Mar,Barcelona,2018,TRUE,2014,,reports,,0.293,0.229,0.365,0.284,0.222,0.356,29,FALSE,FALSE
+08172,Premià de Mar,Barcelona,2018,TRUE,2014,,reports,,0.308,0.254,0.38,0.299,0.247,0.37,29,FALSE,FALSE
 08174,Puigdàlber,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08175,Puig-reig,Barcelona,2018,TRUE,2015,,reports,,0.234,0.115,0.371,0.061,0.0208,0.125,0,TRUE,FALSE
+08175,Puig-reig,Barcelona,2018,TRUE,2015,,reports,,0.186,0.0936,0.284,0.0413,0.0163,0.0749,0,TRUE,FALSE
 08176,Pujalt,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08177,La Quar,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08178,Rajadell,Barcelona,2018,TRUE,2016,,reports,,0.159,0.0442,0.377,0.159,0.0442,0.377,2,TRUE,TRUE
+08178,Rajadell,Barcelona,2018,TRUE,2016,,reports,,0.149,0.0649,0.271,0.149,0.0649,0.271,2,TRUE,TRUE
 08179,Rellinars,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08180,Ripollet,Barcelona,2018,TRUE,2014,,reports,,0.0654,0.0274,0.121,0.0595,0.0248,0.11,3,TRUE,TRUE
-08181,La Roca del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.0764,0.0402,0.135,0.024,0.0117,0.0464,1,TRUE,TRUE
+08180,Ripollet,Barcelona,2018,TRUE,2014,,reports,,0.0697,0.0334,0.115,0.0633,0.0302,0.105,3,TRUE,TRUE
+08181,La Roca del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.0961,0.0556,0.153,0.031,0.0168,0.0512,1,TRUE,TRUE
 08182,El Pont de Vilomara i Rocafort,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08183,Roda de Ter,Barcelona,2018,TRUE,2018,,reports,,0.294,0.177,0.413,0.201,0.116,0.293,3,TRUE,FALSE
-08184,Rubí,Barcelona,2018,TRUE,2014,,reports,,0.127,0.0923,0.167,0.0719,0.0513,0.0956,46,FALSE,FALSE
+08183,Roda de Ter,Barcelona,2018,TRUE,2018,,reports,,0.34,0.209,0.459,0.237,0.138,0.345,3,TRUE,FALSE
+08184,Rubí,Barcelona,2018,TRUE,2014,,reports,,0.127,0.0927,0.161,0.0718,0.0515,0.092,46,FALSE,FALSE
 08185,Rubió,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08187,Sabadell,Barcelona,2018,TRUE,2014,,reports,,0.0914,0.0656,0.112,0.0534,0.038,0.0665,99,FALSE,FALSE
+08187,Sabadell,Barcelona,2018,TRUE,2014,,reports,,0.0986,0.0754,0.125,0.0577,0.0439,0.0737,99,FALSE,FALSE
 08188,Sagàs,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08189,Sant Pere Sallavinera,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08190,Saldes,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08191,Sallent,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08192,Santpedor,Barcelona,2018,TRUE,2018,,reports,,0.243,0.164,0.326,0.077,0.0414,0.115,7,TRUE,FALSE
-08193,Sant Iscle de Vallalta,Barcelona,2018,TRUE,2015,,reports,,0.284,0.15,0.459,0.0437,0.016,0.1,0,TRUE,FALSE
-08194,Sant Adrià de Besòs,Barcelona,2018,TRUE,2015,,reports,,0.0672,0.0426,0.0958,0.067,0.0424,0.0956,19,FALSE,FALSE
+08192,Santpedor,Barcelona,2018,TRUE,2018,,reports,,0.3,0.204,0.385,0.107,0.0615,0.155,7,TRUE,FALSE
+08193,Sant Iscle de Vallalta,Barcelona,2018,TRUE,2015,,reports,,0.316,0.153,0.47,0.0524,0.0165,0.102,0,TRUE,FALSE
+08194,Sant Adrià de Besòs,Barcelona,2018,TRUE,2015,,reports,,0.0686,0.0452,0.103,0.0685,0.045,0.103,19,FALSE,FALSE
 08195,Sant Agustí de Lluçanès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08196,Sant Andreu de la Barca,Barcelona,2018,TRUE,2014,,reports,,0.243,0.188,0.314,0.188,0.143,0.247,13,FALSE,FALSE
-08197,Sant Andreu de Llavaneres,Barcelona,2018,TRUE,2014,,reports,,0.192,0.128,0.286,0.079,0.0506,0.121,10,FALSE,FALSE
-08198,Sant Antoni de Vilamajor,Barcelona,2018,TRUE,2015,,reports,,0.243,0.18,0.309,0.0821,0.0562,0.111,7,TRUE,FALSE
+08196,Sant Andreu de la Barca,Barcelona,2018,TRUE,2014,,reports,,0.235,0.174,0.293,0.182,0.133,0.229,13,FALSE,FALSE
+08197,Sant Andreu de Llavaneres,Barcelona,2018,TRUE,2014,,reports,,0.203,0.124,0.314,0.0845,0.0494,0.136,10,FALSE,FALSE
+08198,Sant Antoni de Vilamajor,Barcelona,2018,TRUE,2015,,reports,,0.229,0.153,0.309,0.0762,0.0464,0.111,7,TRUE,FALSE
 08199,Sant Bartomeu del Grau,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08200,Sant Boi de Llobregat,Barcelona,2018,TRUE,2016,,reports,,0.195,0.161,0.234,0.124,0.101,0.15,88,FALSE,FALSE
+08200,Sant Boi de Llobregat,Barcelona,2018,TRUE,2016,,reports,,0.207,0.159,0.248,0.131,0.0981,0.162,88,FALSE,FALSE
 08201,Sant Boi de Lluçanès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08202,Sant Celoni,Barcelona,2018,TRUE,2016,,reports,,0.415,0.376,0.452,0.147,0.119,0.176,281,FALSE,FALSE
-08203,Sant Cebrià de Vallalta,Barcelona,2018,TRUE,2015,,reports,,0.436,0.351,0.502,0.143,0.0997,0.185,39,FALSE,FALSE
+08202,Sant Celoni,Barcelona,2018,TRUE,2016,,reports,,0.428,0.389,0.471,0.156,0.126,0.191,281,FALSE,FALSE
+08203,Sant Cebrià de Vallalta,Barcelona,2018,TRUE,2015,,reports,,0.428,0.35,0.51,0.138,0.0996,0.184,39,FALSE,FALSE
 08204,Sant Climent de Llobregat,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08205,Sant Cugat del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.209,0.174,0.245,0.11,0.0895,0.134,128,FALSE,FALSE
+08205,Sant Cugat del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.214,0.171,0.245,0.112,0.0879,0.132,128,FALSE,FALSE
 08206,Sant Cugat Sesgarrigues,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08207,Sant Esteve de Palautordera,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08208,Sant Esteve Sesrovires,Barcelona,2018,TRUE,2014,,reports,,0.203,0.145,0.265,0.115,0.0771,0.158,13,FALSE,FALSE
-08209,Sant Fost de Campsentelles,Barcelona,2018,TRUE,2014,,reports,,0.196,0.124,0.272,0.0812,0.0492,0.117,9,TRUE,FALSE
-08210,Sant Feliu de Codines,Barcelona,2018,TRUE,2017,,reports,,0.359,0.26,0.469,0.112,0.0644,0.175,6,TRUE,FALSE
-08211,Sant Feliu de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.195,0.144,0.243,0.0957,0.0671,0.124,26,FALSE,FALSE
+08208,Sant Esteve Sesrovires,Barcelona,2018,TRUE,2014,,reports,,0.241,0.188,0.301,0.14,0.103,0.185,13,FALSE,FALSE
+08209,Sant Fost de Campsentelles,Barcelona,2018,TRUE,2014,,reports,,0.192,0.127,0.274,0.0796,0.05,0.121,9,TRUE,FALSE
+08210,Sant Feliu de Codines,Barcelona,2018,TRUE,2017,,reports,,0.401,0.306,0.501,0.137,0.0796,0.209,6,TRUE,FALSE
+08211,Sant Feliu de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.205,0.166,0.256,0.101,0.0782,0.137,26,FALSE,FALSE
 08212,Sant Feliu Sasserra,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08213,Sant Fruitós de Bages,Barcelona,2018,TRUE,2017,,reports,,0.223,0.147,0.309,0.0831,0.0506,0.127,4,TRUE,FALSE
-08214,Vilassar de Dalt,Barcelona,2018,TRUE,2014,,reports,,0.221,0.136,0.314,0.0814,0.0469,0.124,7,TRUE,FALSE
+08213,Sant Fruitós de Bages,Barcelona,2018,TRUE,2017,,reports,,0.201,0.129,0.282,0.0734,0.0434,0.114,4,TRUE,FALSE
+08214,Vilassar de Dalt,Barcelona,2018,TRUE,2014,,reports,,0.217,0.131,0.329,0.08,0.0456,0.127,7,TRUE,FALSE
 08215,Sant Hipòlit de Voltregà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08216,Sant Jaume de Frontanyà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08217,Sant Joan Despí,Barcelona,2018,TRUE,2015,,reports,,0.117,0.0745,0.169,0.0921,0.058,0.134,18,FALSE,FALSE
+08217,Sant Joan Despí,Barcelona,2018,TRUE,2015,,reports,,0.11,0.0758,0.153,0.0863,0.0588,0.122,18,FALSE,FALSE
 08218,Sant Joan de Vilatorrada,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08219,Vilassar de Mar,Barcelona,2018,TRUE,2015,,reports,,0.159,0.0847,0.23,0.0971,0.0507,0.142,4,TRUE,TRUE
+08219,Vilassar de Mar,Barcelona,2018,TRUE,2015,,reports,,0.187,0.104,0.3,0.115,0.0623,0.187,4,TRUE,TRUE
 08220,Sant Julià de Vilatorta,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08221,Sant Just Desvern,Barcelona,2018,TRUE,2014,,reports,,0.168,0.11,0.23,0.0823,0.0523,0.117,23,FALSE,FALSE
-08222,Sant Llorenç d'Hortons,Barcelona,2018,TRUE,2015,,reports,,0.328,0.217,0.415,0.0742,0.0341,0.112,7,TRUE,TRUE
+08221,Sant Just Desvern,Barcelona,2018,TRUE,2014,,reports,,0.172,0.124,0.234,0.0841,0.0598,0.118,23,FALSE,FALSE
+08222,Sant Llorenç d'Hortons,Barcelona,2018,TRUE,2015,,reports,,0.333,0.246,0.409,0.074,0.0408,0.109,7,TRUE,TRUE
 08223,Sant Llorenç Savall,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08224,Sant Martí de Centelles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08225,Sant Martí d'Albars,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -1088,90 +1088,90 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 08227,Sant Martí Sarroca,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08228,Sant Martí Sesgueioles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08229,Sant Mateu de Bages,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08230,Premià de Dalt,Barcelona,2018,TRUE,2015,,reports,,0.11,0.051,0.191,0.0664,0.0303,0.115,4,TRUE,TRUE
-08231,Sant Pere de Ribes,Barcelona,2018,TRUE,2015,,reports,,0.184,0.124,0.263,0.0514,0.0329,0.0777,9,TRUE,FALSE
+08230,Premià de Dalt,Barcelona,2018,TRUE,2015,,reports,,0.141,0.0669,0.247,0.0858,0.04,0.153,4,TRUE,TRUE
+08231,Sant Pere de Ribes,Barcelona,2018,TRUE,2015,,reports,,0.206,0.144,0.284,0.0587,0.0378,0.0882,9,TRUE,FALSE
 08232,Sant Pere de Riudebitlles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08233,Sant Pere de Torelló,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08234,Sant Pere de Vilamajor,Barcelona,2018,TRUE,2015,,reports,,0.405,0.345,0.464,0.114,0.0793,0.15,50,FALSE,FALSE
-08235,Sant Pol de Mar,Barcelona,2018,TRUE,2015,,reports,,0.351,0.249,0.431,0.175,0.113,0.232,11,FALSE,FALSE
+08234,Sant Pere de Vilamajor,Barcelona,2018,TRUE,2015,,reports,,0.441,0.376,0.5,0.137,0.0942,0.187,50,FALSE,FALSE
+08235,Sant Pol de Mar,Barcelona,2018,TRUE,2015,,reports,,0.347,0.255,0.432,0.172,0.115,0.228,11,FALSE,FALSE
 08236,Sant Quintí de Mediona,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08237,Sant Quirze de Besora,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08238,Sant Quirze del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.161,0.114,0.214,0.0841,0.0576,0.114,23,FALSE,FALSE
+08238,Sant Quirze del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.17,0.113,0.217,0.0893,0.0571,0.116,23,FALSE,FALSE
 08239,Sant Quirze Safaja,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08240,Sant Sadurní d'Anoia,Barcelona,2018,TRUE,2014,,reports,,0.105,0.0583,0.165,0.0376,0.0189,0.0673,1,TRUE,TRUE
+08240,Sant Sadurní d'Anoia,Barcelona,2018,TRUE,2014,,reports,,0.118,0.0609,0.19,0.0422,0.0191,0.0699,1,TRUE,TRUE
 08241,Sant Sadurní d'Osormort,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08242,Marganell,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08243,Santa Cecília de Voltregà,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08244,Santa Coloma de Cervelló,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08245,Santa Coloma de Gramenet,Barcelona,2018,TRUE,2014,,reports,,0.093,0.0546,0.147,0.0652,0.0381,0.103,12,FALSE,FALSE
+08245,Santa Coloma de Gramenet,Barcelona,2018,TRUE,2014,,reports,,0.0978,0.0577,0.147,0.0685,0.0403,0.104,12,FALSE,FALSE
 08246,Santa Eugènia de Berga,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08247,Santa Eulàlia de Riuprimer,Barcelona,2018,TRUE,2018,,reports,,0.402,0.254,0.548,0.109,0.0365,0.223,2,TRUE,TRUE
-08248,Santa Eulàlia de Ronçana,Barcelona,2018,TRUE,2016,,reports,,0.308,0.224,0.379,0.14,0.096,0.183,11,FALSE,FALSE
+08247,Santa Eulàlia de Riuprimer,Barcelona,2018,TRUE,2018,,reports,,0.404,0.273,0.538,0.11,0.0424,0.218,2,TRUE,TRUE
+08248,Santa Eulàlia de Ronçana,Barcelona,2018,TRUE,2016,,reports,,0.259,0.194,0.319,0.114,0.0819,0.146,11,FALSE,FALSE
 08249,Santa Fe del Penedès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08250,Santa Margarida de Montbui,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08251,Santa Margarida i els Monjos,Barcelona,2018,TRUE,2017,,reports,,0.155,0.0702,0.262,0.0641,0.0244,0.121,1,TRUE,TRUE
-08252,Barberà del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.0508,0.0286,0.078,0.0429,0.0241,0.0658,6,TRUE,FALSE
+08251,Santa Margarida i els Monjos,Barcelona,2018,TRUE,2017,,reports,,0.151,0.0721,0.251,0.0588,0.0242,0.111,1,TRUE,TRUE
+08252,Barberà del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.0531,0.0282,0.0815,0.0448,0.0237,0.0688,6,TRUE,FALSE
 08253,Santa Maria de Besora,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08254,L'Esquirol,Barcelona,2018,TRUE,2018,,reports,,0.388,0.25,0.517,0.0943,0.0375,0.175,2,TRUE,TRUE
+08254,L'Esquirol,Barcelona,2018,TRUE,2018,,reports,,0.408,0.282,0.523,0.107,0.0427,0.191,2,TRUE,TRUE
 08255,Santa Maria de Merlès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08256,Santa Maria de Martorelles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08257,Santa Maria de Miralles,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08258,Santa Maria d'Oló,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08259,Santa Maria de Palautordera,Barcelona,2018,TRUE,2014,,reports,,0.27,0.217,0.33,0.117,0.0866,0.157,21,FALSE,FALSE
-08260,Santa Perpètua de Mogoda,Barcelona,2018,TRUE,2014,,reports,,0.106,0.0701,0.153,0.066,0.0431,0.0974,17,FALSE,FALSE
-08261,Santa Susanna,Barcelona,2018,TRUE,2014,,reports,,0.174,0.0942,0.277,0.0444,0.0214,0.0816,2,TRUE,TRUE
-08262,Sant Vicenç de Castellet,Barcelona,2018,TRUE,2015,,reports,,0.236,0.144,0.361,0.0703,0.0361,0.125,2,TRUE,TRUE
-08263,Sant Vicenç dels Horts,Barcelona,2018,TRUE,2016,,reports,,0.103,0.0615,0.159,0.0804,0.0477,0.125,6,TRUE,FALSE
-08264,Sant Vicenç de Montalt,Barcelona,2018,TRUE,2014,,reports,,0.236,0.154,0.316,0.138,0.0871,0.191,7,TRUE,FALSE
+08259,Santa Maria de Palautordera,Barcelona,2018,TRUE,2014,,reports,,0.27,0.214,0.328,0.117,0.0864,0.155,21,FALSE,FALSE
+08260,Santa Perpètua de Mogoda,Barcelona,2018,TRUE,2014,,reports,,0.111,0.074,0.165,0.0697,0.0461,0.107,17,FALSE,FALSE
+08261,Santa Susanna,Barcelona,2018,TRUE,2014,,reports,,0.167,0.0966,0.267,0.0423,0.0226,0.0739,2,TRUE,TRUE
+08262,Sant Vicenç de Castellet,Barcelona,2018,TRUE,2015,,reports,,0.204,0.132,0.322,0.0574,0.0318,0.106,2,TRUE,TRUE
+08263,Sant Vicenç dels Horts,Barcelona,2018,TRUE,2016,,reports,,0.119,0.0721,0.173,0.0934,0.056,0.137,6,TRUE,FALSE
+08264,Sant Vicenç de Montalt,Barcelona,2018,TRUE,2014,,reports,,0.234,0.143,0.316,0.137,0.0813,0.19,7,TRUE,FALSE
 08265,Sant Vicenç de Torelló,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08266,Cerdanyola del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.131,0.101,0.162,0.0613,0.0464,0.0772,53,FALSE,FALSE
-08267,Sentmenat,Barcelona,2018,TRUE,2016,,reports,,0.219,0.147,0.3,0.062,0.0353,0.096,3,TRUE,FALSE
+08266,Cerdanyola del Vallès,Barcelona,2018,TRUE,2014,,reports,,0.122,0.0922,0.147,0.0567,0.0416,0.0704,53,FALSE,FALSE
+08267,Sentmenat,Barcelona,2018,TRUE,2016,,reports,,0.215,0.131,0.331,0.0616,0.0312,0.114,3,TRUE,FALSE
 08268,Cercs,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08269,Seva,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08270,Sitges,Barcelona,2018,TRUE,2014,,reports,,0.171,0.133,0.211,0.0616,0.0449,0.0791,31,FALSE,FALSE
+08270,Sitges,Barcelona,2018,TRUE,2014,,reports,,0.19,0.152,0.231,0.0698,0.0524,0.0908,31,FALSE,FALSE
 08271,Sobremunt,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08272,Sora,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08273,Subirats,Barcelona,2018,TRUE,2016,,reports,,0.325,0.229,0.416,0.124,0.0595,0.191,7,TRUE,FALSE
+08273,Subirats,Barcelona,2018,TRUE,2016,,reports,,0.315,0.207,0.416,0.115,0.0533,0.196,7,TRUE,FALSE
 08274,Súria,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08275,Tavèrnoles,Barcelona,2018,TRUE,2018,,reports,,0.151,0.0532,0.299,0.151,0.0532,0.299,2,TRUE,TRUE
+08275,Tavèrnoles,Barcelona,2018,TRUE,2018,,reports,,0.15,0.0579,0.28,0.15,0.0579,0.28,2,TRUE,TRUE
 08276,Tagamanent,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08277,Talamanca,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08278,Taradell,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08279,Terrassa,Barcelona,2018,TRUE,2014,,reports,,0.0874,0.0686,0.11,0.0382,0.0295,0.0493,90,FALSE,FALSE
+08279,Terrassa,Barcelona,2018,TRUE,2014,,reports,,0.0893,0.0675,0.11,0.039,0.0292,0.0486,90,FALSE,FALSE
 08280,Tavertet,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08281,Teià,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08282,Tiana,Barcelona,2018,TRUE,2018,,reports,,0.421,0.355,0.487,0.165,0.132,0.203,30,FALSE,FALSE
+08282,Tiana,Barcelona,2018,TRUE,2018,,reports,,0.462,0.39,0.535,0.188,0.146,0.236,30,FALSE,FALSE
 08283,Tona,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08284,Tordera,Barcelona,2018,TRUE,2014,,reports,,0.484,0.444,0.529,0.181,0.151,0.221,119,FALSE,FALSE
-08285,Torelló,Barcelona,2018,TRUE,2015,,reports,,0.318,0.236,0.389,0.111,0.0718,0.146,12,FALSE,FALSE
-08286,La Torre de Claramunt,Barcelona,2018,TRUE,2016,,reports,,0.358,0.256,0.476,0.129,0.0784,0.196,4,TRUE,FALSE
+08284,Tordera,Barcelona,2018,TRUE,2014,,reports,,0.508,0.469,0.545,0.202,0.168,0.243,119,FALSE,FALSE
+08285,Torelló,Barcelona,2018,TRUE,2015,,reports,,0.299,0.221,0.374,0.101,0.0683,0.14,12,FALSE,FALSE
+08286,La Torre de Claramunt,Barcelona,2018,TRUE,2016,,reports,,0.352,0.231,0.462,0.127,0.0696,0.196,4,TRUE,FALSE
 08287,Torrelavit,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08288,Torrelles de Foix,Barcelona,2018,TRUE,2018,,reports,,0.359,0.213,0.512,0.0957,0.0364,0.208,1,TRUE,TRUE
-08289,Torrelles de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.302,0.213,0.395,0.091,0.0568,0.133,8,TRUE,FALSE
+08288,Torrelles de Foix,Barcelona,2018,TRUE,2018,,reports,,0.346,0.225,0.495,0.0874,0.0387,0.193,1,TRUE,TRUE
+08289,Torrelles de Llobregat,Barcelona,2018,TRUE,2014,,reports,,0.342,0.243,0.436,0.111,0.0647,0.16,8,TRUE,FALSE
 08290,Ullastrell,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08291,Vacarisses,Barcelona,2018,TRUE,2015,,reports,,0.258,0.196,0.323,0.0769,0.0522,0.112,18,FALSE,FALSE
+08291,Vacarisses,Barcelona,2018,TRUE,2015,,reports,,0.259,0.199,0.328,0.0771,0.0519,0.11,18,FALSE,FALSE
 08292,Vallbona d'Anoia,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08293,Vallcebre,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08294,Vallgorguina,Barcelona,2018,TRUE,2015,,reports,,0.263,0.126,0.413,0.0524,0.0201,0.106,2,TRUE,TRUE
-08295,Vallirana,Barcelona,2018,TRUE,2014,,reports,,0.15,0.101,0.206,0.0675,0.0439,0.0942,33,FALSE,FALSE
-08296,Vallromanes,Barcelona,2018,TRUE,2014,,reports,,0.144,0.0752,0.214,0.0405,0.0196,0.0645,4,TRUE,FALSE
+08294,Vallgorguina,Barcelona,2018,TRUE,2015,,reports,,0.274,0.142,0.446,0.0554,0.0214,0.124,2,TRUE,TRUE
+08295,Vallirana,Barcelona,2018,TRUE,2014,,reports,,0.15,0.104,0.204,0.0678,0.0452,0.0949,33,FALSE,FALSE
+08296,Vallromanes,Barcelona,2018,TRUE,2014,,reports,,0.163,0.094,0.248,0.0473,0.0256,0.0778,4,TRUE,FALSE
 08297,Veciana,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08298,Vic,Barcelona,2018,TRUE,2014,,reports,,0.168,0.119,0.211,0.064,0.0427,0.084,21,FALSE,FALSE
+08298,Vic,Barcelona,2018,TRUE,2014,,reports,,0.172,0.132,0.212,0.0663,0.0489,0.0842,21,FALSE,FALSE
 08299,Vilada,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08300,Viladecavalls,Barcelona,2018,TRUE,2017,,reports,,0.395,0.353,0.441,0.188,0.155,0.226,158,FALSE,FALSE
-08301,Viladecans,Barcelona,2018,TRUE,2015,,reports,,0.0817,0.0482,0.117,0.042,0.0247,0.0626,10,FALSE,FALSE
-08302,Vilanova del Camí,Barcelona,2018,TRUE,2016,,reports,,0.177,0.101,0.285,0.0605,0.0291,0.111,2,TRUE,TRUE
+08300,Viladecavalls,Barcelona,2018,TRUE,2017,,reports,,0.404,0.357,0.442,0.196,0.16,0.229,158,FALSE,FALSE
+08301,Viladecans,Barcelona,2018,TRUE,2015,,reports,,0.0913,0.0551,0.123,0.0469,0.0276,0.0653,10,FALSE,FALSE
+08302,Vilanova del Camí,Barcelona,2018,TRUE,2016,,reports,,0.209,0.104,0.323,0.0751,0.0317,0.133,2,TRUE,TRUE
 08303,Vilanova de Sau,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08304,Vilobí del Penedès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08305,Vilafranca del Penedès,Barcelona,2018,TRUE,2015,,reports,,0.163,0.116,0.222,0.072,0.0495,0.0986,44,FALSE,FALSE
+08305,Vilafranca del Penedès,Barcelona,2018,TRUE,2015,,reports,,0.176,0.126,0.239,0.0769,0.0535,0.105,44,FALSE,FALSE
 08306,Vilalba Sasserra,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08307,Vilanova i la Geltrú,Barcelona,2018,TRUE,2015,,reports,,0.198,0.162,0.245,0.0966,0.0781,0.121,41,FALSE,FALSE
+08307,Vilanova i la Geltrú,Barcelona,2018,TRUE,2015,,reports,,0.199,0.163,0.246,0.0977,0.0766,0.123,41,FALSE,FALSE
 08308,Viver i Serrateix,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08901,Rupit i Pruit,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08902,Vilanova del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.277,0.203,0.35,0.0903,0.063,0.122,16,FALSE,FALSE
+08902,Vilanova del Vallès,Barcelona,2018,TRUE,2015,,reports,,0.293,0.216,0.362,0.0978,0.0679,0.13,16,FALSE,FALSE
 08903,Sant Julià de Cerdanyola,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 08904,Badia del Vallès,Barcelona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-08905,La Palma de Cervelló,Barcelona,2018,TRUE,2018,,reports,,0.153,0.0714,0.255,0.043,0.0179,0.0795,1,TRUE,TRUE
+08905,La Palma de Cervelló,Barcelona,2018,TRUE,2018,,reports,,0.155,0.075,0.266,0.0442,0.0189,0.085,1,TRUE,TRUE
 09001,Abajas,Burgos,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 09003,Adrada de Haza,Burgos,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 09006,Aguas Cándidas,Burgos,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -1769,7 +1769,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 11001,Alcalá de los Gazules,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11002,Alcalá del Valle,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11003,Algar,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-11004,Algeciras,Cádiz,2018,TRUE,2017,,reports,,0.115,0.0663,0.177,0.0397,0.0219,0.0627,29,FALSE,FALSE
+11004,Algeciras,Cádiz,2018,TRUE,2017,,reports,,0.121,0.0672,0.173,0.0414,0.0218,0.0611,29,FALSE,FALSE
 11005,Algodonales,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11006,Arcos de la Frontera,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11007,Barbate,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -1787,7 +1787,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 11019,Grazalema,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11020,Jerez de la Frontera,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11021,Jimena de la Frontera,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-11022,La Línea de la Concepción,Cádiz,2018,TRUE,2016,,reports,,0.143,0.0755,0.225,0.08,0.0405,0.13,11,FALSE,FALSE
+11022,La Línea de la Concepción,Cádiz,2018,TRUE,2016,,reports,,0.171,0.0899,0.26,0.0968,0.0487,0.153,11,FALSE,FALSE
 11023,Medina Sidonia,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11024,Olvera,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 11025,Paterna de Rivera,Cádiz,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -1814,53 +1814,53 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 12001,Atzeneta del Maestrat,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12002,Aín,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12003,Albocàsser,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12004,Alcalà de Xivert,Castelló/Castellón,2018,TRUE,2014,,reports,,0.34,0.251,0.43,0.0779,0.0447,0.118,22,FALSE,FALSE
-12005,l'Alcora,Castelló/Castellón,2018,TRUE,2015,,reports,,0.163,0.0782,0.292,0.0631,0.0246,0.123,0,TRUE,FALSE
-12006,Alcudia de Veo,Castelló/Castellón,2018,TRUE,2015,,reports,,0.0853,0.0182,0.195,0.0853,0.0182,0.195,0,TRUE,FALSE
+12004,Alcalà de Xivert,Castelló/Castellón,2018,TRUE,2014,,reports,,0.337,0.255,0.412,0.0751,0.0473,0.105,22,FALSE,FALSE
+12005,l'Alcora,Castelló/Castellón,2018,TRUE,2015,,reports,,0.151,0.0693,0.282,0.0558,0.0219,0.119,0,TRUE,FALSE
+12006,Alcudia de Veo,Castelló/Castellón,2018,TRUE,2015,,reports,,0.0868,0.0145,0.19,0.0868,0.0145,0.19,0,TRUE,FALSE
 12007,Alfondeguilla,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12008,Algimia de Almonacid,Castelló/Castellón,2018,TRUE,2016,,reports,,0.0942,0.0213,0.232,0.0942,0.0213,0.232,0,TRUE,FALSE
-12009,Almassora,Castelló/Castellón,2018,TRUE,2014,,reports,,0.21,0.134,0.303,0.0909,0.0515,0.149,5,TRUE,FALSE
+12008,Algimia de Almonacid,Castelló/Castellón,2018,TRUE,2016,,reports,,0.0852,0.0231,0.181,0.0852,0.0231,0.181,0,TRUE,FALSE
+12009,Almassora,Castelló/Castellón,2018,TRUE,2014,,reports,,0.182,0.108,0.261,0.0767,0.0425,0.119,5,TRUE,FALSE
 12010,Almedíjar,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12011,Almenara,Castelló/Castellón,2018,TRUE,2015,,reports,,0.214,0.103,0.339,0.0459,0.0177,0.0849,0,TRUE,FALSE
+12011,Almenara,Castelló/Castellón,2018,TRUE,2015,,reports,,0.208,0.0924,0.347,0.0439,0.0158,0.0862,0,TRUE,FALSE
 12012,Altura,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12013,Arañuel,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12014,Ares del Maestrat,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12015,Argelita,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12016,Artana,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12017,Ayódar,Castelló/Castellón,2018,TRUE,2016,,reports,,0.0843,0.018,0.198,0.0843,0.018,0.198,0,TRUE,FALSE
+12017,Ayódar,Castelló/Castellón,2018,TRUE,2016,,reports,,0.0876,0.0181,0.2,0.0876,0.0181,0.2,0,TRUE,FALSE
 12018,Azuébar,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12020,Barracas,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12021,Betxí,Castelló/Castellón,2018,TRUE,2015,,reports,,0.22,0.0868,0.414,0.0646,0.0191,0.155,0,TRUE,FALSE
-12022,Bejís,Castelló/Castellón,2018,TRUE,2018,,reports,,0.227,0.115,0.367,0.227,0.115,0.367,6,TRUE,TRUE
+12021,Betxí,Castelló/Castellón,2018,TRUE,2015,,reports,,0.2,0.071,0.382,0.0553,0.0147,0.134,0,TRUE,FALSE
+12022,Bejís,Castelló/Castellón,2018,TRUE,2018,,reports,,0.251,0.133,0.368,0.251,0.133,0.368,6,TRUE,TRUE
 12024,Benafer,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12025,Benafigos,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12026,Benassal,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12027,Benicarló,Castelló/Castellón,2018,TRUE,2014,,reports,,0.338,0.264,0.415,0.159,0.107,0.213,29,FALSE,FALSE
-12028,Benicasim/Benicàssim,Castelló/Castellón,2018,TRUE,2014,,reports,,0.245,0.163,0.355,0.0705,0.0444,0.109,16,FALSE,FALSE
+12027,Benicarló,Castelló/Castellón,2018,TRUE,2014,,reports,,0.34,0.265,0.416,0.157,0.109,0.211,29,FALSE,FALSE
+12028,Benicasim/Benicàssim,Castelló/Castellón,2018,TRUE,2014,,reports,,0.261,0.179,0.35,0.0756,0.0484,0.109,16,FALSE,FALSE
 12029,Benlloc,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12031,Borriol,Castelló/Castellón,2018,TRUE,2015,,reports,,0.226,0.107,0.397,0.056,0.0197,0.13,0,TRUE,FALSE
-12032,Borriana/Burriana,Castelló/Castellón,2018,TRUE,2015,,reports,,0.279,0.218,0.359,0.0869,0.0618,0.129,21,FALSE,FALSE
-12033,Cabanes,Castelló/Castellón,2018,TRUE,2015,,reports,,0.17,0.0896,0.261,0.0483,0.0219,0.0809,4,TRUE,TRUE
+12031,Borriol,Castelló/Castellón,2018,TRUE,2015,,reports,,0.218,0.0794,0.348,0.0526,0.0143,0.0986,0,TRUE,FALSE
+12032,Borriana/Burriana,Castelló/Castellón,2018,TRUE,2015,,reports,,0.273,0.216,0.352,0.0834,0.0598,0.126,21,FALSE,FALSE
+12033,Cabanes,Castelló/Castellón,2018,TRUE,2015,,reports,,0.163,0.0799,0.254,0.0443,0.0192,0.0803,4,TRUE,TRUE
 12034,Càlig,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12036,Canet lo Roig,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12037,Castell de Cabres,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12038,Castellfort,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12039,Castellnovo,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12040,Castelló de la Plana,Castelló/Castellón,2018,TRUE,2014,,reports,,0.155,0.119,0.205,0.0695,0.0518,0.0939,157,FALSE,FALSE
+12040,Castelló de la Plana,Castelló/Castellón,2018,TRUE,2014,,reports,,0.157,0.119,0.188,0.07,0.0522,0.0859,157,FALSE,FALSE
 12041,Castillo de Villamalefa,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12042,Catí,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12043,Caudiel,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12044,Cervera del Maestre,Castelló/Castellón,2018,TRUE,2014,,reports,,0.0988,0.0289,0.225,0.0988,0.0289,0.225,0,TRUE,FALSE
+12044,Cervera del Maestre,Castelló/Castellón,2018,TRUE,2014,,reports,,0.107,0.0353,0.235,0.107,0.0353,0.235,0,TRUE,FALSE
 12045,Cinctorres,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12046,Cirat,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12048,Cortes de Arenoso,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12049,Costur,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12050,les Coves de Vinromà,Castelló/Castellón,2018,TRUE,2015,,reports,,0.323,0.149,0.537,0.0793,0.0206,0.189,0,TRUE,FALSE
+12050,les Coves de Vinromà,Castelló/Castellón,2018,TRUE,2015,,reports,,0.342,0.163,0.541,0.0844,0.022,0.205,0,TRUE,FALSE
 12051,Culla,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12052,Xert,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12053,Chilches/Xilxes,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12055,Chodos/Xodos,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12056,Chóvar,Castelló/Castellón,2018,TRUE,2015,,reports,,0.0857,0.0199,0.197,0.0857,0.0199,0.197,0,TRUE,FALSE
+12056,Chóvar,Castelló/Castellón,2018,TRUE,2015,,reports,,0.0839,0.0196,0.179,0.0839,0.0196,0.179,0,TRUE,FALSE
 12057,Eslida,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12058,Espadilla,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12059,Fanzara,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -1879,33 +1879,33 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 12074,la Llosa,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12075,la Mata de Morella,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12076,Matet,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12077,Moncofa,Castelló/Castellón,2018,TRUE,2015,,reports,,0.338,0.251,0.45,0.146,0.0937,0.219,19,FALSE,TRUE
-12078,Montán,Castelló/Castellón,2018,TRUE,2016,,reports,,0.363,0.215,0.527,0.0705,0.0253,0.15,0,TRUE,FALSE
+12077,Moncofa,Castelló/Castellón,2018,TRUE,2015,,reports,,0.343,0.274,0.431,0.146,0.107,0.207,19,FALSE,TRUE
+12078,Montán,Castelló/Castellón,2018,TRUE,2016,,reports,,0.403,0.197,0.602,0.096,0.0195,0.223,0,TRUE,FALSE
 12079,Montanejos,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12080,Morella,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12081,Navajas,Castelló/Castellón,2018,TRUE,2015,,reports,,0.665,0.603,0.725,0.394,0.301,0.469,49,FALSE,TRUE
+12081,Navajas,Castelló/Castellón,2018,TRUE,2015,,reports,,0.649,0.592,0.702,0.371,0.291,0.455,49,FALSE,TRUE
 12082,Nules,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12083,Olocau del Rey,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12084,Onda,Castelló/Castellón,2018,TRUE,2014,,reports,,0.168,0.101,0.237,0.0601,0.031,0.0872,5,TRUE,FALSE
-12085,Oropesa del Mar/Orpesa,Castelló/Castellón,2018,TRUE,2014,,reports,,0.21,0.13,0.3,0.0709,0.0412,0.108,9,TRUE,FALSE
+12084,Onda,Castelló/Castellón,2018,TRUE,2014,,reports,,0.181,0.108,0.295,0.0654,0.0332,0.125,5,TRUE,FALSE
+12085,Oropesa del Mar/Orpesa,Castelló/Castellón,2018,TRUE,2014,,reports,,0.211,0.137,0.318,0.0709,0.0425,0.115,9,TRUE,FALSE
 12087,Palanques,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12088,Pavías,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12089,Peníscola/Peñíscola,Castelló/Castellón,2018,TRUE,2017,,reports,,0.376,0.27,0.468,0.0877,0.049,0.132,11,FALSE,FALSE
+12089,Peníscola/Peñíscola,Castelló/Castellón,2018,TRUE,2017,,reports,,0.39,0.289,0.486,0.0932,0.0553,0.143,11,FALSE,FALSE
 12090,Pina de Montalgrao,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12091,Portell de Morella,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12092,Puebla de Arenoso,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12093,la Pobla de Benifassà,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12094,la Pobla Tornesa,Castelló/Castellón,2018,TRUE,2015,,reports,,0.316,0.156,0.502,0.0814,0.0249,0.181,1,TRUE,TRUE
+12094,la Pobla Tornesa,Castelló/Castellón,2018,TRUE,2015,,reports,,0.269,0.129,0.443,0.0601,0.0197,0.143,1,TRUE,TRUE
 12095,Ribesalbes,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12096,Rossell,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12097,Sacañet,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12098,la Salzadella,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12099,Sant Jordi/San Jorge,Castelló/Castellón,2018,TRUE,2016,,reports,,0.322,0.168,0.47,0.109,0.0408,0.217,1,TRUE,TRUE
+12099,Sant Jordi/San Jorge,Castelló/Castellón,2018,TRUE,2016,,reports,,0.363,0.209,0.504,0.131,0.0503,0.227,1,TRUE,TRUE
 12100,Sant Mateu,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12101,San Rafael del Río,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12102,Santa Magdalena de Pulpis,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12103,la Serratella,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12104,Segorbe,Castelló/Castellón,2018,TRUE,2015,,reports,,0.148,0.0842,0.243,0.0367,0.0171,0.0767,1,TRUE,TRUE
+12104,Segorbe,Castelló/Castellón,2018,TRUE,2015,,reports,,0.158,0.0793,0.244,0.04,0.0153,0.0779,1,TRUE,TRUE
 12105,Sierra Engarcerán,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12106,Soneja,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12107,Sot de Ferrer,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -1923,28 +1923,28 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 12119,la Torre d'En Besora,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12120,la Torre d'en Doménec,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12121,Traiguera,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12122,Useras/les Useres,Castelló/Castellón,2018,TRUE,2015,,reports,,0.379,0.211,0.564,0.0891,0.0259,0.205,0,TRUE,FALSE
+12122,Useras/les Useres,Castelló/Castellón,2018,TRUE,2015,,reports,,0.382,0.182,0.535,0.0871,0.0211,0.17,0,TRUE,FALSE
 12123,Vallat,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12124,Vall d'Alba,Castelló/Castellón,2018,TRUE,2018,,reports,,0.312,0.163,0.444,0.119,0.039,0.225,2,TRUE,TRUE
+12124,Vall d'Alba,Castelló/Castellón,2018,TRUE,2018,,reports,,0.342,0.2,0.491,0.135,0.0528,0.252,2,TRUE,TRUE
 12125,Vall de Almonacid,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12126,la Vall d'Uixó,Castelló/Castellón,2018,TRUE,2018,,reports,,0.198,0.108,0.303,0.0532,0.0247,0.0937,4,TRUE,FALSE
+12126,la Vall d'Uixó,Castelló/Castellón,2018,TRUE,2018,,reports,,0.168,0.0977,0.269,0.0426,0.0215,0.0772,4,TRUE,FALSE
 12127,Vallibona,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12128,Vilafamés,Castelló/Castellón,2018,TRUE,2015,,reports,,0.277,0.158,0.434,0.115,0.0471,0.243,2,TRUE,TRUE
+12128,Vilafamés,Castelló/Castellón,2018,TRUE,2015,,reports,,0.246,0.134,0.382,0.0922,0.0368,0.186,2,TRUE,TRUE
 12129,Vilafranca/Villafranca del Cid,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12130,Villahermosa del Río,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12131,Villamalur,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12132,Vilanova d'Alcolea,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12133,Villanueva de Viver,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12134,Vilar de Canes,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12135,Vila-real,Castelló/Castellón,2018,TRUE,2015,,reports,,0.157,0.0952,0.219,0.059,0.0334,0.0857,9,TRUE,FALSE
+12135,Vila-real,Castelló/Castellón,2018,TRUE,2015,,reports,,0.157,0.0879,0.22,0.0585,0.031,0.0852,9,TRUE,FALSE
 12136,la Vilavella,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12137,Villores,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12138,Vinaròs,Castelló/Castellón,2018,TRUE,2014,,reports,,0.292,0.224,0.354,0.102,0.0683,0.138,21,FALSE,FALSE
+12138,Vinaròs,Castelló/Castellón,2018,TRUE,2014,,reports,,0.262,0.191,0.328,0.0854,0.0553,0.116,21,FALSE,FALSE
 12139,Vistabella del Maestrat,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12140,Viver,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12141,Zorita del Maestrazgo,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 12142,Zucaina,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-12901,les Alqueries/Alquerías del Niño Perdido,Castelló/Castellón,2018,TRUE,2015,,reports,,0.192,0.0615,0.383,0.06,0.0154,0.141,0,TRUE,FALSE
+12901,les Alqueries/Alquerías del Niño Perdido,Castelló/Castellón,2018,TRUE,2015,,reports,,0.214,0.0592,0.405,0.0687,0.0145,0.162,0,TRUE,FALSE
 12902,Sant Joan de Moró,Castelló/Castellón,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 13001,Abenójar,Ciudad Real,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 13002,Agudo,Ciudad Real,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2068,7 +2068,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 14018,El Carpio,Córdoba,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 14019,Castro del Río,Córdoba,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 14020,Conquista,Córdoba,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-14021,Córdoba,Córdoba,2018,TRUE,2018,,reports,,0.0638,0.0365,0.105,0.0102,0.00539,0.0176,171,FALSE,FALSE
+14021,Córdoba,Córdoba,2018,TRUE,2018,,reports,,0.0653,0.0356,0.109,0.0105,0.00538,0.0189,171,FALSE,FALSE
 14022,Doña Mencía,Córdoba,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 14023,Dos Torres,Córdoba,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 14024,Encinas Reales,Córdoba,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2460,35 +2460,35 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 17002,Aiguaviva,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17003,Albanyà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17004,Albons,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17005,El Far d'Empordà,Girona,2018,TRUE,2017,,reports,,0.148,0.0522,0.298,0.0455,0.0121,0.116,0,TRUE,FALSE
+17005,El Far d'Empordà,Girona,2018,TRUE,2017,,reports,,0.142,0.0486,0.293,0.0434,0.0113,0.104,0,TRUE,FALSE
 17006,Alp,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17007,Amer,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17008,Anglès,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17009,Arbúcies,Girona,2018,TRUE,2018,,reports,,0.342,0.263,0.414,0.059,0.0357,0.0869,14,FALSE,FALSE
+17009,Arbúcies,Girona,2018,TRUE,2018,,reports,,0.336,0.262,0.404,0.0564,0.0337,0.091,14,FALSE,FALSE
 17010,Argelaguer,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17011,L'Armentera,Girona,2018,TRUE,2016,,reports,,0.381,0.158,0.589,0.105,0.0251,0.237,0,TRUE,FALSE
+17011,L'Armentera,Girona,2018,TRUE,2016,,reports,,0.342,0.117,0.52,0.0859,0.0179,0.174,0,TRUE,FALSE
 17012,Avinyonet de Puigventós,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17013,Begur,Girona,2018,TRUE,2014,,reports,,0.387,0.315,0.457,0.159,0.117,0.208,15,FALSE,FALSE
+17013,Begur,Girona,2018,TRUE,2014,,reports,,0.439,0.346,0.508,0.193,0.134,0.246,15,FALSE,FALSE
 17014,La Vajol,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17015,Banyoles,Girona,2018,TRUE,2014,,reports,,0.178,0.115,0.252,0.0794,0.0493,0.114,18,FALSE,FALSE
-17016,Bàscara,Girona,2018,TRUE,2017,,reports,,0.58,0.43,0.693,0.219,0.0914,0.362,3,TRUE,TRUE
+17015,Banyoles,Girona,2018,TRUE,2014,,reports,,0.168,0.111,0.234,0.0743,0.0474,0.108,18,FALSE,FALSE
+17016,Bàscara,Girona,2018,TRUE,2017,,reports,,0.582,0.468,0.703,0.223,0.117,0.378,3,TRUE,TRUE
 17018,Bellcaire d'Empordà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17019,Besalú,Girona,2018,TRUE,2015,,reports,,0.583,0.491,0.676,0.389,0.274,0.5,14,FALSE,FALSE
-17020,Bescanó,Girona,2018,TRUE,2016,,reports,,0.272,0.153,0.363,0.0658,0.0281,0.109,5,TRUE,FALSE
+17019,Besalú,Girona,2018,TRUE,2015,,reports,,0.598,0.528,0.677,0.408,0.319,0.51,14,FALSE,FALSE
+17020,Bescanó,Girona,2018,TRUE,2016,,reports,,0.264,0.158,0.377,0.0627,0.0287,0.114,5,TRUE,FALSE
 17021,Beuda,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17022,La Bisbal d'Empordà,Girona,2018,TRUE,2014,,reports,,0.262,0.16,0.364,0.0551,0.0283,0.091,7,TRUE,FALSE
-17023,Blanes,Girona,2018,TRUE,2014,,reports,,0.248,0.194,0.302,0.114,0.086,0.144,190,FALSE,FALSE
+17022,La Bisbal d'Empordà,Girona,2018,TRUE,2014,,reports,,0.337,0.236,0.448,0.0827,0.0469,0.141,7,TRUE,FALSE
+17023,Blanes,Girona,2018,TRUE,2014,,reports,,0.261,0.215,0.309,0.121,0.0968,0.149,190,FALSE,FALSE
 17024,Bolvir,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17025,Bordils,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17026,Borrassà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17027,Breda,Girona,2018,TRUE,2015,,reports,,0.314,0.227,0.405,0.114,0.0696,0.168,8,TRUE,FALSE
+17027,Breda,Girona,2018,TRUE,2015,,reports,,0.322,0.236,0.423,0.117,0.0755,0.182,8,TRUE,FALSE
 17028,Brunyola i Sant Martí Sapresa,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17029,Boadella i les Escaules,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17030,Cabanes,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17031,Cabanelles,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17032,Cadaqués,Girona,2018,TRUE,2018,,reports,,0.257,0.141,0.385,0.0381,0.0167,0.0696,5,TRUE,FALSE
-17033,Caldes de Malavella,Girona,2018,TRUE,2014,,reports,,0.167,0.108,0.244,0.0385,0.0223,0.0602,6,TRUE,FALSE
-17034,Calonge i Sant Antoni,Girona,2018,TRUE,2014,,reports,,0.255,0.194,0.327,0.0916,0.0651,0.124,40,FALSE,FALSE
+17032,Cadaqués,Girona,2018,TRUE,2018,,reports,,0.275,0.17,0.381,0.0415,0.0204,0.0681,5,TRUE,FALSE
+17033,Caldes de Malavella,Girona,2018,TRUE,2014,,reports,,0.163,0.107,0.226,0.0374,0.0229,0.0553,6,TRUE,FALSE
+17034,Calonge i Sant Antoni,Girona,2018,TRUE,2014,,reports,,0.267,0.203,0.341,0.0968,0.0693,0.133,40,FALSE,FALSE
 17035,Camós,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17036,Campdevànol,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17037,Campelles,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2500,36 +2500,36 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 17043,Queralbs,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17044,Cassà de la Selva,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17046,Castellfollit de la Roca,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17047,Castelló d'Empúries,Girona,2018,TRUE,2014,,reports,,0.189,0.117,0.278,0.0532,0.0307,0.0833,12,FALSE,FALSE
-17048,Castell-Platja d'Aro,Girona,2018,TRUE,2014,,reports,,0.158,0.105,0.226,0.0767,0.0499,0.112,15,FALSE,FALSE
-17049,Celrà,Girona,2018,TRUE,2016,,reports,,0.395,0.337,0.461,0.152,0.115,0.201,391,FALSE,TRUE
+17047,Castelló d'Empúries,Girona,2018,TRUE,2014,,reports,,0.185,0.123,0.263,0.052,0.0309,0.0776,12,FALSE,FALSE
+17048,Castell-Platja d'Aro,Girona,2018,TRUE,2014,,reports,,0.14,0.0931,0.212,0.0679,0.0447,0.105,15,FALSE,FALSE
+17049,Celrà,Girona,2018,TRUE,2016,,reports,,0.409,0.344,0.461,0.161,0.118,0.202,391,FALSE,TRUE
 17050,Cervià de Ter,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17051,Cistella,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17052,Siurana,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17054,Colera,Girona,2018,TRUE,2015,,reports,,0.479,0.364,0.585,0.113,0.0538,0.193,6,TRUE,FALSE
+17054,Colera,Girona,2018,TRUE,2015,,reports,,0.509,0.408,0.605,0.132,0.0714,0.214,6,TRUE,FALSE
 17055,Colomers,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17056,Cornellà del Terri,Girona,2018,TRUE,2015,,reports,,0.4,0.316,0.478,0.122,0.0709,0.174,13,FALSE,FALSE
+17056,Cornellà del Terri,Girona,2018,TRUE,2015,,reports,,0.423,0.348,0.513,0.14,0.0836,0.215,13,FALSE,FALSE
 17057,Corçà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17058,Crespià,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17060,Darnius,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17061,Das,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17062,L'Escala,Girona,2018,TRUE,2015,,reports,,0.288,0.207,0.362,0.137,0.0942,0.181,27,FALSE,FALSE
+17062,L'Escala,Girona,2018,TRUE,2015,,reports,,0.304,0.226,0.367,0.146,0.105,0.185,27,FALSE,FALSE
 17063,Espinelves,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17064,Espolla,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17065,Esponellà,Girona,2018,TRUE,2018,,reports,,0.148,0.0549,0.283,0.148,0.0549,0.283,5,TRUE,TRUE
-17066,Figueres,Girona,2018,TRUE,2014,,reports,,0.0812,0.0472,0.13,0.0354,0.0203,0.0578,10,FALSE,FALSE
-17067,Flaçà,Girona,2018,TRUE,2017,,reports,,0.388,0.272,0.502,0.112,0.0595,0.182,3,TRUE,TRUE
+17065,Esponellà,Girona,2018,TRUE,2018,,reports,,0.163,0.0584,0.304,0.163,0.0584,0.304,5,TRUE,TRUE
+17066,Figueres,Girona,2018,TRUE,2014,,reports,,0.0837,0.0512,0.122,0.0363,0.0221,0.0533,10,FALSE,FALSE
+17067,Flaçà,Girona,2018,TRUE,2017,,reports,,0.369,0.226,0.499,0.107,0.0475,0.184,3,TRUE,TRUE
 17068,Foixà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17069,Fontanals de Cerdanya,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17070,Fontanilles,Girona,2018,TRUE,2015,,reports,,0.375,0.216,0.537,0.0973,0.0331,0.201,0,TRUE,FALSE
+17070,Fontanilles,Girona,2018,TRUE,2015,,reports,,0.394,0.216,0.555,0.111,0.0317,0.223,0,TRUE,FALSE
 17071,Fontcoberta,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17073,Fornells de la Selva,Girona,2018,TRUE,2015,,reports,,0.286,0.193,0.377,0.12,0.0731,0.176,12,FALSE,FALSE
+17073,Fornells de la Selva,Girona,2018,TRUE,2015,,reports,,0.316,0.23,0.402,0.138,0.0854,0.193,12,FALSE,FALSE
 17074,Fortià,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17075,Garrigàs,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17076,Garrigoles,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17077,Garriguella,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17078,Ger,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17079,Girona,Girona,2018,TRUE,2014,,reports,,0.228,0.185,0.271,0.108,0.0862,0.131,300,FALSE,FALSE
+17079,Girona,Girona,2018,TRUE,2014,,reports,,0.231,0.191,0.272,0.109,0.0884,0.131,300,FALSE,FALSE
 17080,Gombrèn,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17081,Gualta,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17082,Guils de Cerdanya,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2538,14 +2538,14 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 17085,Jafre,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17086,La Jonquera,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17087,Juià,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17088,Lladó,Girona,2018,TRUE,2016,,reports,,0.448,0.25,0.643,0.125,0.0335,0.281,0,TRUE,FALSE
+17088,Lladó,Girona,2018,TRUE,2016,,reports,,0.426,0.209,0.606,0.117,0.0277,0.251,0,TRUE,FALSE
 17089,Llagostera,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17090,Llambilles,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17091,Llanars,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17092,Llançà,Girona,2018,TRUE,2015,,reports,,0.326,0.241,0.396,0.0771,0.0491,0.109,11,FALSE,FALSE
+17092,Llançà,Girona,2018,TRUE,2015,,reports,,0.314,0.234,0.39,0.0716,0.0457,0.102,11,FALSE,FALSE
 17093,Llers,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17094,Llívia,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17095,Lloret de Mar,Girona,2018,TRUE,2014,,reports,,0.216,0.167,0.275,0.0749,0.0563,0.0978,51,FALSE,FALSE
+17095,Lloret de Mar,Girona,2018,TRUE,2014,,reports,,0.205,0.156,0.26,0.0708,0.0527,0.0934,51,FALSE,FALSE
 17096,Les Llosses,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17097,Madremanya,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17098,Maià de Montcal,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2553,21 +2553,21 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 17100,Masarac,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17101,Massanes,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17102,Maçanet de Cabrenys,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17103,Maçanet de la Selva,Girona,2018,TRUE,2016,,reports,,0.249,0.137,0.354,0.0605,0.0288,0.0961,4,TRUE,FALSE
+17103,Maçanet de la Selva,Girona,2018,TRUE,2016,,reports,,0.275,0.171,0.393,0.0685,0.0365,0.114,4,TRUE,FALSE
 17105,Mieres,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17106,Mollet de Peralada,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17107,Molló,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17109,Montagut i Oix,Girona,2018,TRUE,2016,,reports,,0.431,0.282,0.567,0.0959,0.0328,0.195,2,TRUE,TRUE
+17109,Montagut i Oix,Girona,2018,TRUE,2016,,reports,,0.454,0.327,0.579,0.11,0.0392,0.196,2,TRUE,TRUE
 17110,Mont-ras,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17111,Navata,Girona,2018,TRUE,2017,,reports,,0.345,0.184,0.539,0.149,0.0543,0.307,1,TRUE,TRUE
+17111,Navata,Girona,2018,TRUE,2017,,reports,,0.301,0.164,0.446,0.118,0.045,0.221,1,TRUE,TRUE
 17112,Ogassa,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17114,Olot,Girona,2018,TRUE,2015,,reports,,0.245,0.176,0.323,0.0854,0.0558,0.126,24,FALSE,FALSE
+17114,Olot,Girona,2018,TRUE,2015,,reports,,0.266,0.185,0.331,0.0949,0.059,0.128,24,FALSE,FALSE
 17115,Ordis,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17116,Osor,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17117,Palafrugell,Girona,2018,TRUE,2014,,reports,,0.231,0.17,0.307,0.0882,0.0619,0.127,23,FALSE,FALSE
-17118,Palamós,Girona,2018,TRUE,2014,,reports,,0.238,0.176,0.304,0.0892,0.0612,0.122,18,FALSE,FALSE
+17117,Palafrugell,Girona,2018,TRUE,2014,,reports,,0.242,0.175,0.315,0.0932,0.0632,0.129,23,FALSE,FALSE
+17118,Palamós,Girona,2018,TRUE,2014,,reports,,0.276,0.214,0.356,0.108,0.0787,0.15,18,FALSE,FALSE
 17119,Palau de Santa Eulàlia,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17120,Palau-saverdera,Girona,2018,TRUE,2015,,reports,,0.348,0.187,0.499,0.0713,0.0253,0.141,1,TRUE,TRUE
+17120,Palau-saverdera,Girona,2018,TRUE,2015,,reports,,0.312,0.15,0.46,0.0593,0.0186,0.12,1,TRUE,TRUE
 17121,Palau-sator,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17123,Palol de Revardit,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17124,Pals,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2575,8 +2575,8 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 17126,Parlavà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17128,Pau,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17129,Pedret i Marzà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17130,La Pera,Girona,2018,TRUE,2018,,reports,,0.187,0.0791,0.279,0.187,0.0791,0.279,3,TRUE,FALSE
-17132,Peralada,Girona,2018,TRUE,2015,,reports,,0.227,0.116,0.386,0.0509,0.0192,0.111,0,TRUE,FALSE
+17130,La Pera,Girona,2018,TRUE,2018,,reports,,0.206,0.0839,0.348,0.206,0.0839,0.348,3,TRUE,FALSE
+17132,Peralada,Girona,2018,TRUE,2015,,reports,,0.2,0.0846,0.337,0.0419,0.013,0.0884,0,TRUE,FALSE
 17133,Les Planes d'Hostoles,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17134,Planoles,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17135,Pont de Molins,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2584,97 +2584,97 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 17137,Porqueres,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17138,Portbou,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17139,Les Preses,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17140,El Port de la Selva,Girona,2018,TRUE,2018,,reports,,0.3,0.178,0.451,0.0427,0.0163,0.0892,1,TRUE,TRUE
+17140,El Port de la Selva,Girona,2018,TRUE,2018,,reports,,0.241,0.14,0.365,0.0293,0.0124,0.0532,1,TRUE,TRUE
 17141,Puigcerdà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17142,Quart,Girona,2018,TRUE,2016,,reports,,0.238,0.135,0.351,0.0466,0.0199,0.0856,1,TRUE,TRUE
+17142,Quart,Girona,2018,TRUE,2016,,reports,,0.229,0.126,0.341,0.0441,0.0186,0.0843,1,TRUE,TRUE
 17143,Rabós,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17144,Regencós,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17145,Ribes de Freser,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17146,Riells i Viabrea,Girona,2018,TRUE,2016,,reports,,0.366,0.303,0.429,0.113,0.0834,0.148,34,FALSE,FALSE
+17146,Riells i Viabrea,Girona,2018,TRUE,2016,,reports,,0.366,0.311,0.431,0.112,0.085,0.149,34,FALSE,FALSE
 17147,Ripoll,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17148,Riudarenes,Girona,2018,TRUE,2015,,reports,,0.328,0.226,0.462,0.0633,0.0319,0.121,5,TRUE,FALSE
+17148,Riudarenes,Girona,2018,TRUE,2015,,reports,,0.318,0.2,0.438,0.0593,0.0272,0.102,5,TRUE,FALSE
 17149,Riudaura,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17150,Riudellots de la Selva,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17151,Riumors,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17152,Roses,Girona,2018,TRUE,2014,,reports,,0.269,0.188,0.347,0.0742,0.0471,0.103,25,FALSE,FALSE
+17152,Roses,Girona,2018,TRUE,2014,,reports,,0.282,0.212,0.362,0.0782,0.0525,0.112,25,FALSE,FALSE
 17153,Rupià,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17154,Sales de Llierca,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17155,Salt,Girona,2018,TRUE,2014,,reports,,0.255,0.186,0.319,0.125,0.0873,0.163,23,FALSE,FALSE
+17155,Salt,Girona,2018,TRUE,2014,,reports,,0.262,0.192,0.328,0.129,0.0903,0.17,23,FALSE,FALSE
 17157,Sant Andreu Salou,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17158,Sant Climent Sescebes,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17159,Sant Feliu de Buixalleu,Girona,2018,TRUE,2014,,reports,,0.229,0.127,0.329,0.0726,0.0324,0.123,4,TRUE,FALSE
-17160,Sant Feliu de Guíxols,Girona,2018,TRUE,2015,,reports,,0.148,0.0924,0.21,0.0569,0.0345,0.0826,11,FALSE,FALSE
+17159,Sant Feliu de Buixalleu,Girona,2018,TRUE,2014,,reports,,0.221,0.115,0.314,0.0675,0.0281,0.115,4,TRUE,FALSE
+17160,Sant Feliu de Guíxols,Girona,2018,TRUE,2015,,reports,,0.16,0.1,0.221,0.062,0.0375,0.0889,11,FALSE,FALSE
 17161,Sant Feliu de Pallerols,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17162,Sant Ferriol,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17163,Sant Gregori,Girona,2018,TRUE,2015,,reports,,0.261,0.169,0.354,0.0472,0.0237,0.0805,4,TRUE,TRUE
+17163,Sant Gregori,Girona,2018,TRUE,2015,,reports,,0.266,0.162,0.36,0.0491,0.022,0.0885,4,TRUE,TRUE
 17164,Sant Hilari Sacalm,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17165,Sant Jaume de Llierca,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17166,Sant Jordi Desvalls,Girona,2018,TRUE,2017,,reports,,0.398,0.246,0.565,0.0913,0.0348,0.201,0,TRUE,FALSE
+17166,Sant Jordi Desvalls,Girona,2018,TRUE,2017,,reports,,0.419,0.275,0.592,0.106,0.0422,0.24,0,TRUE,FALSE
 17167,Sant Joan de les Abadesses,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17168,Sant Joan de Mollet,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17169,Sant Julià de Ramis,Girona,2018,TRUE,2018,,reports,,0.382,0.272,0.488,0.179,0.103,0.272,5,TRUE,FALSE
+17169,Sant Julià de Ramis,Girona,2018,TRUE,2018,,reports,,0.343,0.233,0.464,0.148,0.0805,0.246,5,TRUE,FALSE
 17170,Vallfogona de Ripollès,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17171,Sant Llorenç de la Muga,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17172,Sant Martí de Llémena,Girona,2018,TRUE,2015,,reports,,0.423,0.252,0.57,0.0911,0.0258,0.192,0,TRUE,FALSE
+17172,Sant Martí de Llémena,Girona,2018,TRUE,2015,,reports,,0.377,0.235,0.523,0.0667,0.0234,0.146,0,TRUE,FALSE
 17173,Sant Martí Vell,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17174,Sant Miquel de Campmajor,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17175,Sant Miquel de Fluvià,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17176,Sant Mori,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17177,Sant Pau de Segúries,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17178,Sant Pere Pescador,Girona,2018,TRUE,2015,,reports,,0.218,0.117,0.324,0.0699,0.0311,0.114,3,TRUE,TRUE
-17180,Santa Coloma de Farners,Girona,2018,TRUE,2014,,reports,,0.239,0.168,0.322,0.0476,0.0281,0.0764,9,TRUE,FALSE
-17181,Santa Cristina d'Aro,Girona,2018,TRUE,2014,,reports,,0.203,0.132,0.289,0.0467,0.0255,0.0739,14,FALSE,FALSE
+17178,Sant Pere Pescador,Girona,2018,TRUE,2015,,reports,,0.253,0.128,0.383,0.0867,0.0339,0.149,3,TRUE,TRUE
+17180,Santa Coloma de Farners,Girona,2018,TRUE,2014,,reports,,0.22,0.154,0.285,0.0415,0.0252,0.06,9,TRUE,FALSE
+17181,Santa Cristina d'Aro,Girona,2018,TRUE,2014,,reports,,0.219,0.143,0.301,0.0513,0.0287,0.0785,14,FALSE,FALSE
 17182,Santa Llogaia d'Àlguema,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17183,Sant Aniol de Finestres,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17184,Santa Pau,Girona,2018,TRUE,2017,,reports,,0.494,0.386,0.586,0.144,0.0689,0.248,5,TRUE,FALSE
+17184,Santa Pau,Girona,2018,TRUE,2017,,reports,,0.494,0.401,0.576,0.142,0.0723,0.227,5,TRUE,FALSE
 17185,Sant Joan les Fonts,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17186,Sarrià de Ter,Girona,2018,TRUE,2016,,reports,,0.225,0.11,0.34,0.108,0.0477,0.18,2,TRUE,TRUE
-17187,"Saus, Camallera i Llampaies",Girona,2018,TRUE,2015,,reports,,0.486,0.306,0.632,0.144,0.0458,0.266,1,TRUE,TRUE
+17186,Sarrià de Ter,Girona,2018,TRUE,2016,,reports,,0.189,0.0745,0.287,0.0874,0.0316,0.14,2,TRUE,TRUE
+17187,"Saus, Camallera i Llampaies",Girona,2018,TRUE,2015,,reports,,0.497,0.327,0.653,0.156,0.053,0.292,1,TRUE,TRUE
 17188,La Selva de Mar,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17189,La Cellera de Ter,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17190,Serinyà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17191,Serra de Daró,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17192,Setcases,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17193,Sils,Girona,2018,TRUE,2017,,reports,,0.202,0.107,0.321,0.055,0.0266,0.0984,2,TRUE,TRUE
+17193,Sils,Girona,2018,TRUE,2017,,reports,,0.241,0.128,0.363,0.07,0.0315,0.122,2,TRUE,TRUE
 17194,Susqueda,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17195,La Tallada d'Empordà,Girona,2018,TRUE,2018,,reports,,0.563,0.384,0.701,0.197,0.0661,0.359,3,TRUE,TRUE
+17195,La Tallada d'Empordà,Girona,2018,TRUE,2018,,reports,,0.54,0.363,0.686,0.177,0.0571,0.342,3,TRUE,TRUE
 17196,Terrades,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17197,Torrent,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17198,Torroella de Fluvià,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17199,Torroella de Montgrí,Girona,2018,TRUE,2015,,reports,,0.352,0.275,0.421,0.0868,0.0571,0.123,27,FALSE,FALSE
+17199,Torroella de Montgrí,Girona,2018,TRUE,2015,,reports,,0.354,0.293,0.429,0.0869,0.0616,0.124,27,FALSE,FALSE
 17200,Tortellà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17201,Toses,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17202,Tossa de Mar,Girona,2018,TRUE,2014,,reports,,0.36,0.273,0.445,0.0794,0.0513,0.114,17,FALSE,FALSE
+17202,Tossa de Mar,Girona,2018,TRUE,2014,,reports,,0.386,0.3,0.478,0.0905,0.056,0.134,17,FALSE,FALSE
 17203,Ultramort,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17204,Ullà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17205,Ullastret,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17206,Urús,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17207,La Vall d'en Bas,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17208,La Vall de Bianya,Girona,2018,TRUE,2015,,reports,,0.424,0.285,0.549,0.0933,0.0338,0.194,2,TRUE,TRUE
+17208,La Vall de Bianya,Girona,2018,TRUE,2015,,reports,,0.431,0.28,0.554,0.0986,0.0321,0.187,2,TRUE,TRUE
 17209,Vall-llobrega,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17210,Ventalló,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17211,Verges,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17212,Vidrà,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17213,Vidreres,Girona,2018,TRUE,2015,,reports,,0.346,0.257,0.436,0.0828,0.0535,0.12,11,FALSE,FALSE
+17213,Vidreres,Girona,2018,TRUE,2015,,reports,,0.363,0.265,0.468,0.0907,0.0553,0.139,11,FALSE,FALSE
 17214,Vilabertran,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17215,Vilablareix,Girona,2018,TRUE,2014,,reports,,0.119,0.0542,0.2,0.0455,0.019,0.0796,1,TRUE,TRUE
+17215,Vilablareix,Girona,2018,TRUE,2014,,reports,,0.12,0.0532,0.218,0.0453,0.0186,0.0881,1,TRUE,TRUE
 17216,Viladasens,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17217,Viladamat,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17218,Vilademuls,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17220,Viladrau,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17221,Vilafant,Girona,2018,TRUE,2016,,reports,,0.202,0.104,0.293,0.062,0.028,0.0977,2,TRUE,TRUE
+17221,Vilafant,Girona,2018,TRUE,2016,,reports,,0.21,0.104,0.316,0.0659,0.0292,0.107,2,TRUE,TRUE
 17222,Vilaür,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17223,Vilajuïga,Girona,2018,TRUE,2017,,reports,,0.516,0.387,0.634,0.158,0.0745,0.271,10,FALSE,TRUE
+17223,Vilajuïga,Girona,2018,TRUE,2017,,reports,,0.521,0.417,0.624,0.159,0.0848,0.26,10,FALSE,TRUE
 17224,Vilallonga de Ter,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17225,Vilamacolum,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17226,Vilamalla,Girona,2018,TRUE,2014,,reports,,0.303,0.175,0.45,0.131,0.0612,0.23,2,TRUE,TRUE
+17226,Vilamalla,Girona,2018,TRUE,2014,,reports,,0.28,0.156,0.398,0.116,0.0514,0.19,2,TRUE,TRUE
 17227,Vilamaniscle,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17228,Vilanant,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17230,Vila-sacra,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17232,Vilopriu,Girona,2018,TRUE,2018,,reports,,0.158,0.0559,0.322,0.158,0.0559,0.322,2,TRUE,TRUE
+17232,Vilopriu,Girona,2018,TRUE,2018,,reports,,0.161,0.0615,0.278,0.161,0.0615,0.278,2,TRUE,TRUE
 17233,Vilobí d'Onyar,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17234,Biure,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-17901,"Cruïlles, Monells i Sant Sadurní de l'Heura",Girona,2018,TRUE,2015,,reports,,0.173,0.0813,0.3,0.0454,0.0136,0.103,0,TRUE,FALSE
+17901,"Cruïlles, Monells i Sant Sadurní de l'Heura",Girona,2018,TRUE,2015,,reports,,0.174,0.0738,0.278,0.0441,0.0119,0.0948,0,TRUE,FALSE
 17902,Forallac,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 17903,Sant Julià del Llor i Bonmatí,Girona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18001,Agrón,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2691,7 +2691,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 18014,Alhendín,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18015,Alicún de Ortega,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18016,Almegíjar,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-18017,Almuñécar,Granada,2018,TRUE,2015,,reports,,0.329,0.258,0.411,0.0792,0.0529,0.112,37,FALSE,FALSE
+18017,Almuñécar,Granada,2018,TRUE,2015,,reports,,0.32,0.235,0.424,0.0759,0.0478,0.112,37,FALSE,FALSE
 18018,Alquife,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18020,Arenas del Rey,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18021,Armilla,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2749,7 +2749,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 18084,Gójar,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18085,Gor,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18086,Gorafe,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-18087,Granada,Granada,2018,TRUE,2015,,reports,,0.139,0.0978,0.18,0.0519,0.0353,0.0689,119,FALSE,FALSE
+18087,Granada,Granada,2018,TRUE,2015,,reports,,0.143,0.102,0.199,0.0533,0.0365,0.0758,119,FALSE,FALSE
 18088,Guadahortuna,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18089,Guadix,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18093,Gualchos,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2790,7 +2790,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 18136,Montejícar,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18137,Montillana,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18138,Moraleda de Zafayona,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-18140,Motril,Granada,2018,TRUE,2018,,reports,,0.249,0.187,0.315,0.0869,0.0565,0.122,26,FALSE,FALSE
+18140,Motril,Granada,2018,TRUE,2018,,reports,,0.239,0.188,0.305,0.0805,0.0573,0.112,26,FALSE,FALSE
 18141,Murtas,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18143,Nigüelas,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18144,Nívar,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2816,7 +2816,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 18168,Quéntar,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18170,Rubite,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18171,Salar,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-18173,Salobreña,Granada,2018,TRUE,2017,,reports,,0.178,0.105,0.279,0.0351,0.0179,0.0627,3,TRUE,FALSE
+18173,Salobreña,Granada,2018,TRUE,2017,,reports,,0.22,0.123,0.346,0.0463,0.022,0.0828,3,TRUE,FALSE
 18174,Santa Cruz del Comercio,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18175,Santa Fe,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18176,Soportújar,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -2850,7 +2850,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 18913,Zagra,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18914,Valderrubio,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 18915,Domingo Pérez de Granada,Granada,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-18916,Torrenueva Costa,Granada,2018,TRUE,2016,,reports,,0.516,0.361,0.655,0.169,0.0791,0.275,3,TRUE,TRUE
+18916,Torrenueva Costa,Granada,2018,TRUE,2016,,reports,,0.484,0.341,0.619,0.145,0.0704,0.239,3,TRUE,TRUE
 19001,Abánades,Guadalajara,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 19002,Ablanque,Guadalajara,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 19003,Adobes,Guadalajara,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3405,7 +3405,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 22119,Gurrea de Gállego,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22122,Hoz de Jaca,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22124,Huerto,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-22125,Huesca,Huesca,2018,TRUE,2015,,reports,,0.0776,0.0359,0.128,0.0158,0.0065,0.0289,9,TRUE,FALSE
+22125,Huesca,Huesca,2018,TRUE,2015,,reports,,0.0783,0.0417,0.129,0.0159,0.00705,0.0283,9,TRUE,FALSE
 22126,Ibieca,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22127,Igriés,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22128,Ilche,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3427,7 +3427,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 22155,Monesma y Cajigar,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22156,Monflorite-Lascasas,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22157,Montanuy,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-22158,Monzón,Huesca,2018,TRUE,2015,,reports,,0.211,0.143,0.281,0.0596,0.0326,0.0951,22,FALSE,FALSE
+22158,Monzón,Huesca,2018,TRUE,2015,,reports,,0.204,0.133,0.269,0.0552,0.0304,0.0863,22,FALSE,FALSE
 22160,Naval,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22162,Novales,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 22163,Nueno,Huesca,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3554,7 +3554,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 23047,La Iruela,Jaén,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 23048,Iznatoraf,Jaén,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 23049,Jabalquinto,Jaén,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-23050,Jaén,Jaén,2018,TRUE,2017,,reports,,0.104,0.0393,0.175,0.0221,0.00768,0.0429,15,FALSE,FALSE
+23050,Jaén,Jaén,2018,TRUE,2017,,reports,,0.111,0.0477,0.19,0.0233,0.00805,0.0445,15,FALSE,FALSE
 23051,Jamilena,Jaén,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 23052,Jimena,Jaén,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 23053,Jódar,Jaén,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3819,15 +3819,15 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 24902,Villaornate y Castro,León,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25001,Abella de la Conca,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25002,Àger,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25003,Agramunt,Lleida,2018,TRUE,2018,,reports,,0.266,0.162,0.396,0.0829,0.0311,0.162,2,TRUE,TRUE
+25003,Agramunt,Lleida,2018,TRUE,2018,,reports,,0.279,0.139,0.424,0.0921,0.0269,0.181,2,TRUE,TRUE
 25004,Els Alamús,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25005,Alàs i Cerc,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25006,L'Albagés,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25007,Albatàrrec,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25008,Albesa,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25009,L'Albi,Lleida,2018,TRUE,2016,,reports,,0.287,0.157,0.444,0.0712,0.0239,0.17,0,TRUE,FALSE
+25009,L'Albi,Lleida,2018,TRUE,2016,,reports,,0.289,0.144,0.417,0.0709,0.0201,0.134,0,TRUE,FALSE
 25010,Alcanó,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25011,Alcarràs,Lleida,2018,TRUE,2016,,reports,,0.195,0.0835,0.347,0.0542,0.0162,0.118,0,TRUE,FALSE
+25011,Alcarràs,Lleida,2018,TRUE,2016,,reports,,0.188,0.0753,0.318,0.0504,0.0135,0.103,0,TRUE,FALSE
 25012,Alcoletge,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25013,Alfarràs,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25014,Alfés,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3838,7 +3838,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25020,Almatret,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25021,Almenar,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25022,Alòs de Balaguer,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25023,Alpicat,Lleida,2018,TRUE,2018,,reports,,0.226,0.133,0.331,0.077,0.0388,0.128,4,TRUE,FALSE
+25023,Alpicat,Lleida,2018,TRUE,2018,,reports,,0.262,0.145,0.363,0.0952,0.0425,0.15,4,TRUE,FALSE
 25024,Alt Àneu,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25025,Naut Aran,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25027,Anglesola,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3853,7 +3853,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25037,Les Avellanes i Santa Linya,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25038,Aitona,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25039,Baix Pallars,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25040,Balaguer,Lleida,2018,TRUE,2017,,reports,,0.137,0.0768,0.22,0.0377,0.0172,0.0711,3,TRUE,TRUE
+25040,Balaguer,Lleida,2018,TRUE,2017,,reports,,0.167,0.0959,0.237,0.0497,0.0233,0.0814,3,TRUE,TRUE
 25041,Barbens,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25042,La Baronia de Rialb,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25043,La Vall de Boí,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3874,7 +3874,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25059,Bossòst,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25060,Cabanabona,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25061,Cabó,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25062,Camarasa,Lleida,2018,TRUE,2016,,reports,,0.0639,0.0108,0.144,0.0639,0.0108,0.144,0,TRUE,FALSE
+25062,Camarasa,Lleida,2018,TRUE,2016,,reports,,0.0656,0.0122,0.184,0.0656,0.0122,0.184,0,TRUE,FALSE
 25063,Canejan,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25064,Castellar de la Ribera,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25067,Castelldans,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3882,7 +3882,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25069,Castelló de Farfanya,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25070,Castellserà,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25071,Cava,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25072,Cervera,Lleida,2018,TRUE,2017,,reports,,0.182,0.106,0.291,0.0477,0.0225,0.0939,3,TRUE,TRUE
+25072,Cervera,Lleida,2018,TRUE,2017,,reports,,0.21,0.13,0.315,0.0597,0.0277,0.111,3,TRUE,TRUE
 25073,Cervià de les Garrigues,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25074,Ciutadilla,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25075,Clariana de Cardener,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3903,7 +3903,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25096,La Fuliola,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25097,Fulleda,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25098,Gavet de la Conca,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25099,Golmés,Lleida,2018,TRUE,2018,,reports,,0.267,0.12,0.422,0.0884,0.0277,0.188,1,TRUE,TRUE
+25099,Golmés,Lleida,2018,TRUE,2018,,reports,,0.244,0.11,0.364,0.0723,0.0222,0.136,1,TRUE,TRUE
 25100,Gósol,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25101,La Granadella,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25102,La Granja d'Escarp,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3911,15 +3911,15 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25104,Granyena de Segarra,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25105,Granyena de les Garrigues,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25109,Guimerà,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25110,Guissona,Lleida,2018,TRUE,2017,,reports,,0.256,0.147,0.382,0.066,0.0302,0.128,4,TRUE,FALSE
+25110,Guissona,Lleida,2018,TRUE,2017,,reports,,0.318,0.188,0.431,0.0988,0.0432,0.173,4,TRUE,FALSE
 25111,Guixers,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25112,Ivars de Noguera,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25113,Ivars d'Urgell,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25114,Ivorra,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25115,Isona i Conca Dellà,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25118,Juncosa,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25119,Juneda,Lleida,2018,TRUE,2016,,reports,,0.269,0.129,0.429,0.0648,0.0198,0.147,0,TRUE,FALSE
-25120,Lleida,Lleida,2018,TRUE,2015,,reports,,0.126,0.0874,0.171,0.037,0.024,0.0521,57,FALSE,FALSE
+25119,Juneda,Lleida,2018,TRUE,2016,,reports,,0.259,0.101,0.417,0.0579,0.0135,0.131,0,TRUE,FALSE
+25120,Lleida,Lleida,2018,TRUE,2015,,reports,,0.135,0.0992,0.18,0.0393,0.0258,0.0551,57,FALSE,FALSE
 25121,Les,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25122,Linyola,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25123,Lladorre,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3979,7 +3979,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25183,Rialp,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25185,Ribera d'Urgellet,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25186,Riner,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25189,Rosselló,Lleida,2018,TRUE,2018,,reports,,0.339,0.219,0.479,0.165,0.0784,0.282,2,TRUE,TRUE
+25189,Rosselló,Lleida,2018,TRUE,2018,,reports,,0.372,0.245,0.491,0.19,0.088,0.313,2,TRUE,TRUE
 25190,Salàs de Pallars,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25191,Sanaüja,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25192,Sant Guim de Freixenet,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -3990,11 +3990,11 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25200,Sarroca de Lleida,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25201,Sarroca de Bellera,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25202,Senterada,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25203,La Seu d'Urgell,Lleida,2018,TRUE,2018,,reports,,0.201,0.105,0.301,0.061,0.0258,0.107,1,TRUE,TRUE
+25203,La Seu d'Urgell,Lleida,2018,TRUE,2018,,reports,,0.197,0.0897,0.304,0.0582,0.0223,0.106,1,TRUE,TRUE
 25204,Seròs,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25205,Sidamon,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25206,El Soleràs,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25207,Solsona,Lleida,2018,TRUE,2016,,reports,,0.215,0.109,0.356,0.0541,0.0219,0.117,10,FALSE,TRUE
+25207,Solsona,Lleida,2018,TRUE,2016,,reports,,0.187,0.087,0.304,0.0445,0.0168,0.089,10,FALSE,TRUE
 25208,Soriguera,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25209,Sort,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25210,Soses,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4002,7 +4002,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 25212,Sunyer,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25215,Talarn,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25216,Talavera,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-25217,Tàrrega,Lleida,2018,TRUE,2015,,reports,,0.248,0.174,0.322,0.0676,0.0393,0.0996,19,FALSE,FALSE
+25217,Tàrrega,Lleida,2018,TRUE,2015,,reports,,0.266,0.195,0.347,0.077,0.046,0.125,19,FALSE,FALSE
 25218,Tarrés,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25219,Tarroja de Segarra,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 25220,Térmens,Lleida,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4366,7 +4366,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 28075,Loeches,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28076,Lozoya,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28078,Madarcos,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-28079,Madrid,Madrid,2018,TRUE,2014,,reports,,0.0047,0.00306,0.00832,0.00282,0.00185,0.00495,93,FALSE,FALSE
+28079,Madrid,Madrid,2018,TRUE,2014,,reports,,0.0049,0.00257,0.0087,0.00294,0.00152,0.00529,93,FALSE,FALSE
 28080,Majadahonda,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28082,Manzanares el Real,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28083,Meco,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4396,7 +4396,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 28110,Perales de Tajuña,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28111,Pezuela de las Torres,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28112,Pinilla del Valle,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-28113,Pinto,Madrid,2018,TRUE,2016,,reports,,0.00971,0.00288,0.0267,0.00341,0.00106,0.00922,0,TRUE,FALSE
+28113,Pinto,Madrid,2018,TRUE,2016,,reports,,0.0117,0.00347,0.0276,0.00416,0.00123,0.0101,0,TRUE,FALSE
 28114,Piñuécar-Gandullas,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28115,Pozuelo de Alarcón,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28116,Pozuelo del Rey,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4442,7 +4442,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 28158,Valdemanco,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28159,Valdemaqueda,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28160,Valdemorillo,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-28161,Valdemoro,Madrid,2018,TRUE,2015,,reports,,0.0261,0.0135,0.048,0.00832,0.00433,0.0155,11,FALSE,FALSE
+28161,Valdemoro,Madrid,2018,TRUE,2015,,reports,,0.0238,0.00997,0.0442,0.00759,0.00309,0.0143,11,FALSE,FALSE
 28162,Valdeolmos-Alalpardo,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28163,Valdepiélagos,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 28164,Valdetorres de Jarama,Madrid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4472,10 +4472,10 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 29002,Alcaucín,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29003,Alfarnate,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29004,Alfarnatejo,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29005,Algarrobo,Málaga,2018,TRUE,2018,,reports,,0.464,0.311,0.585,0.191,0.0923,0.296,4,TRUE,FALSE
+29005,Algarrobo,Málaga,2018,TRUE,2018,,reports,,0.478,0.361,0.582,0.198,0.119,0.292,4,TRUE,FALSE
 29006,Algatocín,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29007,Alhaurín de la Torre,Málaga,2018,TRUE,2014,,reports,,0.425,0.376,0.478,0.21,0.17,0.254,483,FALSE,FALSE
-29008,Alhaurín el Grande,Málaga,2018,TRUE,2015,,reports,,0.205,0.102,0.315,0.061,0.0251,0.106,2,TRUE,TRUE
+29007,Alhaurín de la Torre,Málaga,2018,TRUE,2014,,reports,,0.433,0.367,0.491,0.215,0.164,0.264,483,FALSE,FALSE
+29008,Alhaurín el Grande,Málaga,2018,TRUE,2015,,reports,,0.24,0.105,0.351,0.0747,0.0249,0.128,2,TRUE,TRUE
 29009,Almáchar,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29010,Almargen,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29011,Almogía,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4492,7 +4492,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 29022,Benadalid,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29023,Benahavís,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29024,Benalauría,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29025,Benalmádena,Málaga,2018,TRUE,2015,,reports,,0.199,0.141,0.258,0.124,0.0876,0.163,47,FALSE,FALSE
+29025,Benalmádena,Málaga,2018,TRUE,2015,,reports,,0.223,0.159,0.288,0.139,0.0979,0.182,47,FALSE,FALSE
 29026,Benamargosa,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29027,Benamocarra,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29028,Benaoján,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4518,10 +4518,10 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 29048,Cuevas del Becerro,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29049,Cuevas de San Marcos,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29050,Cútar,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29051,Estepona,Málaga,2018,TRUE,2015,,reports,,0.22,0.152,0.303,0.0744,0.0473,0.113,24,FALSE,FALSE
+29051,Estepona,Málaga,2018,TRUE,2015,,reports,,0.232,0.166,0.321,0.0786,0.0519,0.118,24,FALSE,FALSE
 29052,Faraján,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29053,Frigiliana,Málaga,2018,TRUE,2018,,reports,,0.501,0.368,0.629,0.127,0.0608,0.216,6,TRUE,FALSE
-29054,Fuengirola,Málaga,2018,TRUE,2015,,reports,,0.233,0.18,0.298,0.183,0.14,0.235,29,FALSE,FALSE
+29053,Frigiliana,Málaga,2018,TRUE,2018,,reports,,0.523,0.379,0.654,0.139,0.067,0.249,6,TRUE,FALSE
+29054,Fuengirola,Málaga,2018,TRUE,2015,,reports,,0.24,0.186,0.3,0.188,0.145,0.236,29,FALSE,FALSE
 29055,Fuente de Piedra,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29056,Gaucín,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29057,Genalguacil,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4534,21 +4534,21 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 29064,Jubrique,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29065,Júzcar,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29066,Macharaviaya,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29067,Málaga,Málaga,2018,TRUE,2014,,reports,,0.143,0.112,0.17,0.0518,0.0396,0.0634,194,FALSE,FALSE
-29068,Manilva,Málaga,2018,TRUE,2017,,reports,,0.201,0.141,0.266,0.0884,0.0575,0.122,11,FALSE,FALSE
-29069,Marbella,Málaga,2018,TRUE,2014,,reports,,0.255,0.21,0.307,0.136,0.11,0.166,151,FALSE,FALSE
-29070,Mijas,Málaga,2018,TRUE,2014,,reports,,0.189,0.146,0.239,0.0715,0.0531,0.0947,29,FALSE,FALSE
+29067,Málaga,Málaga,2018,TRUE,2014,,reports,,0.149,0.108,0.182,0.0541,0.0376,0.0678,194,FALSE,FALSE
+29068,Manilva,Málaga,2018,TRUE,2017,,reports,,0.216,0.134,0.289,0.0967,0.0536,0.14,11,FALSE,FALSE
+29069,Marbella,Málaga,2018,TRUE,2014,,reports,,0.281,0.224,0.338,0.15,0.119,0.185,151,FALSE,FALSE
+29070,Mijas,Málaga,2018,TRUE,2014,,reports,,0.206,0.151,0.259,0.0781,0.0551,0.103,29,FALSE,FALSE
 29071,Moclinejo,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29072,Mollina,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29073,Monda,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29074,Montejaque,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29075,Nerja,Málaga,2018,TRUE,2016,,reports,,0.203,0.121,0.302,0.0385,0.0185,0.0652,6,TRUE,FALSE
+29075,Nerja,Málaga,2018,TRUE,2016,,reports,,0.203,0.124,0.281,0.038,0.0194,0.0598,6,TRUE,FALSE
 29076,Ojén,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29077,Parauta,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29079,Periana,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29080,Pizarra,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29081,Pujerra,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29082,Rincón de la Victoria,Málaga,2018,TRUE,2015,,reports,,0.343,0.288,0.42,0.193,0.157,0.242,48,FALSE,FALSE
+29082,Rincón de la Victoria,Málaga,2018,TRUE,2015,,reports,,0.374,0.312,0.44,0.215,0.172,0.257,48,FALSE,FALSE
 29083,Riogordo,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29084,Ronda,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29085,Salares,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4557,28 +4557,28 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 29088,Sierra de Yeguas,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29089,Teba,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29090,Tolox,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29091,Torrox,Málaga,2018,TRUE,2017,,reports,,0.32,0.211,0.425,0.0946,0.0513,0.149,5,TRUE,FALSE
+29091,Torrox,Málaga,2018,TRUE,2017,,reports,,0.35,0.237,0.452,0.108,0.0577,0.164,5,TRUE,FALSE
 29092,Totalán,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29093,Valle de Abdalajís,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29094,Vélez-Málaga,Málaga,2018,TRUE,2016,,reports,,0.301,0.252,0.352,0.102,0.0775,0.127,71,FALSE,FALSE
+29094,Vélez-Málaga,Málaga,2018,TRUE,2016,,reports,,0.327,0.276,0.387,0.115,0.0852,0.149,71,FALSE,FALSE
 29095,Villanueva de Algaidas,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29096,Villanueva del Rosario,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29097,Villanueva del Trabuco,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29098,Villanueva de Tapia,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29099,Viñuela,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29100,Yunquera,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-29901,Torremolinos,Málaga,2018,TRUE,2014,,reports,,0.222,0.168,0.281,0.121,0.0908,0.154,42,FALSE,FALSE
+29901,Torremolinos,Málaga,2018,TRUE,2014,,reports,,0.232,0.174,0.289,0.127,0.0927,0.161,42,FALSE,FALSE
 29902,Villanueva de la Concepción,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29903,Montecorto,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 29904,Serrato,Málaga,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30001,Abanilla,Murcia,2018,TRUE,2014,,reports,,0.14,0.0587,0.262,0.0893,0.0254,0.202,1,TRUE,TRUE
+30001,Abanilla,Murcia,2018,TRUE,2014,,reports,,0.134,0.0601,0.236,0.0788,0.0278,0.162,1,TRUE,TRUE
 30002,Abarán,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30003,Águilas,Murcia,2018,TRUE,2015,,reports,,0.276,0.202,0.347,0.051,0.0305,0.0779,14,FALSE,FALSE
+30003,Águilas,Murcia,2018,TRUE,2015,,reports,,0.288,0.217,0.369,0.0542,0.0331,0.0819,14,FALSE,FALSE
 30004,Albudeite,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30005,Alcantarilla,Murcia,2018,TRUE,2015,,reports,,0.131,0.0652,0.214,0.0808,0.0377,0.136,5,TRUE,FALSE
+30005,Alcantarilla,Murcia,2018,TRUE,2015,,reports,,0.127,0.0709,0.203,0.0771,0.0416,0.128,5,TRUE,FALSE
 30006,Aledo,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30007,Alguazas,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30008,Alhama de Murcia,Murcia,2018,TRUE,2015,,reports,,0.213,0.138,0.306,0.0914,0.0516,0.148,6,TRUE,FALSE
+30008,Alhama de Murcia,Murcia,2018,TRUE,2015,,reports,,0.226,0.142,0.325,0.098,0.0501,0.164,6,TRUE,FALSE
 30009,Archena,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30010,Beniel,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30011,Blanca,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -4586,36 +4586,36 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 30013,Calasparra,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30014,Campos del Río,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30015,Caravaca de la Cruz,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30016,Cartagena,Murcia,2018,TRUE,2014,,reports,,0.22,0.185,0.261,0.0674,0.0526,0.0862,182,FALSE,FALSE
+30016,Cartagena,Murcia,2018,TRUE,2014,,reports,,0.229,0.176,0.28,0.0703,0.0493,0.0923,182,FALSE,FALSE
 30017,Cehegín,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30018,Ceutí,Murcia,2018,TRUE,2015,,reports,,0.233,0.123,0.348,0.106,0.0507,0.168,4,TRUE,FALSE
+30018,Ceutí,Murcia,2018,TRUE,2015,,reports,,0.263,0.15,0.382,0.122,0.0622,0.195,4,TRUE,FALSE
 30019,Cieza,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30020,Fortuna,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30021,Fuente Álamo de Murcia,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30022,Jumilla,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30023,Librilla,Murcia,2018,TRUE,2018,,reports,,0.252,0.0906,0.428,0.0728,0.0176,0.162,1,TRUE,TRUE
+30023,Librilla,Murcia,2018,TRUE,2018,,reports,,0.277,0.12,0.441,0.0827,0.0244,0.172,1,TRUE,TRUE
 30024,Lorca,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30025,Lorquí,Murcia,2018,TRUE,2017,,reports,,0.167,0.0737,0.282,0.0924,0.0367,0.169,1,TRUE,TRUE
-30026,Mazarrón,Murcia,2018,TRUE,2014,,reports,,0.278,0.206,0.352,0.0708,0.044,0.102,15,FALSE,FALSE
-30027,Molina de Segura,Murcia,2018,TRUE,2014,,reports,,0.238,0.175,0.293,0.0806,0.0541,0.107,46,FALSE,FALSE
+30025,Lorquí,Murcia,2018,TRUE,2017,,reports,,0.179,0.0692,0.371,0.1,0.0341,0.239,1,TRUE,TRUE
+30026,Mazarrón,Murcia,2018,TRUE,2014,,reports,,0.329,0.257,0.408,0.0917,0.0602,0.134,15,FALSE,FALSE
+30027,Molina de Segura,Murcia,2018,TRUE,2014,,reports,,0.25,0.184,0.306,0.0845,0.0572,0.112,46,FALSE,FALSE
 30028,Moratalla,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30029,Mula,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30030,Murcia,Murcia,2018,TRUE,2014,,reports,,0.214,0.171,0.251,0.0645,0.0483,0.0798,250,FALSE,FALSE
+30030,Murcia,Murcia,2018,TRUE,2014,,reports,,0.232,0.184,0.281,0.0708,0.0521,0.0937,250,FALSE,FALSE
 30031,Ojós,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30032,Pliego,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30033,Puerto Lumbreras,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30034,Ricote,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30035,San Javier,Murcia,2018,TRUE,2015,,reports,,0.241,0.184,0.305,0.0897,0.0641,0.125,21,FALSE,FALSE
-30036,San Pedro del Pinatar,Murcia,2018,TRUE,2014,,reports,,0.141,0.0793,0.216,0.0509,0.0281,0.0785,4,TRUE,FALSE
+30035,San Javier,Murcia,2018,TRUE,2015,,reports,,0.255,0.188,0.32,0.0957,0.0645,0.131,21,FALSE,FALSE
+30036,San Pedro del Pinatar,Murcia,2018,TRUE,2014,,reports,,0.177,0.106,0.288,0.0651,0.0371,0.112,4,TRUE,FALSE
 30037,Torre-Pacheco,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30038,Las Torres de Cotillas,Murcia,2018,TRUE,2015,,reports,,0.0845,0.033,0.173,0.0308,0.0114,0.0663,0,TRUE,FALSE
+30038,Las Torres de Cotillas,Murcia,2018,TRUE,2015,,reports,,0.0928,0.0375,0.162,0.0336,0.0125,0.0596,0,TRUE,FALSE
 30039,Totana,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30040,Ulea,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30041,La Unión,Murcia,2018,TRUE,2015,,reports,,0.241,0.137,0.381,0.184,0.0901,0.318,4,TRUE,FALSE
+30041,La Unión,Murcia,2018,TRUE,2015,,reports,,0.212,0.119,0.321,0.153,0.0768,0.239,4,TRUE,FALSE
 30042,Villanueva del Río Segura,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 30043,Yecla,Murcia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-30901,Santomera,Murcia,2018,TRUE,2018,,reports,,0.199,0.0966,0.325,0.0739,0.0274,0.158,2,TRUE,TRUE
-30902,Los Alcázares,Murcia,2018,TRUE,2014,,reports,,0.275,0.209,0.347,0.119,0.0853,0.158,20,FALSE,FALSE
+30901,Santomera,Murcia,2018,TRUE,2018,,reports,,0.159,0.0684,0.273,0.0528,0.0182,0.105,2,TRUE,TRUE
+30902,Los Alcázares,Murcia,2018,TRUE,2014,,reports,,0.271,0.191,0.364,0.116,0.0762,0.169,20,FALSE,FALSE
 31001,Abáigar,Navarra,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 31002,Abárzuza/Abartzuza,Navarra,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 31003,Abaurregaina/Abaurrea Alta,Navarra,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6061,7 +6061,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 41076,Pruna,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41077,La Puebla de Cazalla,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41078,La Puebla de los Infantes,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-41079,La Puebla del Río,Sevilla,2018,TRUE,2015,,reports,,0.0554,0.0196,0.123,0.0047,0.00119,0.0121,0,TRUE,FALSE
+41079,La Puebla del Río,Sevilla,2018,TRUE,2015,,reports,,0.0565,0.0173,0.126,0.00445,0.00106,0.0104,0,TRUE,FALSE
 41080,El Real de la Jara,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41081,La Rinconada,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41082,La Roda de Andalucía,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6073,7 +6073,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 41088,San Nicolás del Puerto,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41089,Santiponce,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41090,El Saucejo,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-41091,Sevilla,Sevilla,2018,TRUE,2015,,reports,,0.043,0.0221,0.0694,0.0276,0.0141,0.0451,453,FALSE,FALSE
+41091,Sevilla,Sevilla,2018,TRUE,2015,,reports,,0.0403,0.022,0.0626,0.0258,0.014,0.0402,453,FALSE,FALSE
 41092,Tocina,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41093,Tomares,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 41094,Umbrete,Sevilla,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6279,53 +6279,53 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 43005,Alcover,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43006,Aldover,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43007,L'Aleixar,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43008,Alfara de Carles,Tarragona,2018,TRUE,2018,,reports,,0.179,0.0651,0.309,0.179,0.0651,0.309,3,TRUE,TRUE
+43008,Alfara de Carles,Tarragona,2018,TRUE,2018,,reports,,0.155,0.055,0.285,0.155,0.055,0.285,3,TRUE,TRUE
 43009,Alforja,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43010,Alió,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43011,Almoster,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43012,Altafulla,Tarragona,2018,TRUE,2014,,reports,,0.343,0.273,0.428,0.167,0.123,0.222,12,FALSE,FALSE
-43013,L'Ametlla de Mar,Tarragona,2018,TRUE,2015,,reports,,0.47,0.396,0.537,0.179,0.129,0.23,31,FALSE,FALSE
+43012,Altafulla,Tarragona,2018,TRUE,2014,,reports,,0.302,0.226,0.406,0.14,0.0963,0.212,12,FALSE,FALSE
+43013,L'Ametlla de Mar,Tarragona,2018,TRUE,2015,,reports,,0.448,0.372,0.525,0.161,0.108,0.219,31,FALSE,FALSE
 43014,Amposta,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43015,Arbolí,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43016,L'Arboç,Tarragona,2018,TRUE,2015,,reports,,0.178,0.0863,0.292,0.0777,0.0308,0.137,0,TRUE,FALSE
+43016,L'Arboç,Tarragona,2018,TRUE,2015,,reports,,0.181,0.0631,0.308,0.0776,0.0228,0.154,0,TRUE,FALSE
 43017,L'Argentera,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43018,Arnes,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43019,Ascó,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43020,Banyeres del Penedès,Tarragona,2018,TRUE,2016,,reports,,0.205,0.117,0.319,0.0921,0.0468,0.166,1,TRUE,TRUE
+43020,Banyeres del Penedès,Tarragona,2018,TRUE,2016,,reports,,0.196,0.106,0.317,0.0851,0.0389,0.154,1,TRUE,TRUE
 43021,Barberà de la Conca,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43022,Batea,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43023,Bellmunt del Priorat,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43024,Bellvei,Tarragona,2018,TRUE,2017,,reports,,0.28,0.176,0.405,0.113,0.0628,0.19,2,TRUE,TRUE
+43024,Bellvei,Tarragona,2018,TRUE,2017,,reports,,0.26,0.126,0.37,0.101,0.0413,0.165,2,TRUE,TRUE
 43025,Benifallet,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43026,Benissanet,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43027,La Bisbal de Falset,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43028,La Bisbal del Penedès,Tarragona,2018,TRUE,2015,,reports,,0.319,0.192,0.471,0.104,0.0454,0.207,1,TRUE,TRUE
-43029,Blancafort,Tarragona,2018,TRUE,2016,,reports,,0.126,0.0401,0.287,0.126,0.0401,0.287,0,TRUE,FALSE
+43028,La Bisbal del Penedès,Tarragona,2018,TRUE,2015,,reports,,0.339,0.203,0.476,0.113,0.0491,0.204,1,TRUE,TRUE
+43029,Blancafort,Tarragona,2018,TRUE,2016,,reports,,0.107,0.0325,0.215,0.107,0.0325,0.215,0,TRUE,FALSE
 43030,Bonastre,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43031,Les Borges del Camp,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43032,Bot,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43033,Botarell,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43034,Bràfim,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43035,Cabacés,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43036,Cabra del Camp,Tarragona,2018,TRUE,2014,,reports,,0.352,0.181,0.514,0.0875,0.0285,0.185,0,TRUE,FALSE
-43037,Calafell,Tarragona,2018,TRUE,2014,,reports,,0.336,0.271,0.407,0.181,0.142,0.228,37,FALSE,FALSE
-43038,Cambrils,Tarragona,2018,TRUE,2015,,reports,,0.336,0.273,0.395,0.161,0.125,0.199,48,FALSE,FALSE
+43036,Cabra del Camp,Tarragona,2018,TRUE,2014,,reports,,0.387,0.21,0.536,0.104,0.0344,0.193,0,TRUE,FALSE
+43037,Calafell,Tarragona,2018,TRUE,2014,,reports,,0.308,0.238,0.375,0.164,0.121,0.204,37,FALSE,FALSE
+43038,Cambrils,Tarragona,2018,TRUE,2015,,reports,,0.348,0.279,0.418,0.168,0.125,0.215,48,FALSE,FALSE
 43039,Capafonts,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43040,Capçanes,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43041,Caseres,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43042,Castellvell del Camp,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43043,El Catllar,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43044,La Sénia,Tarragona,2018,TRUE,2017,,reports,,0.211,0.123,0.295,0.0573,0.0238,0.0982,3,TRUE,TRUE
+43044,La Sénia,Tarragona,2018,TRUE,2017,,reports,,0.204,0.119,0.284,0.0527,0.023,0.0901,3,TRUE,TRUE
 43045,Colldejou,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43046,Conesa,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43047,Constantí,Tarragona,2018,TRUE,2018,,reports,,0.295,0.222,0.408,0.16,0.106,0.251,9,TRUE,FALSE
+43047,Constantí,Tarragona,2018,TRUE,2018,,reports,,0.279,0.186,0.372,0.145,0.0841,0.217,9,TRUE,FALSE
 43048,Corbera d'Ebre,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43049,Cornudella de Montsant,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43050,Creixell,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43051,Cunit,Tarragona,2018,TRUE,2014,,reports,,0.241,0.152,0.313,0.138,0.0849,0.184,12,FALSE,FALSE
+43051,Cunit,Tarragona,2018,TRUE,2014,,reports,,0.231,0.162,0.299,0.133,0.0914,0.175,12,FALSE,FALSE
 43052,Xerta,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43053,Duesaigües,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43054,L'Espluga de Francolí,Tarragona,2018,TRUE,2015,,reports,,0.298,0.161,0.457,0.1,0.035,0.217,0,TRUE,FALSE
+43054,L'Espluga de Francolí,Tarragona,2018,TRUE,2015,,reports,,0.269,0.13,0.415,0.0837,0.0262,0.172,0,TRUE,FALSE
 43055,Falset,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43056,La Fatarella,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43057,La Febró,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6347,7 +6347,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 43073,Llorac,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43074,Llorenç del Penedès,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43075,Margalef,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43076,Marçà,Tarragona,2018,TRUE,2015,,reports,,0.115,0.0374,0.237,0.115,0.0374,0.237,0,TRUE,FALSE
+43076,Marçà,Tarragona,2018,TRUE,2015,,reports,,0.111,0.0326,0.243,0.111,0.0326,0.243,0,TRUE,FALSE
 43077,Mas de Barberans,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43078,Masdenverge,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43079,Masllorenç,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6362,19 +6362,19 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 43089,Montferri,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43090,El Montmell,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43091,Mont-ral,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43092,Mont-roig del Camp,Tarragona,2018,TRUE,2017,,reports,,0.399,0.336,0.461,0.178,0.134,0.234,83,FALSE,FALSE
-43093,Móra d'Ebre,Tarragona,2018,TRUE,2014,,reports,,0.363,0.187,0.524,0.0914,0.0279,0.184,0,TRUE,FALSE
+43092,Mont-roig del Camp,Tarragona,2018,TRUE,2017,,reports,,0.394,0.33,0.452,0.172,0.126,0.215,83,FALSE,FALSE
+43093,Móra d'Ebre,Tarragona,2018,TRUE,2014,,reports,,0.361,0.19,0.512,0.0887,0.0282,0.179,0,TRUE,FALSE
 43094,Móra la Nova,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43095,El Morell,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43096,La Morera de Montsant,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43097,La Nou de Gaià,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43098,Nulles,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43099,La Palma d'Ebre,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43100,Els Pallaresos,Tarragona,2018,TRUE,2018,,reports,,0.352,0.208,0.484,0.156,0.0835,0.239,3,TRUE,TRUE
+43100,Els Pallaresos,Tarragona,2018,TRUE,2018,,reports,,0.364,0.216,0.51,0.164,0.0856,0.257,3,TRUE,TRUE
 43101,Passanant i Belltall,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43102,Paüls,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43103,Perafort,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43104,El Perelló,Tarragona,2018,TRUE,2018,,reports,,0.455,0.308,0.601,0.179,0.0832,0.296,3,TRUE,FALSE
+43104,El Perelló,Tarragona,2018,TRUE,2018,,reports,,0.405,0.257,0.549,0.139,0.0585,0.25,3,TRUE,FALSE
 43105,Les Piles,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43106,El Pinell de Brai,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43107,Pira,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6389,11 +6389,11 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 43116,Prades,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43117,Prat de Comte,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43118,Pratdip,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43119,Puigpelat,Tarragona,2018,TRUE,2018,,reports,,0.33,0.193,0.454,0.153,0.0675,0.254,2,TRUE,TRUE
-43120,Querol,Tarragona,2018,TRUE,2018,,reports,,0.379,0.228,0.508,0.0879,0.0265,0.164,1,TRUE,TRUE
-43121,Rasquera,Tarragona,2018,TRUE,2015,,reports,,0.111,0.0272,0.253,0.111,0.0272,0.253,0,TRUE,FALSE
+43119,Puigpelat,Tarragona,2018,TRUE,2018,,reports,,0.298,0.176,0.419,0.126,0.0564,0.212,2,TRUE,TRUE
+43120,Querol,Tarragona,2018,TRUE,2018,,reports,,0.382,0.234,0.522,0.0898,0.0307,0.18,1,TRUE,TRUE
+43121,Rasquera,Tarragona,2018,TRUE,2015,,reports,,0.103,0.0288,0.208,0.103,0.0288,0.208,0,TRUE,FALSE
 43122,Renau,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43123,Reus,Tarragona,2018,TRUE,2014,,reports,,0.166,0.122,0.215,0.0805,0.0566,0.109,35,FALSE,FALSE
+43123,Reus,Tarragona,2018,TRUE,2014,,reports,,0.164,0.12,0.208,0.0785,0.0557,0.103,35,FALSE,FALSE
 43124,La Riba,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43125,Riba-roja d'Ebre,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43126,La Riera de Gaià,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6401,39 +6401,39 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 43128,Riudecols,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43129,Riudoms,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43130,Rocafort de Queralt,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43131,Roda de Berà,Tarragona,2018,TRUE,2015,,reports,,0.332,0.24,0.431,0.139,0.0943,0.196,19,FALSE,FALSE
+43131,Roda de Berà,Tarragona,2018,TRUE,2015,,reports,,0.351,0.263,0.453,0.149,0.103,0.208,19,FALSE,FALSE
 43132,Rodonyà,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43133,Roquetes,Tarragona,2018,TRUE,2015,,reports,,0.274,0.181,0.41,0.0777,0.0358,0.161,2,TRUE,TRUE
+43133,Roquetes,Tarragona,2018,TRUE,2015,,reports,,0.325,0.217,0.459,0.101,0.046,0.184,2,TRUE,TRUE
 43134,El Rourell,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43135,Salomó,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43136,Sant Carles de la Ràpita,Tarragona,2018,TRUE,2015,,reports,,0.177,0.087,0.265,0.0406,0.0156,0.0738,4,TRUE,FALSE
-43137,Sant Jaume dels Domenys,Tarragona,2018,TRUE,2014,,reports,,0.285,0.141,0.477,0.0733,0.023,0.176,0,TRUE,FALSE
+43136,Sant Carles de la Ràpita,Tarragona,2018,TRUE,2015,,reports,,0.186,0.109,0.275,0.044,0.0214,0.0805,4,TRUE,FALSE
+43137,Sant Jaume dels Domenys,Tarragona,2018,TRUE,2014,,reports,,0.267,0.132,0.414,0.0632,0.022,0.129,0,TRUE,FALSE
 43138,Santa Bàrbara,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43139,Santa Coloma de Queralt,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43140,Santa Oliva,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43141,Pontils,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43142,Sarral,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43143,Savallà del Comtat,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43144,La Secuita,Tarragona,2018,TRUE,2018,,reports,,0.273,0.187,0.38,0.108,0.0557,0.2,2,TRUE,TRUE
-43145,La Selva del Camp,Tarragona,2018,TRUE,2015,,reports,,0.224,0.122,0.348,0.0665,0.0297,0.131,3,TRUE,TRUE
+43144,La Secuita,Tarragona,2018,TRUE,2018,,reports,,0.289,0.194,0.388,0.118,0.0597,0.198,2,TRUE,TRUE
+43145,La Selva del Camp,Tarragona,2018,TRUE,2015,,reports,,0.223,0.131,0.335,0.0648,0.0306,0.117,3,TRUE,TRUE
 43146,Senan,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43147,Solivella,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43148,Tarragona,Tarragona,2018,TRUE,2014,,reports,,0.227,0.178,0.271,0.137,0.104,0.168,86,FALSE,FALSE
+43148,Tarragona,Tarragona,2018,TRUE,2014,,reports,,0.229,0.18,0.275,0.138,0.104,0.172,86,FALSE,FALSE
 43149,Tivenys,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43150,Tivissa,Tarragona,2018,TRUE,2015,,reports,,0.175,0.0864,0.281,0.0897,0.0294,0.159,0,TRUE,FALSE
+43150,Tivissa,Tarragona,2018,TRUE,2015,,reports,,0.185,0.0882,0.29,0.0943,0.0315,0.172,0,TRUE,FALSE
 43151,La Torre de Fontaubella,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43152,La Torre de l'Espanyol,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43153,Torredembarra,Tarragona,2018,TRUE,2014,,reports,,0.271,0.189,0.336,0.167,0.112,0.212,11,FALSE,FALSE
-43154,Torroja del Priorat,Tarragona,2018,TRUE,2016,,reports,,0.131,0.0326,0.304,0.131,0.0326,0.304,0,TRUE,FALSE
-43155,Tortosa,Tarragona,2018,TRUE,2014,,reports,,0.214,0.142,0.304,0.0517,0.0273,0.0873,5,TRUE,FALSE
+43153,Torredembarra,Tarragona,2018,TRUE,2014,,reports,,0.256,0.18,0.326,0.157,0.107,0.204,11,FALSE,FALSE
+43154,Torroja del Priorat,Tarragona,2018,TRUE,2016,,reports,,0.13,0.0311,0.349,0.13,0.0311,0.349,0,TRUE,FALSE
+43155,Tortosa,Tarragona,2018,TRUE,2014,,reports,,0.196,0.12,0.274,0.0444,0.0226,0.0729,5,TRUE,FALSE
 43156,Ulldecona,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43157,Ulldemolins,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43158,Vallclara,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43159,Vallfogona de Riucorb,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43160,Vallmoll,Tarragona,2018,TRUE,2015,,reports,,0.375,0.232,0.54,0.146,0.0642,0.28,2,TRUE,TRUE
-43161,Valls,Tarragona,2018,TRUE,2018,,reports,,0.164,0.0998,0.254,0.0544,0.0286,0.0939,3,TRUE,TRUE
-43162,Vandellòs i l'Hospitalet de l'Infant,Tarragona,2018,TRUE,2015,,reports,,0.139,0.0654,0.239,0.0414,0.0147,0.086,0,TRUE,FALSE
-43163,El Vendrell,Tarragona,2018,TRUE,2015,,reports,,0.237,0.179,0.306,0.101,0.0736,0.139,25,FALSE,FALSE
+43160,Vallmoll,Tarragona,2018,TRUE,2015,,reports,,0.36,0.23,0.513,0.133,0.0599,0.252,2,TRUE,TRUE
+43161,Valls,Tarragona,2018,TRUE,2018,,reports,,0.172,0.103,0.247,0.0562,0.0279,0.0892,3,TRUE,TRUE
+43162,Vandellòs i l'Hospitalet de l'Infant,Tarragona,2018,TRUE,2015,,reports,,0.13,0.0523,0.236,0.0374,0.0118,0.0828,0,TRUE,FALSE
+43163,El Vendrell,Tarragona,2018,TRUE,2015,,reports,,0.228,0.173,0.295,0.0964,0.0702,0.132,25,FALSE,FALSE
 43164,Vespella de Gaià,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43165,Vilabella,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43166,Vilallonga del Camp,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6441,7 +6441,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 43168,Vilanova de Prades,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43169,Vilaplana,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43170,Vila-rodona,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43171,Vila-seca,Tarragona,2018,TRUE,2015,,reports,,0.157,0.0974,0.225,0.0774,0.0456,0.118,5,TRUE,FALSE
+43171,Vila-seca,Tarragona,2018,TRUE,2015,,reports,,0.152,0.0923,0.212,0.074,0.042,0.111,5,TRUE,FALSE
 43172,Vilaverd,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43173,La Vilella Alta,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43174,La Vilella Baixa,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6453,7 +6453,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 43902,Sant Jaume d'Enveja,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43903,Camarles,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43904,L'Aldea,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-43905,Salou,Tarragona,2018,TRUE,2015,,reports,,0.246,0.193,0.307,0.168,0.129,0.213,26,FALSE,FALSE
+43905,Salou,Tarragona,2018,TRUE,2015,,reports,,0.247,0.192,0.308,0.168,0.127,0.213,26,FALSE,FALSE
 43906,L'Ampolla,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 43907,La Canonja,Tarragona,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44001,Ababuj,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6592,7 +6592,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 44152,Monforte de Moyuela,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44153,Monreal del Campo,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44154,Monroyo,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-44155,Montalbán,Teruel,2018,TRUE,2017,,reports,,0.16,0.0594,0.293,0.0541,0.0124,0.136,0,TRUE,FALSE
+44155,Montalbán,Teruel,2018,TRUE,2017,,reports,,0.164,0.0641,0.267,0.0542,0.0128,0.116,0,TRUE,FALSE
 44156,Monteagudo del Castillo,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44157,Monterde de Albarracín,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44158,Mora de Rubielos,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6646,7 +6646,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 44212,Seno,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44213,Singra,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44215,Terriente,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-44216,Teruel,Teruel,2018,TRUE,2014,,reports,,0.0785,0.0405,0.138,0.0145,0.00651,0.0295,6,TRUE,FALSE
+44216,Teruel,Teruel,2018,TRUE,2014,,reports,,0.0863,0.043,0.15,0.0166,0.00684,0.0328,6,TRUE,FALSE
 44217,Toril y Masegoso,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44218,Tormón,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 44219,Tornos,Teruel,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6771,7 +6771,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 45078,Huerta de Valdecarábanos,Toledo,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 45079,La Iglesuela del Tiétar,Toledo,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 45080,Illán de Vacas,Toledo,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-45081,Illescas,Toledo,2018,TRUE,2015,,reports,,0.0576,0.0196,0.122,0.0197,0.00627,0.0436,2,TRUE,TRUE
+45081,Illescas,Toledo,2018,TRUE,2015,,reports,,0.0469,0.015,0.1,0.0158,0.00475,0.0344,2,TRUE,TRUE
 45082,Lagartera,Toledo,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 45083,Layos,Toledo,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 45084,Lillo,Toledo,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6899,88 +6899,88 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 46001,Ademuz,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46002,Ador,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46003,Atzeneta d'Albaida,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46004,Agullent,València/Valencia,2018,TRUE,2015,,reports,,0.281,0.121,0.491,0.124,0.0391,0.269,0,TRUE,FALSE
+46004,Agullent,València/Valencia,2018,TRUE,2015,,reports,,0.274,0.104,0.467,0.117,0.0318,0.25,0,TRUE,FALSE
 46005,Alaquàs,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46006,Albaida,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46007,Albal,València/Valencia,2018,TRUE,2018,,reports,,0.132,0.0493,0.222,0.0648,0.0227,0.112,1,TRUE,TRUE
+46007,Albal,València/Valencia,2018,TRUE,2018,,reports,,0.142,0.0546,0.243,0.0688,0.0246,0.122,1,TRUE,TRUE
 46008,Albalat de la Ribera,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46009,Albalat dels Sorells,València/Valencia,2018,TRUE,2015,,reports,,0.369,0.258,0.497,0.133,0.0767,0.212,3,TRUE,TRUE
-46010,Albalat dels Tarongers,València/Valencia,2018,TRUE,2015,,reports,,0.529,0.398,0.647,0.176,0.0921,0.283,4,TRUE,FALSE
-46011,Alberic,València/Valencia,2018,TRUE,2017,,reports,,0.338,0.205,0.495,0.132,0.0679,0.23,2,TRUE,TRUE
+46009,Albalat dels Sorells,València/Valencia,2018,TRUE,2015,,reports,,0.404,0.239,0.534,0.153,0.0702,0.24,3,TRUE,TRUE
+46010,Albalat dels Tarongers,València/Valencia,2018,TRUE,2015,,reports,,0.488,0.35,0.613,0.146,0.0757,0.238,4,TRUE,FALSE
+46011,Alberic,València/Valencia,2018,TRUE,2017,,reports,,0.356,0.219,0.509,0.142,0.0733,0.235,2,TRUE,TRUE
 46012,Alborache,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46013,Alboraia/Alboraya,València/Valencia,2018,TRUE,2015,,reports,,0.323,0.255,0.399,0.132,0.095,0.173,28,FALSE,FALSE
+46013,Alboraia/Alboraya,València/Valencia,2018,TRUE,2015,,reports,,0.315,0.244,0.387,0.128,0.0939,0.165,28,FALSE,FALSE
 46014,Albuixech,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46015,Alcàsser,València/Valencia,2018,TRUE,2018,,reports,,0.25,0.144,0.352,0.107,0.054,0.172,3,TRUE,TRUE
+46015,Alcàsser,València/Valencia,2018,TRUE,2018,,reports,,0.25,0.135,0.364,0.105,0.0521,0.17,3,TRUE,TRUE
 46016,Alcàntera de Xúquer,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46017,Alzira,València/Valencia,2018,TRUE,2015,,reports,,0.23,0.165,0.294,0.0636,0.0392,0.087,15,FALSE,FALSE
+46017,Alzira,València/Valencia,2018,TRUE,2015,,reports,,0.228,0.176,0.295,0.0618,0.0436,0.0887,15,FALSE,FALSE
 46018,Alcublas,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46019,l'Alcúdia,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46020,l'Alcúdia de Crespins,València/Valencia,2018,TRUE,2017,,reports,,0.389,0.242,0.515,0.188,0.103,0.279,3,TRUE,TRUE
-46021,Aldaia,València/Valencia,2018,TRUE,2017,,reports,,0.0743,0.0397,0.131,0.041,0.0206,0.0748,4,TRUE,TRUE
-46022,Alfafar,València/Valencia,2018,TRUE,2015,,reports,,0.15,0.078,0.258,0.0477,0.0236,0.0861,5,TRUE,TRUE
+46020,l'Alcúdia de Crespins,València/Valencia,2018,TRUE,2017,,reports,,0.314,0.158,0.446,0.141,0.0598,0.218,3,TRUE,TRUE
+46021,Aldaia,València/Valencia,2018,TRUE,2017,,reports,,0.0732,0.04,0.131,0.0395,0.0208,0.0718,4,TRUE,TRUE
+46022,Alfafar,València/Valencia,2018,TRUE,2015,,reports,,0.152,0.0848,0.253,0.047,0.0231,0.085,5,TRUE,TRUE
 46023,Alfauir,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46024,Alfara de la Baronia,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46025,Alfara del Patriarca,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46026,Alfarp,València/Valencia,2018,TRUE,2016,,reports,,0.339,0.186,0.49,0.0982,0.037,0.183,1,TRUE,TRUE
-46027,Alfarrasí,València/Valencia,2018,TRUE,2015,,reports,,0.31,0.133,0.552,0.172,0.0513,0.375,0,TRUE,FALSE
-46028,Algar de Palancia,València/Valencia,2018,TRUE,2015,,reports,,0.357,0.175,0.532,0.103,0.028,0.216,0,TRUE,FALSE
+46026,Alfarp,València/Valencia,2018,TRUE,2016,,reports,,0.344,0.185,0.499,0.0987,0.038,0.179,1,TRUE,TRUE
+46027,Alfarrasí,València/Valencia,2018,TRUE,2015,,reports,,0.322,0.154,0.535,0.176,0.0638,0.36,0,TRUE,FALSE
+46028,Algar de Palancia,València/Valencia,2018,TRUE,2015,,reports,,0.342,0.145,0.512,0.0965,0.0232,0.217,0,TRUE,FALSE
 46029,Algemesí,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46030,Algímia d'Alfara,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46031,Alginet,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46032,Almàssera,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46033,Almiserà,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46034,Almoines,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46035,Almussafes,València/Valencia,2018,TRUE,2018,,reports,,0.16,0.0768,0.269,0.105,0.0476,0.185,2,TRUE,TRUE
+46035,Almussafes,València/Valencia,2018,TRUE,2018,,reports,,0.144,0.0665,0.241,0.0925,0.0398,0.162,2,TRUE,TRUE
 46036,Alpuente,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46037,l'Alqueria de la Comtessa,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46038,Andilla,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46039,Anna,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46040,Antella,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46041,Aras de los Olmos,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46042,Aielo de Malferit,València/Valencia,2018,TRUE,2018,,reports,,0.279,0.174,0.413,0.0721,0.0318,0.138,1,TRUE,TRUE
+46042,Aielo de Malferit,València/Valencia,2018,TRUE,2018,,reports,,0.263,0.13,0.404,0.0642,0.0232,0.114,1,TRUE,TRUE
 46043,Aielo de Rugat,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46044,Ayora,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46045,Barxeta,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46046,Barx,València/Valencia,2018,TRUE,2015,,reports,,0.389,0.223,0.562,0.0881,0.0326,0.178,0,TRUE,FALSE
+46046,Barx,València/Valencia,2018,TRUE,2015,,reports,,0.358,0.204,0.523,0.0751,0.0284,0.151,0,TRUE,FALSE
 46047,Bèlgida,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46048,Bellreguard,València/Valencia,2018,TRUE,2015,,reports,,0.255,0.116,0.437,0.142,0.0588,0.267,0,TRUE,FALSE
+46048,Bellreguard,València/Valencia,2018,TRUE,2015,,reports,,0.222,0.092,0.367,0.12,0.0463,0.209,0,TRUE,FALSE
 46049,Bellús,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46050,Benagéber,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46051,Benaguasil,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46052,Benavites,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46053,Beneixida,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46054,Benetússer,València/Valencia,2018,TRUE,2017,,reports,,0.201,0.0996,0.324,0.196,0.0966,0.316,1,TRUE,TRUE
+46054,Benetússer,València/Valencia,2018,TRUE,2017,,reports,,0.185,0.0867,0.313,0.18,0.0841,0.305,1,TRUE,TRUE
 46055,Beniarjó,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46056,Beniatjar,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46057,Benicolet,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46058,Benifairó de les Valls,València/Valencia,2018,TRUE,2016,,reports,,0.438,0.288,0.605,0.12,0.054,0.226,2,TRUE,TRUE
+46058,Benifairó de les Valls,València/Valencia,2018,TRUE,2016,,reports,,0.453,0.288,0.604,0.126,0.0536,0.233,2,TRUE,TRUE
 46059,Benifairó de la Valldigna,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46060,Benifaió,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46061,Beniflá,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46062,Benigànim,València/Valencia,2018,TRUE,2016,,reports,,0.332,0.202,0.484,0.106,0.0499,0.195,0,TRUE,FALSE
+46062,Benigànim,València/Valencia,2018,TRUE,2016,,reports,,0.335,0.172,0.498,0.108,0.0396,0.199,0,TRUE,FALSE
 46063,Benimodo,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46064,Benimuslem,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46065,Beniparrell,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46066,Benirredrà,València/Valencia,2018,TRUE,2015,,reports,,0.262,0.0698,0.463,0.144,0.0348,0.279,0,TRUE,FALSE
+46066,Benirredrà,València/Valencia,2018,TRUE,2015,,reports,,0.26,0.0616,0.491,0.144,0.0305,0.295,0,TRUE,FALSE
 46067,Benissanó,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46068,Benissoda,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46069,Benissuera,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46070,Bétera,València/Valencia,2018,TRUE,2016,,reports,,0.325,0.253,0.404,0.122,0.0856,0.165,30,FALSE,FALSE
+46070,Bétera,València/Valencia,2018,TRUE,2016,,reports,,0.306,0.249,0.364,0.11,0.0818,0.144,30,FALSE,FALSE
 46071,Bicorp,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46072,Bocairent,València/Valencia,2018,TRUE,2017,,reports,,0.419,0.294,0.537,0.127,0.0611,0.21,3,TRUE,TRUE
-46073,Bolbaite,València/Valencia,2018,TRUE,2015,,reports,,0.413,0.252,0.582,0.0888,0.0311,0.183,0,TRUE,FALSE
+46072,Bocairent,València/Valencia,2018,TRUE,2017,,reports,,0.402,0.286,0.547,0.117,0.057,0.215,3,TRUE,TRUE
+46073,Bolbaite,València/Valencia,2018,TRUE,2015,,reports,,0.395,0.176,0.576,0.0857,0.018,0.18,0,TRUE,FALSE
 46074,Bonrepòs i Mirambell,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46075,Bufali,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46076,Bugarra,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46077,Buñol,València/Valencia,2018,TRUE,2017,,reports,,0.135,0.0608,0.229,0.048,0.0178,0.101,1,TRUE,TRUE
-46078,Burjassot,València/Valencia,2018,TRUE,2015,,reports,,0.137,0.0797,0.211,0.113,0.0654,0.176,5,TRUE,FALSE
+46077,Buñol,València/Valencia,2018,TRUE,2017,,reports,,0.132,0.0654,0.234,0.0448,0.0183,0.0976,1,TRUE,TRUE
+46078,Burjassot,València/Valencia,2018,TRUE,2015,,reports,,0.134,0.0758,0.201,0.111,0.0622,0.166,5,TRUE,FALSE
 46079,Calles,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46080,Camporrobles,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46081,Canals,València/Valencia,2018,TRUE,2015,,reports,,0.364,0.255,0.466,0.137,0.0757,0.207,3,TRUE,FALSE
-46082,Canet d'En Berenguer,València/Valencia,2018,TRUE,2015,,reports,,0.262,0.164,0.375,0.162,0.0993,0.241,6,TRUE,FALSE
-46083,Carcaixent,València/Valencia,2018,TRUE,2015,,reports,,0.298,0.213,0.379,0.0771,0.048,0.112,6,TRUE,FALSE
+46081,Canals,València/Valencia,2018,TRUE,2015,,reports,,0.324,0.212,0.439,0.111,0.06,0.177,3,TRUE,FALSE
+46082,Canet d'En Berenguer,València/Valencia,2018,TRUE,2015,,reports,,0.239,0.133,0.368,0.147,0.0795,0.234,6,TRUE,FALSE
+46083,Carcaixent,València/Valencia,2018,TRUE,2015,,reports,,0.301,0.202,0.406,0.0783,0.0417,0.131,6,TRUE,FALSE
 46084,Càrcer,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46085,Carlet,València/Valencia,2018,TRUE,2018,,reports,,0.242,0.11,0.372,0.0882,0.0291,0.167,1,TRUE,TRUE
+46085,Carlet,València/Valencia,2018,TRUE,2018,,reports,,0.264,0.134,0.393,0.0989,0.037,0.179,1,TRUE,TRUE
 46086,Carrícola,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46087,Casas Altas,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46088,Casas Bajas,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -6988,61 +6988,61 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 46090,Castelló de Rugat,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46091,Castellonet de la Conquesta,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46092,Castielfabib,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46093,Catadau,València/Valencia,2018,TRUE,2017,,reports,,0.289,0.162,0.434,0.0732,0.0301,0.139,1,TRUE,TRUE
-46094,Catarroja,València/Valencia,2018,TRUE,2017,,reports,,0.147,0.0807,0.221,0.0645,0.0318,0.112,4,TRUE,FALSE
+46093,Catadau,València/Valencia,2018,TRUE,2017,,reports,,0.31,0.173,0.48,0.0821,0.0331,0.17,1,TRUE,TRUE
+46094,Catarroja,València/Valencia,2018,TRUE,2017,,reports,,0.141,0.0728,0.208,0.06,0.0278,0.0933,4,TRUE,FALSE
 46095,Caudete de las Fuentes,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46096,Cerdà,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46097,Cofrentes,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46098,Corbera,València/Valencia,2018,TRUE,2018,,reports,,0.361,0.203,0.496,0.121,0.0476,0.206,2,TRUE,TRUE
+46098,Corbera,València/Valencia,2018,TRUE,2018,,reports,,0.333,0.197,0.484,0.102,0.0385,0.199,2,TRUE,TRUE
 46099,Cortes de Pallás,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46100,Cotes,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46101,Quart de les Valls,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46102,Quart de Poblet,València/Valencia,2018,TRUE,2015,,reports,,0.0758,0.0345,0.134,0.0496,0.0217,0.0902,2,TRUE,TRUE
+46102,Quart de Poblet,València/Valencia,2018,TRUE,2015,,reports,,0.0672,0.0282,0.117,0.0431,0.0175,0.0772,2,TRUE,TRUE
 46103,Quartell,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46104,Quatretonda,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46105,Cullera,València/Valencia,2018,TRUE,2015,,reports,,0.266,0.159,0.373,0.0669,0.0332,0.104,6,TRUE,FALSE
+46105,Cullera,València/Valencia,2018,TRUE,2015,,reports,,0.268,0.171,0.398,0.0651,0.0345,0.114,6,TRUE,FALSE
 46106,Chelva,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46107,Chella,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46108,Chera,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46109,Cheste,València/Valencia,2018,TRUE,2017,,reports,,0.306,0.209,0.404,0.136,0.0794,0.205,10,FALSE,FALSE
-46110,Xirivella,València/Valencia,2018,TRUE,2017,,reports,,0.0763,0.0309,0.139,0.0491,0.0195,0.0894,0,TRUE,FALSE
-46111,Chiva,València/Valencia,2018,TRUE,2015,,reports,,0.226,0.144,0.31,0.0513,0.0273,0.0766,7,TRUE,FALSE
+46109,Cheste,València/Valencia,2018,TRUE,2017,,reports,,0.28,0.18,0.38,0.117,0.0636,0.185,10,FALSE,FALSE
+46110,Xirivella,València/Valencia,2018,TRUE,2017,,reports,,0.078,0.026,0.163,0.0499,0.0161,0.106,0,TRUE,FALSE
+46111,Chiva,València/Valencia,2018,TRUE,2015,,reports,,0.238,0.166,0.315,0.0542,0.0315,0.0807,7,TRUE,FALSE
 46112,Chulilla,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46113,Daimús,València/Valencia,2018,TRUE,2015,,reports,,0.299,0.157,0.46,0.176,0.0857,0.281,1,TRUE,TRUE
+46113,Daimús,València/Valencia,2018,TRUE,2015,,reports,,0.239,0.0935,0.383,0.136,0.0499,0.23,1,TRUE,TRUE
 46114,Domeño,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46115,Dos Aguas,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46116,l'Eliana,València/Valencia,2018,TRUE,2015,,reports,,0.291,0.222,0.36,0.268,0.202,0.332,29,FALSE,FALSE
+46116,l'Eliana,València/Valencia,2018,TRUE,2015,,reports,,0.277,0.228,0.335,0.255,0.208,0.309,29,FALSE,FALSE
 46117,Emperador,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46118,Enguera,València/Valencia,2018,TRUE,2015,,reports,,0.511,0.432,0.605,0.122,0.0756,0.183,13,FALSE,FALSE
+46118,Enguera,València/Valencia,2018,TRUE,2015,,reports,,0.509,0.413,0.601,0.119,0.0681,0.177,13,FALSE,FALSE
 46119,l'Ènova,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46120,Estivella,València/Valencia,2018,TRUE,2015,,reports,,0.49,0.342,0.624,0.127,0.0531,0.225,2,TRUE,TRUE
+46120,Estivella,València/Valencia,2018,TRUE,2015,,reports,,0.471,0.307,0.62,0.116,0.0432,0.208,2,TRUE,TRUE
 46121,Estubeny,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46122,Faura,València/Valencia,2018,TRUE,2016,,reports,,0.29,0.133,0.471,0.131,0.0491,0.256,0,TRUE,FALSE
+46122,Faura,València/Valencia,2018,TRUE,2016,,reports,,0.286,0.127,0.465,0.128,0.0469,0.24,0,TRUE,FALSE
 46123,Favara,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46124,Fontanars dels Alforins,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46125,Fortaleny,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46126,Foios,València/Valencia,2018,TRUE,2018,,reports,,0.303,0.162,0.47,0.106,0.0462,0.202,2,TRUE,TRUE
+46126,Foios,València/Valencia,2018,TRUE,2018,,reports,,0.29,0.172,0.446,0.0974,0.0472,0.172,2,TRUE,TRUE
 46127,la Font d'en Carròs,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46128,la Font de la Figuera,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46129,Fuenterrobles,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46130,Gavarda,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46131,Gandia,València/Valencia,2018,TRUE,2015,,reports,,0.245,0.173,0.321,0.0715,0.0471,0.0995,17,FALSE,FALSE
-46132,el Genovés,València/Valencia,2018,TRUE,2015,,reports,,0.429,0.232,0.593,0.128,0.046,0.238,1,TRUE,TRUE
+46131,Gandia,València/Valencia,2018,TRUE,2015,,reports,,0.22,0.156,0.282,0.062,0.0409,0.0849,17,FALSE,FALSE
+46132,el Genovés,València/Valencia,2018,TRUE,2015,,reports,,0.417,0.261,0.562,0.117,0.0531,0.198,1,TRUE,TRUE
 46133,Gestalgar,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46134,Gilet,València/Valencia,2018,TRUE,2015,,reports,,0.555,0.485,0.623,0.217,0.164,0.275,14,FALSE,FALSE
-46135,Godella,València/Valencia,2018,TRUE,2015,,reports,,0.233,0.134,0.344,0.12,0.0663,0.186,8,TRUE,FALSE
-46136,Godelleta,València/Valencia,2018,TRUE,2017,,reports,,0.316,0.202,0.443,0.0972,0.0486,0.166,4,TRUE,FALSE
+46134,Gilet,València/Valencia,2018,TRUE,2015,,reports,,0.539,0.452,0.615,0.207,0.146,0.269,14,FALSE,FALSE
+46135,Godella,València/Valencia,2018,TRUE,2015,,reports,,0.24,0.159,0.346,0.123,0.0787,0.185,8,TRUE,FALSE
+46136,Godelleta,València/Valencia,2018,TRUE,2017,,reports,,0.344,0.225,0.467,0.11,0.055,0.181,4,TRUE,FALSE
 46137,la Granja de la Costera,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46138,Guadasséquies,València/Valencia,2018,TRUE,2015,,reports,,0.254,0.0648,0.49,0.151,0.0293,0.345,0,TRUE,FALSE
+46138,Guadasséquies,València/Valencia,2018,TRUE,2015,,reports,,0.257,0.0946,0.443,0.145,0.0406,0.279,0,TRUE,FALSE
 46139,Guadassuar,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46140,Guardamar de la Safor,València/Valencia,2018,TRUE,2015,,reports,,0.353,0.162,0.54,0.117,0.0423,0.218,0,TRUE,FALSE
-46141,Higueruelas,València/Valencia,2018,TRUE,2018,,reports,,0.107,0.0468,0.203,0.0937,0.0352,0.175,1,TRUE,TRUE
-46142,Jalance,València/Valencia,2018,TRUE,2017,,reports,,0.379,0.209,0.521,0.0817,0.0238,0.156,0,TRUE,FALSE
+46140,Guardamar de la Safor,València/Valencia,2018,TRUE,2015,,reports,,0.321,0.132,0.534,0.103,0.0326,0.214,0,TRUE,FALSE
+46141,Higueruelas,València/Valencia,2018,TRUE,2018,,reports,,0.115,0.049,0.222,0.101,0.0344,0.221,1,TRUE,TRUE
+46142,Jalance,València/Valencia,2018,TRUE,2017,,reports,,0.409,0.231,0.589,0.103,0.0265,0.236,0,TRUE,FALSE
 46143,Xeraco,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46144,Jarafuel,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46145,Xàtiva,València/Valencia,2018,TRUE,2014,,reports,,0.39,0.317,0.457,0.126,0.0913,0.161,25,FALSE,FALSE
+46145,Xàtiva,València/Valencia,2018,TRUE,2014,,reports,,0.39,0.318,0.479,0.125,0.0877,0.177,25,FALSE,FALSE
 46146,Xeresa,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46147,Llíria,València/Valencia,2018,TRUE,2017,,reports,,0.219,0.158,0.285,0.0543,0.0346,0.0799,10,FALSE,FALSE
+46147,Llíria,València/Valencia,2018,TRUE,2017,,reports,,0.211,0.149,0.275,0.0508,0.0305,0.0744,10,FALSE,FALSE
 46148,Loriguilla,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46149,Losa del Obispo,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46150,Llutxent,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -7054,104 +7054,104 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 46156,Llombai,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46157,la Llosa de Ranes,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46158,Macastre,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46159,Manises,València/Valencia,2018,TRUE,2015,,reports,,0.223,0.175,0.275,0.161,0.122,0.208,27,FALSE,FALSE
+46159,Manises,València/Valencia,2018,TRUE,2015,,reports,,0.215,0.162,0.273,0.153,0.109,0.202,27,FALSE,FALSE
 46160,Manuel,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46161,Marines,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46162,Massalavés,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46163,Massalfassar,València/Valencia,2018,TRUE,2015,,reports,,0.184,0.0676,0.309,0.0974,0.032,0.184,0,TRUE,FALSE
+46163,Massalfassar,València/Valencia,2018,TRUE,2015,,reports,,0.185,0.0604,0.331,0.0971,0.0272,0.192,0,TRUE,FALSE
 46164,Massamagrell,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46165,Massanassa,València/Valencia,2018,TRUE,2015,,reports,,0.127,0.0592,0.232,0.0527,0.0225,0.107,1,TRUE,TRUE
-46166,Meliana,València/Valencia,2018,TRUE,2017,,reports,,0.375,0.228,0.52,0.122,0.0619,0.201,3,TRUE,TRUE
+46165,Massanassa,València/Valencia,2018,TRUE,2015,,reports,,0.122,0.0496,0.212,0.0492,0.0192,0.096,1,TRUE,TRUE
+46166,Meliana,València/Valencia,2018,TRUE,2017,,reports,,0.325,0.185,0.508,0.101,0.0491,0.184,3,TRUE,TRUE
 46167,Millares,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46168,Miramar,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46169,Mislata,València/Valencia,2018,TRUE,2015,,reports,,0.0923,0.0404,0.19,0.0771,0.0334,0.161,1,TRUE,TRUE
-46170,Mogente/Moixent,València/Valencia,2018,TRUE,2017,,reports,,0.213,0.1,0.364,0.0653,0.0204,0.139,0,TRUE,FALSE
-46171,Moncada,València/Valencia,2018,TRUE,2015,,reports,,0.473,0.403,0.559,0.246,0.185,0.319,22,FALSE,FALSE
-46172,Montserrat,València/Valencia,2018,TRUE,2016,,reports,,0.252,0.166,0.343,0.0872,0.0497,0.132,5,TRUE,FALSE
-46173,Montaverner,València/Valencia,2018,TRUE,2015,,reports,,0.28,0.126,0.443,0.153,0.0529,0.281,0,TRUE,FALSE
+46169,Mislata,València/Valencia,2018,TRUE,2015,,reports,,0.0863,0.0296,0.169,0.072,0.0245,0.141,1,TRUE,TRUE
+46170,Mogente/Moixent,València/Valencia,2018,TRUE,2017,,reports,,0.21,0.0939,0.345,0.0625,0.019,0.134,0,TRUE,FALSE
+46171,Moncada,València/Valencia,2018,TRUE,2015,,reports,,0.441,0.357,0.527,0.22,0.163,0.295,22,FALSE,FALSE
+46172,Montserrat,València/Valencia,2018,TRUE,2016,,reports,,0.251,0.152,0.333,0.0854,0.0446,0.126,5,TRUE,FALSE
+46173,Montaverner,València/Valencia,2018,TRUE,2015,,reports,,0.301,0.123,0.508,0.169,0.0503,0.34,0,TRUE,FALSE
 46174,Montesa,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46175,Montitxelvo/Montichelvo,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46176,Montroi/Montroy,València/Valencia,2018,TRUE,2018,,reports,,0.428,0.315,0.55,0.146,0.0807,0.236,4,TRUE,FALSE
-46177,Museros,València/Valencia,2018,TRUE,2017,,reports,,0.195,0.114,0.278,0.0812,0.0394,0.133,4,TRUE,TRUE
-46178,Nàquera/Náquera,València/Valencia,2018,TRUE,2015,,reports,,0.332,0.234,0.437,0.116,0.0706,0.177,6,TRUE,FALSE
-46179,Navarrés,València/Valencia,2018,TRUE,2015,,reports,,0.357,0.211,0.515,0.0766,0.0294,0.159,0,TRUE,FALSE
+46176,Montroi/Montroy,València/Valencia,2018,TRUE,2018,,reports,,0.428,0.303,0.557,0.144,0.0748,0.236,4,TRUE,FALSE
+46177,Museros,València/Valencia,2018,TRUE,2017,,reports,,0.192,0.103,0.3,0.0783,0.0349,0.139,4,TRUE,TRUE
+46178,Nàquera/Náquera,València/Valencia,2018,TRUE,2015,,reports,,0.377,0.28,0.464,0.14,0.0894,0.194,6,TRUE,FALSE
+46179,Navarrés,València/Valencia,2018,TRUE,2015,,reports,,0.335,0.191,0.495,0.0673,0.0252,0.135,0,TRUE,FALSE
 46180,Novelé/Novetlè,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46181,Oliva,València/Valencia,2018,TRUE,2015,,reports,,0.281,0.214,0.356,0.092,0.0646,0.125,27,FALSE,FALSE
+46181,Oliva,València/Valencia,2018,TRUE,2015,,reports,,0.3,0.222,0.386,0.0994,0.0659,0.14,27,FALSE,FALSE
 46182,Olocau,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46183,l'Olleria,València/Valencia,2018,TRUE,2015,,reports,,0.267,0.172,0.386,0.0954,0.0523,0.16,2,TRUE,TRUE
-46184,Ontinyent,València/Valencia,2018,TRUE,2015,,reports,,0.182,0.121,0.241,0.0423,0.0258,0.0592,7,TRUE,FALSE
+46183,l'Olleria,València/Valencia,2018,TRUE,2015,,reports,,0.261,0.139,0.391,0.0913,0.0401,0.16,2,TRUE,TRUE
+46184,Ontinyent,València/Valencia,2018,TRUE,2015,,reports,,0.18,0.126,0.249,0.0413,0.0269,0.0618,7,TRUE,FALSE
 46185,Otos,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46186,Paiporta,València/Valencia,2018,TRUE,2014,,reports,,0.251,0.171,0.333,0.192,0.127,0.264,11,FALSE,FALSE
-46187,Palma de Gandía,València/Valencia,2018,TRUE,2015,,reports,,0.65,0.548,0.737,0.316,0.2,0.433,12,FALSE,TRUE
-46188,Palmera,València/Valencia,2018,TRUE,2015,,reports,,0.363,0.17,0.554,0.142,0.0526,0.255,0,TRUE,FALSE
+46186,Paiporta,València/Valencia,2018,TRUE,2014,,reports,,0.25,0.177,0.324,0.19,0.13,0.252,11,FALSE,FALSE
+46187,Palma de Gandía,València/Valencia,2018,TRUE,2015,,reports,,0.636,0.533,0.72,0.298,0.182,0.418,12,FALSE,TRUE
+46188,Palmera,València/Valencia,2018,TRUE,2015,,reports,,0.402,0.179,0.617,0.165,0.0557,0.313,0,TRUE,FALSE
 46189,el Palomar,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46190,Paterna,València/Valencia,2018,TRUE,2015,,reports,,0.177,0.139,0.235,0.107,0.0827,0.145,47,FALSE,FALSE
+46190,Paterna,València/Valencia,2018,TRUE,2015,,reports,,0.176,0.138,0.225,0.106,0.0807,0.137,47,FALSE,FALSE
 46191,Pedralba,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46192,Petrés,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46193,Picanya,València/Valencia,2018,TRUE,2015,,reports,,0.231,0.126,0.364,0.109,0.0522,0.193,5,TRUE,TRUE
-46194,Picassent,València/Valencia,2018,TRUE,2015,,reports,,0.302,0.23,0.375,0.103,0.0653,0.152,11,FALSE,FALSE
-46195,Piles,València/Valencia,2018,TRUE,2015,,reports,,0.401,0.228,0.576,0.205,0.098,0.344,2,TRUE,TRUE
+46193,Picanya,València/Valencia,2018,TRUE,2015,,reports,,0.234,0.133,0.334,0.108,0.0543,0.166,5,TRUE,TRUE
+46194,Picassent,València/Valencia,2018,TRUE,2015,,reports,,0.289,0.212,0.37,0.0944,0.06,0.141,11,FALSE,FALSE
+46195,Piles,València/Valencia,2018,TRUE,2015,,reports,,0.395,0.219,0.554,0.199,0.0906,0.324,2,TRUE,TRUE
 46196,Pinet,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46197,Polinyà de Xúquer,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46198,Potries,València/Valencia,2018,TRUE,2015,,reports,,0.486,0.265,0.695,0.164,0.0534,0.344,0,TRUE,FALSE
-46199,la Pobla de Farnals,València/Valencia,2018,TRUE,2015,,reports,,0.251,0.103,0.396,0.133,0.05,0.226,1,TRUE,TRUE
+46198,Potries,València/Valencia,2018,TRUE,2015,,reports,,0.493,0.249,0.709,0.17,0.0491,0.348,0,TRUE,FALSE
+46199,la Pobla de Farnals,València/Valencia,2018,TRUE,2015,,reports,,0.191,0.0722,0.308,0.0972,0.0335,0.164,1,TRUE,TRUE
 46200,la Pobla del Duc,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46201,Puebla de San Miguel,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46202,la Pobla de Vallbona,València/Valencia,2018,TRUE,2016,,reports,,0.303,0.234,0.367,0.147,0.105,0.191,15,FALSE,FALSE
+46202,la Pobla de Vallbona,València/Valencia,2018,TRUE,2016,,reports,,0.286,0.223,0.351,0.136,0.1,0.179,15,FALSE,FALSE
 46203,la Pobla Llarga,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46204,el Puig de Santa Maria,València/Valencia,2018,TRUE,2015,,reports,,0.296,0.215,0.382,0.103,0.0644,0.147,7,TRUE,FALSE
-46205,Puçol,València/Valencia,2018,TRUE,2016,,reports,,0.34,0.251,0.449,0.146,0.0938,0.215,7,TRUE,FALSE
+46204,el Puig de Santa Maria,València/Valencia,2018,TRUE,2015,,reports,,0.298,0.194,0.382,0.101,0.0541,0.146,7,TRUE,FALSE
+46205,Puçol,València/Valencia,2018,TRUE,2016,,reports,,0.309,0.205,0.396,0.127,0.0767,0.181,7,TRUE,FALSE
 46206,Quesa,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46207,Rafelbunyol,València/Valencia,2018,TRUE,2016,,reports,,0.236,0.132,0.366,0.12,0.0605,0.201,2,TRUE,TRUE
+46207,Rafelbunyol,València/Valencia,2018,TRUE,2016,,reports,,0.212,0.113,0.34,0.105,0.0529,0.183,2,TRUE,TRUE
 46208,Rafelcofer,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46209,Rafelguaraf,València/Valencia,2018,TRUE,2018,,reports,,0.624,0.523,0.717,0.249,0.146,0.372,10,FALSE,FALSE
+46209,Rafelguaraf,València/Valencia,2018,TRUE,2018,,reports,,0.628,0.538,0.696,0.25,0.151,0.354,10,FALSE,FALSE
 46210,Ráfol de Salem,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46211,el Real de Gandia,València/Valencia,2018,TRUE,2015,,reports,,0.122,0.0359,0.228,0.0581,0.0154,0.117,0,TRUE,FALSE
+46211,el Real de Gandia,València/Valencia,2018,TRUE,2015,,reports,,0.116,0.0485,0.225,0.0536,0.0195,0.112,0,TRUE,FALSE
 46212,Real,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46213,Requena,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46214,Riba-roja de Túria,València/Valencia,2018,TRUE,2015,,reports,,0.143,0.0912,0.216,0.0634,0.0376,0.101,6,TRUE,FALSE
+46214,Riba-roja de Túria,València/Valencia,2018,TRUE,2015,,reports,,0.129,0.0764,0.19,0.0555,0.031,0.085,6,TRUE,FALSE
 46215,Riola,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46216,Rocafort,València/Valencia,2018,TRUE,2015,,reports,,0.177,0.1,0.289,0.131,0.0734,0.216,2,TRUE,TRUE
+46216,Rocafort,València/Valencia,2018,TRUE,2015,,reports,,0.203,0.0957,0.326,0.151,0.0697,0.246,2,TRUE,TRUE
 46217,Rotglà i Corberà,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46218,Rótova,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46219,Rugat,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46220,Sagunto/Sagunt,València/Valencia,2018,TRUE,2015,,reports,,0.171,0.127,0.221,0.0618,0.0438,0.084,30,FALSE,FALSE
+46220,Sagunto/Sagunt,València/Valencia,2018,TRUE,2015,,reports,,0.159,0.117,0.211,0.0555,0.0384,0.0778,30,FALSE,FALSE
 46221,Salem,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46222,Sant Joanet,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46223,Sedaví,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46224,Segart,València/Valencia,2018,TRUE,2017,,reports,,0.245,0.101,0.428,0.245,0.101,0.428,6,TRUE,TRUE
+46224,Segart,València/Valencia,2018,TRUE,2017,,reports,,0.33,0.115,0.506,0.33,0.115,0.506,6,TRUE,TRUE
 46225,Sellent,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46226,Sempere,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46227,Senyera,València/Valencia,2018,TRUE,2017,,reports,,0.459,0.222,0.659,0.206,0.0726,0.376,0,TRUE,FALSE
-46228,Serra,València/Valencia,2018,TRUE,2015,,reports,,0.526,0.454,0.584,0.142,0.0943,0.185,148,FALSE,FALSE
+46227,Senyera,València/Valencia,2018,TRUE,2017,,reports,,0.484,0.282,0.686,0.225,0.0946,0.408,0,TRUE,FALSE
+46228,Serra,València/Valencia,2018,TRUE,2015,,reports,,0.561,0.476,0.627,0.17,0.106,0.236,148,FALSE,FALSE
 46229,Siete Aguas,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46230,Silla,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46231,Simat de la Valldigna,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46232,Sinarcas,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46233,Sollana,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46234,Sot de Chera,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46235,Sueca,València/Valencia,2018,TRUE,2015,,reports,,0.17,0.116,0.248,0.0376,0.0176,0.0687,6,TRUE,FALSE
+46235,Sueca,València/Valencia,2018,TRUE,2015,,reports,,0.182,0.124,0.254,0.0381,0.0224,0.0639,6,TRUE,FALSE
 46236,Sumacàrcer,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46237,Tavernes Blanques,València/Valencia,2018,TRUE,2016,,reports,,0.341,0.223,0.475,0.294,0.189,0.414,3,TRUE,FALSE
-46238,Tavernes de la Valldigna,València/Valencia,2018,TRUE,2015,,reports,,0.253,0.155,0.373,0.0612,0.0294,0.11,2,TRUE,TRUE
-46239,Teresa de Cofrentes,València/Valencia,2018,TRUE,2018,,reports,,0.417,0.251,0.561,0.104,0.0297,0.19,1,TRUE,TRUE
+46237,Tavernes Blanques,València/Valencia,2018,TRUE,2016,,reports,,0.27,0.156,0.416,0.232,0.132,0.361,3,TRUE,FALSE
+46238,Tavernes de la Valldigna,València/Valencia,2018,TRUE,2015,,reports,,0.261,0.156,0.372,0.0627,0.0298,0.108,2,TRUE,TRUE
+46239,Teresa de Cofrentes,València/Valencia,2018,TRUE,2018,,reports,,0.458,0.3,0.602,0.128,0.0437,0.25,1,TRUE,TRUE
 46240,Terrateig,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46241,Titaguas,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46242,Torrebaja,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46243,Torrella,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46244,Torrent,València/Valencia,2018,TRUE,2015,,reports,,0.281,0.22,0.339,0.115,0.0849,0.148,53,FALSE,FALSE
-46245,Torres Torres,València/Valencia,2018,TRUE,2015,,reports,,0.395,0.208,0.561,0.0961,0.0334,0.185,0,TRUE,FALSE
+46244,Torrent,València/Valencia,2018,TRUE,2015,,reports,,0.288,0.237,0.341,0.117,0.0911,0.148,53,FALSE,FALSE
+46245,Torres Torres,València/Valencia,2018,TRUE,2015,,reports,,0.381,0.239,0.589,0.0903,0.04,0.203,0,TRUE,FALSE
 46246,Tous,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46247,Tuéjar,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46248,Turís,València/Valencia,2018,TRUE,2017,,reports,,0.381,0.299,0.468,0.128,0.0825,0.183,13,FALSE,FALSE
+46248,Turís,València/Valencia,2018,TRUE,2017,,reports,,0.414,0.339,0.497,0.146,0.1,0.204,13,FALSE,FALSE
 46249,Utiel,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46250,València,València/Valencia,2018,TRUE,2015,,reports,,0.122,0.0987,0.154,0.0631,0.0496,0.0809,244,FALSE,FALSE
+46250,València,València/Valencia,2018,TRUE,2015,,reports,,0.12,0.0961,0.146,0.0616,0.0489,0.0748,244,FALSE,FALSE
 46251,Vallada,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46252,Vallanca,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46253,Vallés,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46254,Venta del Moro,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46255,Vilallonga/Villalonga,València/Valencia,2018,TRUE,2015,,reports,,0.392,0.26,0.531,0.114,0.0506,0.2,2,TRUE,TRUE
-46256,Vilamarxant,València/Valencia,2018,TRUE,2018,,reports,,0.342,0.218,0.511,0.0984,0.0482,0.198,4,TRUE,TRUE
+46255,Vilallonga/Villalonga,València/Valencia,2018,TRUE,2015,,reports,,0.371,0.238,0.507,0.0997,0.0438,0.179,2,TRUE,TRUE
+46256,Vilamarxant,València/Valencia,2018,TRUE,2018,,reports,,0.331,0.226,0.467,0.0922,0.0503,0.165,4,TRUE,TRUE
 46257,Castelló,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46258,Villar del Arzobispo,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46259,Villargordo del Cabriel,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -7160,7 +7160,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 46262,La Yesa,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46263,Zarra,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 46902,Gátova,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-46903,San Antonio de Benagéber,València/Valencia,2018,TRUE,2015,,reports,,0.228,0.161,0.299,0.154,0.106,0.207,11,FALSE,FALSE
+46903,San Antonio de Benagéber,València/Valencia,2018,TRUE,2015,,reports,,0.238,0.164,0.308,0.161,0.108,0.214,11,FALSE,FALSE
 46904,Benicull de Xúquer,València/Valencia,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 47001,Adalia,Valladolid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 47002,Aguasal,Valladolid,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -7770,7 +7770,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 50021,Almochuel,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50022,La Almolda,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50023,Almonacid de la Cuba,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-50024,Almonacid de la Sierra,Zaragoza,2018,TRUE,2015,,reports,,0.2,0.0523,0.395,0.0676,0.0115,0.172,0,TRUE,FALSE
+50024,Almonacid de la Sierra,Zaragoza,2018,TRUE,2015,,reports,,0.203,0.0601,0.381,0.0661,0.0118,0.16,0,TRUE,FALSE
 50025,La Almunia de Doña Godina,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50026,Alpartir,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50027,Ambel,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -7873,7 +7873,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 50129,Jaraba,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50130,Jarque de Moncayo,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50131,Jaulín,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-50132,La Joyosa,Zaragoza,2018,TRUE,2015,,reports,,0.182,0.0488,0.344,0.0363,0.00747,0.0805,0,TRUE,FALSE
+50132,La Joyosa,Zaragoza,2018,TRUE,2015,,reports,,0.203,0.0711,0.402,0.0431,0.0112,0.11,0,TRUE,FALSE
 50133,Lagata,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50134,Langa del Castillo,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50135,Layana,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
@@ -8035,7 +8035,7 @@ muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,statu
 50294,Villarroya del Campo,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50295,Vistabella,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50296,La Zaida,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
-50297,Zaragoza,Zaragoza,2018,TRUE,2018,,reports,,0.0232,0.0133,0.0354,0.00601,0.00347,0.00938,56,FALSE,FALSE
+50297,Zaragoza,Zaragoza,2018,TRUE,2018,,reports,,0.0242,0.0137,0.037,0.00624,0.00345,0.00957,56,FALSE,FALSE
 50298,Zuera,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50901,Biel,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
 50902,Marracos,Zaragoza,2018,FALSE,,,,,,,,,,,,FALSE,FALSE
