@@ -2,14 +2,9 @@
   "region": "spain",
   "model": "spain",
   "variant": "doy_day30_yw",
-  "issue_date": "2026-12-30",
-  "last_day": "2026-12-26",
-  "provisional": {
-    "first_day": "2026-12-27",
-    "last_day": "2027-01-05",
-    "source": "AEMET",
-    "forecast_issued": "2026-12-30"
-  },
+  "issue_date": "2026-12-31",
+  "last_day": "2026-12-27",
+  "provisional": null,
   "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
   "muni_daily_years": [2026],
   "fitted": "2026-12-28",

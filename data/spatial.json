@@ -6,7 +6,7 @@
   "province": null,
   "fitted": "2026-12-28",
   "first_day": "2026-01-01",
-  "last_day": "2026-12-26",
+  "last_day": "2026-12-27",
   "reports_to": "2026-12-24",
   "municipalities": {
     "file": "data/municipalities.csv",
@@ -298,7 +298,7 @@
     {
       "year": 2026,
       "first_day": "2026-01-01",
-      "last_day": "2026-12-26",
+      "last_day": "2026-12-27",
       "municipalities": {
         "file": "data/municipalities_2026.csv",
         "n": 8217,
@@ -321,7 +321,7 @@
         "width": 1138,
         "height": 915,
         "top": 0.3,
-        "geotiff_bytes": 482429,
+        "geotiff_bytes": 482397,
         "squares": 101396,
         "resolution_m": 1000,
         "file": "data/map_1000m_2026.png",
@@ -337,7 +337,7 @@
     "width": 1138,
     "height": 915,
     "top": 0.3,
-    "geotiff_bytes": 482429,
+    "geotiff_bytes": 482397,
     "squares": 101396,
     "resolution_m": 1000,
     "file": "data/map_1000m_2026.png",
