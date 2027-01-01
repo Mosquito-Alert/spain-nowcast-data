@@ -22,7 +22,7 @@ of the Girona mosquito nowcast, with the weather in it. Each report of the tiger
 the project's experts or, with high confidence, by its AI, and counted at most once per participant, municipality and
 week, is set against places and days drawn in proportion to the participants' expected sampling effort (where and when
 they are expected to be using the app). The model weighs the land cover of each place (CORINE Land Cover 2018, 100 m),
-its municipality and its neighbours, its province in each year, the week of the year, and the weather: the day's mean
+its municipality and its neighbours, its province in each year, the day of the year, and the weather: the day's mean
 temperature and relative humidity, and the mean temperature, relative humidity and rain of the 30 days to that day,
 each from the nearest of AEMET's stations that measured it that day, at the centre of each municipality's built-up
 areas. A municipality's daily value is the mean over its built-up 100 m squares (over all of them where it has none);
