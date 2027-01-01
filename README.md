@@ -1,16 +1,15 @@
 # Spain mosquito nowcast: data
 
 Daily estimates of the probability that the tiger mosquito (*Aedes albopictus*) is reported through Mosquito Alert in
-Spain, for Spain as a whole, for each autonomous community and province, and for each municipality where the species is
-recorded, from 2018 on, and the files of the site's maps by municipality and at 1 km. This repository holds every
+Spain, for Spain as a whole, for each autonomous community and province, and for each municipality where the species
+is recorded, from 2018 on, and the files of the site's maps by municipality and at 1 km. This repository holds every
 estimate published by the site [labs.mosquitoalert.com/spain-nowcast](https://labs.mosquitoalert.com/spain-nowcast/).
-The site's own code is in [Mosquito-Alert/spain-nowcast](https://github.com/Mosquito-Alert/spain-nowcast). The site is
-a preview: it is still being built, and the files below may change. They are written again every day. AEMET's station
-record runs a few days behind, so the days after its last day, and the six days ahead, are provisional: they are
-estimated from the municipal forecasts of the Agencia Estatal de Meteorología (AEMET) until the record reaches them, and
-they are in a file of their own. The model is fitted again every week, on Sunday evenings, with the newest reports and
-sampling effort; each new fit recalculates the estimates of every year since 2018, so earlier values can change slightly
-from one week to the next.
+The site's own code is in [Mosquito-Alert/spain-nowcast](https://github.com/Mosquito-Alert/spain-nowcast). The files
+below are written again every day. AEMET's station record runs a few days behind, so the days after its last day, and
+the six days ahead, are provisional: they are estimated from the municipal forecasts of the Agencia Estatal de
+Meteorología (AEMET) until the record reaches them, and they are in a file of their own. The model is fitted again
+every week, on Sunday evenings, with the newest reports and sampling effort; each new fit recalculates the estimates
+of every year since 2018, so earlier values can change slightly from one week to the next.
 
 This is the second generation of Mosquito Alert's estimates for Spain. The first, made with another model, stays at
 [labs.mosquitoalert.com/MosquitoAlertES](https://labs.mosquitoalert.com/MosquitoAlertES/).
@@ -70,7 +69,7 @@ municipalities' outlines are those of the Instituto Geográfico Nacional (© Ins
 
 ## How to cite
 
-Mosquito Alert. Spain mosquito nowcast (preview). [labs.mosquitoalert.com/spain-nowcast](https://labs.mosquitoalert.com/spain-nowcast/).
+Mosquito Alert. Spain mosquito nowcast. [labs.mosquitoalert.com/spain-nowcast](https://labs.mosquitoalert.com/spain-nowcast/).
 The model follows the Mosquito Alert model of Palmer JRB, Eritja R, Sanpera-Calbet I, Montalvo T, Encarnação J,
 Michaelakis A, Molina I, Bartumeus F. Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public
 Health Decision-Making. Preprint, bioRxiv: [doi:10.64898/2026.12.19.775505](https://doi.org/10.64898/2026.12.19.775505).

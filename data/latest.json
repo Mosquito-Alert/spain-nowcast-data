@@ -4,7 +4,12 @@
   "variant": "doy_day30_yw",
   "issue_date": "2027-01-01",
   "last_day": "2026-12-27",
-  "provisional": null,
+  "provisional": {
+    "first_day": "2026-12-28",
+    "last_day": "2027-01-05",
+    "source": "AEMET",
+    "forecast_issued": "2027-01-01"
+  },
   "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
   "muni_daily_years": [2026],
   "fitted": "2026-12-28",
